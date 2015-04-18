@@ -11,7 +11,7 @@ Thermal Recycling is a Thermal Expansion 4.x add-on mod that creates additional 
 
 * Don't use horses but have a bunch of horse armor?  Diamond Horse Armor can be pulverized, and Golden or Iron Horse Armor can be tossed into a Furnace.
 
-* That jerk of a base mate used the Nether Star you were saving for a Gravity Gun to make a Beacon?  Well, toss that Beacon into a Pulverizer and get it back!
+* That jerk of a base mate use the Nether Star you were saving for a Gravity Gun to make a Beacon?  Well, toss that Beacon into a Pulverizer and get it back!
 
 * Too much Raw Beef, Chicken, and Porkchops?  Pulverize them to get Rotten Flesh and an occasional Bone!
 
