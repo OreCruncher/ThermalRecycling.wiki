@@ -20,3 +20,7 @@ Thermal Recycling is a Thermal Expansion 4.x add-on mod created additional Furna
 * Too much Leather?  Can't help you here, but maybe you can open a new line of bondage equipment.
 
 * Wish you had a metric crap-ton of Dirt for a massive fill project?  Swipe some saplings from your friend's tree farm and put them in a Pulverizer - 8 saplings = 1 Dirt.  (If your friend doesn't have a tree farm you can swipe his carrots, potatoes, and apples and convert *them* to Dirt.)
+
+###Targeted Mods
+
+Thermal Recycling is smart enough to recognize Vanilla Minecraft, Thermal Foundation, and Thermal Expansion.  Additional mod support can be added if there is enough demand.
