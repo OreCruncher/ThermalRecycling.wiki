@@ -1,4 +1,15 @@
-Starting with `ThermalRecycling-1.7.10-0.1.0` the recipe list will be recorded into the Forge log during client startup.  The syntax of the output should be straight forward, though if it isn't let me know.  A sample of what the log looks like is below:
+Supported mods (as of v0.1.0):
+* Vanilla Minecraft
+* Thermal Foundation
+* Thermal Expansion
+* Thermal Dynamics
+* MineFactory Reloaded
+* Thaumcraft
+* BuildCraft
+
+Starting with `ThermalRecycling-1.7.10-0.1.0` the recipe list will be recorded into the Forge log during client startup.  The syntax of the output should be straight forward, though if it isn't let me know.
+
+A sample of what the log looks like is below:
 
 	CoFH API I see: 1.7.10R1.0.12
 	Adding recipes for items from [Vanilla Minecraft]
