@@ -1,5 +1,6 @@
 Starting with `ThermalRecycling-1.7.10-0.1.0` the recipe list will be recorded into the Forge log during client startup.  The syntax of the output should be straight forward, though if it isn't let me know.  A sample of what the log looks like is below:
 
+
 	[06:25:10] [Client thread/INFO] [recycling]: CoFH API I see: 1.7.10R1.0.12
 	[06:25:10] [Client thread/INFO] [recycling]: Adding recipes for items from [Vanilla Minecraft]
 	[06:25:10] [Client thread/INFO] [recycling]: Sawmill [1x Ladder] => [2x Sawdust]
