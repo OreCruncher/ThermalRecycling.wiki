@@ -1,4 +1,4 @@
-Supported mods (as of v0.1.0):
+Supported mods (as of v0.2.0):
 * Vanilla Minecraft
 * Thermal Foundation
 * Thermal Expansion
