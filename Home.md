@@ -21,6 +21,17 @@ Thermal Recycling is a Thermal Expansion 4.x add-on mod that creates additional 
 
 * Wish you had a metric crap-ton of Dirt for a massive fill project?  Swipe some saplings from your friend's tree farm and put them in a Pulverizer - 8 saplings = 1 Dirt.  (If your friend doesn't have a tree farm you can swipe his carrots, potatoes, and apples and convert *them* to Dirt.)
 
-###Targeted Mods
+###Supported Mods
+Mod support as of v0.2.2:
 
-Thermal Recycling is smart enough to recognize Vanilla Minecraft, Thermal Foundation, and Thermal Expansion.  Additional mod support can be added if there is enough demand.
+* Vanilla Minecraft
+* Thermal Foundation
+* Thermal Expansion
+* Thermal Dynamics
+* MineFactory Reloaded
+* Thaumcraft
+* BuildCraft
+* Railcraft
+* Forestry
+* Advanced Generators
+* EnderIO
