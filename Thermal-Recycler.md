@@ -1,0 +1,7 @@
+Starting with release v0.3.0ALPHA there is a new RF powered machine called the Thermal Recycler.  It's job in life is to take one or more items that are input, process them, and output component parts.  During this process there is a chance that parts will be lost or turned into scrap.  The engineers are still working out to make the process lossless, but they do not think it is possible.
+
+As a result of operations the Thermal Recycler can produce Scrap as a byproduct.  Scrap comes in three versions: Inferior, Standard, and Superior.  Combining this scrap in a crafting grid will allow you to make Scrap Boxes corresponding to the three versions of scrap.
+
+When a scrap box is equipped, you can right mouse click to use the box.  This action will destroy the box.  There is a good chance, however, that something special may happen.  Such things can include getting random items, potion effects, and enchanted books.
+
+Recipe support is currently limited to Vanilla, Thermal Expansion, MineFactory Reloaded, and Thermal Foundation.  A listing of what the Thermal Recycler will do can be found in the Forge trace log during startup.  I do not have any type of NEIIntegration, though it is on my list of things to do.
