@@ -25,6 +25,7 @@ The Thermal Recycler will not consume an item until it reaches 100% progress.  I
 
 ###Scrap Assessor
 ![Scrap Assessor](https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ScrapAssessorGui.png)![Scrap Assessor w/Decomposition Core](https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ScrapAssessorGuiDecomp.png)
+
 The Scrap Assessor is a non-powered device that allows you to find out what a Thermal Recycler will do with an item.  The image on the left does not have a Decomposition Core installed, so it will show what the Recycler would return when it scraps the item.
 
 The image on the right shows the Scrap Assessor with a Decomposition Core installed, and shows what items could be returned by a Thermal Recycler with a decomp core installed.  If the Recycler requires more than one of a given item to perform the recycle operation, the image in the Input slot will indicate the number of input items required.
