@@ -24,7 +24,7 @@ The machine has several states it reports visually as well as textually:
 The Thermal Recycler will not consume an item until it reaches 100% progress.  If an item is removed prior to that time operation will stop and progress will reset.
 
 ###Scrap Assessor
-![Scrap Assessor](https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ScrapAssessorGui.png)![Scrap Assessor w/Decomposition Core](https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ScrapAssessorGuiDecomp.png)
+![Scrap Assessor](https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ScrapAssessorGui.png) ![Scrap Assessor w/Decomposition Core](https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ScrapAssessorGuiDecomp.png)
 
 The Scrap Assessor is a non-powered device that allows you to find out what a Thermal Recycler will do with an item.  The image on the left does not have a Decomposition Core installed, so it will show what the Recycler would return when it scraps the item.
 
