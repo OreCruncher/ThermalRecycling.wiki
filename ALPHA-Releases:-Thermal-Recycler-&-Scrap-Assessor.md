@@ -1,4 +1,4 @@
-**NOTE:  The discussion below applies to the v0.3.1ALPHA release**
+**NOTE:  The discussion below applies to the v0.3.2ALPHA release**
 
 ###Thermal Recycler
 ![Thermal Recycler](https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ThermalRecyclerGuiDecomp.png)
@@ -13,11 +13,13 @@ Most any item can be placed into the input slot of the thermal recycler.  Some i
 
 You can attach piping and RF power mechanisms to the Thermal Recycler.  Items can only be inserted into the input slot, and extracted from the output slots.  The augment slot has to be manually manipulated by you.  The Recycler has an internal energy storage of 32000 RF, and will use 40RF/t during operations.  The device will charge at the rate of 120RF/t.
 
+The Extraction upgrade causes the Thermal Recycler to only accept scrap and scrapboxes.  The Recycler will then attempt to convert the scrap into metal dust that can be smelted into ingots.  The type of dust is dependent on the scrap - higher tiers of scrap gives better dusts.  If scrap boxes are used you get a bonus - each scrap box is worth 10 scrap during the scrapping process.  What each scrap and scrap box can be converted to can be discovered by placing the scrap into the Scrap Assessor with an Extraction upgrade.
+
 The machine has several states it reports visually as well as textually:
 
 * __Idle__ - the machine is not doing anything
-* __Active__ - the arrow will progress left to right indicating level of progress
-* __Jammed__ - the machine cannot fit any more items into the output slots.  Items have to be removed.
+* __Active__ - the arrow will progress left to right indicating level of progress.  During operation the machine will give off a green particle effect similar to that of the happy Villager animation.  Gotta go green!
+* __Jammed__ - the machine cannot fit any more items into the output slots.  Items have to be removed.  When in this state the Recycler will give off a red particle effect - similar to that of redstone ore blocks.
 * __No Power__ - the machine does not have enough energy to operate.  The power bar gives a visual indication about how much power it has.
 * __No Resources__ - the machine needs multiple items as input.  For example, to recycle oak logs requires 32 logs to be inserted.
 
