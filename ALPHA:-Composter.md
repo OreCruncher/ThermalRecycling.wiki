@@ -3,7 +3,7 @@
 ###Composter
 ![Composter](https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ComposterGui.png)
 
-The Composter is a non-powered device that helps make crops grow.  Through the magic of Composting brown material is combined with green material and some water to make bone meal.  The Composter uses this bone meal to make crops grow in a 9x9 area around it.
+The Composter is a non-powered device that helps make crops grow.  Through the magic of Composting brown material is combined with green material and some water to make bone meal.  The Composter uses this bone meal to make crops grow in a 9x9 area around it.  For it to operate it needs to see the sky - nothing can block it from above, and it needs to placed in a world that has a sky.
 
 To make the bone meal 1 brown ingredient is combined with 2 green ingredients and 100mb of water.  The resulting bone meal is placed in an internal slot that cannot be accessed by the player or by inventory transport systems.  The bone meal does NOT drop when the block is broken.  You cannot manually add bone meal - you need to have the Composter make it.
 
