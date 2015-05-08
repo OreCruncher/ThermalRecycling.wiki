@@ -28,6 +28,8 @@ The Composter has several operation states:
 * __Needs more water__ - the machine does not have enough water to process the brown and green ingredients in it's inventory.  Water splashing animation will play around the Composter while in this state.
 * __Can't see sky__ - the Composter is placed in a dimension that does not have sky, or there is a block above it that is obscuring visibility.
 
-As indicated above the Composter will scan the 9x9 area around it looking for anything that can be grown using bone meal (i.e. implements the IGrowable interface).  It only does this scan if there is bone meal available for it to use.  Roughly, it checks 10 blocks per second, or 1 block per 2 ticks.  Since there are 81 blocks in the scan area it can take 8 seconds to scan through the entire region.
+![Composter Working](https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ComposterWorking.png)
+
+As indicated above the Composter will scan the 9x9 area around it looking for anything that can be grown using bone meal (i.e. implements the IGrowable interface).  It only does this scan if there is bone meal available for it to use.  Roughly, it checks 10 blocks per second, or 1 block per 2 ticks.  Since there are 81 blocks in the scan area it can take 8 seconds to scan through the entire region.  The image shows the Composter working planted Wheat.  Notice the Waila HUD showing the wheat as having a BROWN compost value.
 
 The Composter __does not__ harvest crops or plant seeds.  This has to be done manually, or some other method of automation needs to be used.  I personally like Thaumcraft golems - they looks so productive when they do their tasks.
