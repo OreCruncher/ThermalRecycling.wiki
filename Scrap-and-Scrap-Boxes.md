@@ -9,11 +9,11 @@ When the Thermal Recycler processes an item there there are certain things that 
 * It turns to dust in the case of ingots and wood planks
 * Depending on scrap value it can be turned into one of three types of scrap
 
-There are three tiers of scrap: Inferior, Standard, and Superior.  Individual pieces of scrap can be placed into a Thermal Recycler that has a [Core: Extraction](https://github.com/OreCruncher/ThermalRecycling/wiki/ALPHA:-Thermal-Recycler) upgrade installed.  The Recycler will consume the scrap, and there is a chance that metallic dust will be produced.  There is also a good possibility that the scrap gets promoted to the next tier (roughly 20% chance).  The quality of the scrap determines the metallic dust produced: Inferior has chances of producing base metals, like iron and tin, whereas Superior scrap has chances of producing dusts for Lumium, Signalum, and Enderium.
+There are three tiers of scrap: Inferior, Standard, and Superior.  Individual pieces of scrap can be placed into a Thermal Recycler that has a [Core: Extraction](https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler) upgrade installed.  The Recycler will consume the scrap, and there is a chance that metallic dust will be produced.  There is also a good possibility that the scrap gets promoted to the next tier (roughly 20% chance).  The quality of the scrap determines the metallic dust produced: Inferior has chances of producing base metals, like iron and tin, whereas Superior scrap has chances of producing dusts for Lumium, Signalum, and Enderium.
 
 Scrap can also be placed into a crafting grid to make Scrap Boxes.  As with scrap there are three tiers of Scrap Box.  The quality of the box determines what effects it could have:
 
-* A Scrap Box can be placed into a [Thermal Recycler](https://github.com/OreCruncher/ThermalRecycling/wiki/ALPHA:-Thermal-Recycler) with the [Core: Extraction](https://github.com/OreCruncher/ThermalRecycling/wiki/ALPHA:-Thermal-Recycler) upgrade installed.  Because it is a Scrap Box it counts as nine scrap rather than the eight that were used to make it.
+* A Scrap Box can be placed into a [Thermal Recycler](https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler) with the [Core: Extraction](https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler) upgrade installed.  Because it is a Scrap Box it counts as nine scrap rather than the eight that were used to make it.
 
 * You can equip the Scrap Box and use it.  The Scrap Box will be removed, but you will get a surprise by opening it.  You can get stuff like you find in dungeon chests, magic books with at differing enchantment levels, potion effects, XP orbs, etc.
 
