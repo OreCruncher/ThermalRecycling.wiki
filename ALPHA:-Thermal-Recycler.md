@@ -3,17 +3,19 @@
 ###Thermal Recycler
 ![Thermal Recycler](https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ThermalRecyclerGuiDecomp.png)
 
-The Thermal Recycler is a machine that accepts items and breaks them down into smaller parts.  Without a core upgrade, the Thermal Recycler will scrap the item turning it into Inferior, Standard, or Superior scrap.  There is a chance, though, that the item will be lost and nothing will be gained.  The image above shows a Thermal Recycler with a Decomposition upgrade installed and it is currently in a jammed state - there isn't any more room in the output inventory to put new items.
+The Thermal Recycler is a machine that accepts items and breaks them down into smaller parts.  Without a core upgrade, the Thermal Recycler will scrap the item turning it into [Inferior](https://github.com/OreCruncher/ThermalRecycling/wiki/ALPHA:-Scrap-and-Scrap-Boxes), [Standard](https://github.com/OreCruncher/ThermalRecycling/wiki/ALPHA:-Scrap-and-Scrap-Boxes), or [Superior](https://github.com/OreCruncher/ThermalRecycling/wiki/ALPHA:-Scrap-and-Scrap-Boxes) scrap.  There is a chance, though, that the item will be lost and nothing will be gained.
 
-Scrap has it's uses.  Putting the scrap in a crafting grid in a circular pattern (just like a wooden chest) will create a scrap box.  The type of scrap box that is created is dependent on the scrap that is used.  When a scrap box is equipped, you can right mouse click to use the box.  This action will destroy the box.  There is a good chance, however, that something special may happen.  Such things can include getting random items, potion effects, and enchanted books.  Superior gives the best drops, followed by Standard and then Inferior.
+The Thermal Recycler has several operational modes depending on the core upgrade installed:
+
+* No core upgrade.  The Recycler operates in scrapping mode.  All items it accepts will be scrapped based on the items scrap quality rating.
+* Core: Decomposition.  The Recycler will attempt to break the item down into it's component parts.  During this process it is possible that a component could be lost, made into scrap, or turned into dust.
+* Core: Extraction.  The Recycler will only accept [Scrap](https://github.com/OreCruncher/ThermalRecycling/wiki/ALPHA:-Scrap-and-Scrap-Boxes) and [Scrap Boxes](https://github.com/OreCruncher/ThermalRecycling/wiki/ALPHA:-Scrap-and-Scrap-Boxes).  These have a chance of being converted into metallic dust, or converted into a higher tier piece of scrap.
 
 The recipes that the Thermal Recycler uses are obtained internally from the Minecraft recipe list.  The recipes that are used are filtered based on the mods that are supported by Thermal Recycling.  Furthermore, some recipes will be filtered out to avoid situations where an infinite supply of resource could be obtained with little work.  To assist you another machine called the Scrap Assessor can be used to give an analysis of what the Recycler will do with the item.
 
 Most any item can be placed into the input slot of the thermal recycler.  Some items are automatically block, such as ingots, blocks, and dusts as defined by the Forge Ore Dictionary.  You can find out what is blocked by using the Scrap Assessor.
 
 You can attach piping and RF power mechanisms to the Thermal Recycler.  Items can only be inserted into the input slot, and extracted from the output slots.  The augment slot has to be manually manipulated by you.  The Recycler has an internal energy storage of 32000 RF, and will use 40RF/t during operations.  The device will charge at the rate of 120RF/t.
-
-The Extraction upgrade causes the Thermal Recycler to only accept scrap and scrapboxes.  The Recycler will then attempt to convert the scrap into metal dust that can be smelted into ingots.  The type of dust is dependent on the scrap - higher tiers of scrap gives better dusts.  If scrap boxes are used you get a bonus - each scrap box is worth 10 scrap during the scrapping process.  What each scrap and scrap box can be converted to can be discovered by placing the scrap into the Scrap Assessor with an Extraction upgrade.
 
 The machine has several states it reports visually as well as textually:
 
