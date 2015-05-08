@@ -13,7 +13,7 @@ The Thermal Recycler has several operational modes depending on the core upgrade
 
 The recipes that the Thermal Recycler uses are obtained internally from the Minecraft recipe list.  The recipes that are used are filtered based on the mods that are supported by Thermal Recycling.  Furthermore, some recipes will be filtered out to avoid situations where an infinite supply of resource could be obtained with little work.  To assist you another machine called the Scrap Assessor can be used to give an analysis of what the Recycler will do with the item.
 
-Most any item can be placed into the input slot of the thermal recycler.  Some items are automatically block, such as ingots, blocks, and dusts as defined by the Forge Ore Dictionary.  You can find out what is blocked by using the Scrap Assessor.
+Most any item can be placed into the input slot of the thermal recycler.  Some items are automatically block, such as ingots, blocks, and dusts as defined by the Forge Ore Dictionary.  You can find out what is blocked by using the [Scrap Assessor](https://github.com/OreCruncher/ThermalRecycling/wiki/ALPHA:-Scrap-Assessor).
 
 You can attach piping and RF power mechanisms to the Thermal Recycler.  Items can only be inserted into the input slot, and extracted from the output slots.  The augment slot has to be manually manipulated by you.  The Recycler has an internal energy storage of 32000 RF, and will use 40RF/t during operations.  The device will charge at the rate of 120RF/t.
 
