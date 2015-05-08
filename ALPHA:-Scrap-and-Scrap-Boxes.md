@@ -1,6 +1,6 @@
 **NOTE:  The discussion below applies to the v0.3.3ALPHA release**
 
-###Scrap
+###Scrap and Scrap Boxes
 When the Thermal Recycler processes an item there there are certain things that can happen with a component:
 
 * It is lost
