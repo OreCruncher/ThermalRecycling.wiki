@@ -7,9 +7,9 @@ The Thermal Recycler is a machine that accepts items and breaks them down into s
 
 The Thermal Recycler has several operational modes depending on the core upgrade installed:
 
-* **No core upgrade.**  The Recycler operates in scrapping mode.  All items it accepts will be scrapped based on the items scrap quality rating.
-* **Core: Decomposition.**  The Recycler will attempt to break the item down into it's component parts.  During this process it is possible that a component could be lost, made into scrap, or turned into dust.
-* **Core: Extraction.**  The Recycler will only accept [Scrap](https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes) and [Scrap Boxes](https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes).  These have a chance of being converted into metallic dust, or converted into a higher tier piece of scrap.
+* __No core upgrade.__  The Recycler operates in scrapping mode.  All items it accepts will be scrapped based on the items scrap quality rating.
+* __Core: Decomposition.__  The Recycler will attempt to break the item down into it's component parts.  During this process it is possible that a component could be lost, made into scrap, or turned into dust.
+* __Core: Extraction.__  The Recycler will only accept [Scrap](https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes) and [Scrap Boxes](https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes).  These have a chance of being converted into metallic dust, or converted into a higher tier piece of scrap.
 
 The recipes that the Thermal Recycler uses are obtained internally from the Minecraft recipe list.  The recipes that are used are filtered based on the mods that are supported by Thermal Recycling.  Furthermore, some recipes will be filtered out to avoid situations where an infinite supply of resource could be obtained with little work.  To assist you another machine called the Scrap Assessor can be used to give an analysis of what the Recycler will do with the item.
 
