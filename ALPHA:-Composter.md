@@ -9,7 +9,7 @@ To make the bone meal 1 brown ingredient is combined with 2 green ingredients an
 
 Whether an item is brown or green can be determined by looking at tool tip information.  Also, if Waila is installed compost information, if any, is displayed in the information box it provides.  In general anything that sounds woodish, like saplings, leaves, and sawdust is considered brown.  Anything that seems squishy, like carrots, potatos, and apples are considered green.
 
-In the pciture above you can see oak saplings in the brown slot, and apples in the green slot.  The slots will only accept items that match the color of the boxes.  You cannot insert an item that it doesn't want.
+In the picture above you can see oak saplings in the brown slot, and apples in the green slot.  The slots will only accept items that match the color of the boxes.  You cannot insert an item that it doesn't want.
 
 Water can be supplied to the Composter by one of three different ways:
 
