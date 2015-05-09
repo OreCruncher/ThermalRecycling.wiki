@@ -1,5 +1,3 @@
-**NOTE:  The discussion below applies to the v0.3.3ALPHA release**
-
 ###Supported Mods
 Thermal Recycling has special code in place to recognize items from supported mods.  Mod items have been reviewed and classified into scrap value categories (None, Inferior/Poor, Standard, and Superior).  A best effort was made to avoid situations where an infinite recycle loop can be created.  Also, for some of the mods special handling was put in place to handle the extended NBT data on items to ensure they are scrapped appropriately.
 
@@ -19,3 +17,4 @@ The following are mods that are recognized by Thermal Recycling.  Mods that are 
 * Iron Chests
 * RFTools
 * Chicken Chunks
+* ExtrabiomesXL
