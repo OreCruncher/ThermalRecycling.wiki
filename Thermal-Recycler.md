@@ -1,5 +1,3 @@
-**NOTE:  The discussion below applies to the v0.3.3ALPHA release**
-
 ###Thermal Recycler
 ![Thermal Recycler](https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ThermalRecyclerGuiDecomp.png)
 
