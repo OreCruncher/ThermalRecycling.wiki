@@ -1,5 +1,5 @@
 ###Scrap and Scrap Boxes
-When the Thermal Recycler processes an item there there are certain things that can happen with a component:
+When the [Thermal Recycler](https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler) processes an item there there are certain things that can happen with a component:
 
 * It is lost
 * Debris is produced
