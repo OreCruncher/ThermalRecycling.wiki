@@ -1,5 +1,3 @@
-**NOTE:  The discussion below applies to the v0.3.3ALPHA release**
-
 ###Scrap Assessor
 ![Scrap Assessor](https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ScrapAssessorGui.png) ![Scrap Assessor w/Decomposition Core](https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ScrapAssessorGuiDecomp.png)
 
