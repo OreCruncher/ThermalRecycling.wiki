@@ -1,5 +1,3 @@
-**NOTE:  The discussion below applies to the v0.3.3ALPHA release**
-
 ###Block of Scrap
 
 ![Blocks of Scrap](https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ScrapBlocks.png)
