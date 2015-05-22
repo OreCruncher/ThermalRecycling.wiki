@@ -13,7 +13,7 @@ Water can be supplied to the Composter by one of three different ways:
 
 * Smack it with a water bucket.  This will empty the bucket into the internal water tank.
 * Pump water in from another source, like an aqueous accumulator.
-* Wait for it to rain.  When raining the Composter internal tank will automatically fill up.
+* Wait for it to rain.  If the Composter is placed in a compatible biome the internal tank will gradually fill with water when it rains.  If it is placed in a desert like biome or one where is snows all the time the Composter will not fill.
 
 (As an aside, water can be taken out of the Composter using an empty bucket, or pumped out using pipes.)
 
