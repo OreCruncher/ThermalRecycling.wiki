@@ -17,10 +17,10 @@ For a Wood Log, the scrapping recipe could produce a single piece of Sawdust.  T
 |Superior Scrap|-|-|-|-|-|-|
 
 Several things to note from the chart:
-+There is no chance to get Standard and Superior scrap directly from scrapping NONE items.  To have a chance to get those scrap items you will need to process the Inferior Scrap in a Thermal Recycler with an Extraction core installed.  Of course it is recommended to make Scrap Boxes first.
-+To maximize Inferior Scrap yield install a Resonant core.  There is a 8x more chance over no core installed, and just over 4x more than a Core: Decomposition (Basic).
-+If you want Debris in order to supplement a power system run the Thermal Recycler without a core.  The scrap operation is faster and has the highest yield of Debris.
-+For items such as logs and saplings the scrap output is Sawdust.  This means that Keep and Dust outcomes will always result in Sawdust.  Based on the chart above the better the core the more chance of getting Sawdust.
++ There is no chance to get Standard and Superior scrap directly from scrapping NONE items.  To have a chance to get those scrap items you will need to process the Inferior Scrap in a Thermal Recycler with an Extraction core installed.  Of course it is recommended to make Scrap Boxes first.
++ To maximize Inferior Scrap yield install a Resonant core.  There is a 8x more chance over no core installed, and just over 4x more than a Core: Decomposition (Basic).
++ If you want Debris in order to supplement a power system run the Thermal Recycler without a core.  The scrap operation is faster and has the highest yield of Debris.
++ For items such as logs and saplings the scrap output is Sawdust.  This means that Keep and Dust outcomes will always result in Sawdust.  Based on the chart above the better the core the more chance of getting Sawdust.
 
 Depending on what you are trying to accomplish you can prep the logs prior to scrapping.  Running a log through a Sawmill will produce 6 planks.  Each of those planks can be scrapped individually.  Furthermore, any Sawdust can be combined into Compressed Sawdust, smelted into Charcoal, and the resulting Charcoal run through the scrapping process.  Of course the Charcoal could be used as fuel in a power system.
 
