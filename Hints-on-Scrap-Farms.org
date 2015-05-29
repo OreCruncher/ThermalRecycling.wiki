@@ -26,3 +26,5 @@ Depending on what you are trying to accomplish you can prep the logs prior to sc
 
 To help automate the process of making Scrap Boxes and Compressed Sawdust use Thermal Expansion's Cyclic Assembler.  If you happen to have RFTools in the pack take a look at it's Crafter.  BuildCraft's Autocrafter is OK, but the Cyclic Assembler and RFTools Crafter are better suited for automation.
 
+Last word on the subject: Pistons.
+
