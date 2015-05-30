@@ -1,1 +1,1 @@
-Discuss at the [www.minecraftforums.net](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2411844-thermalrecycling-reduce-reuse-recycle)!
+Discuss at [www.minecraftforums.net](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2411844-thermalrecycling-reduce-reuse-recycle)!
