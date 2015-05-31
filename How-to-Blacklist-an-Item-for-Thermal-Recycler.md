@@ -26,7 +26,7 @@ As it applies to the two entries in the example above, the first will match Mine
 * If you wanted to block all dyes: "minecraft:dye:*"
 * If you wanted to only block bonemeal: "minecraft:dye:15"
 
-To make things easier you can enable debug tooltips by changing the "Enable debug logging" to true in the configuration file.  This will have the following effect:
+To make things easier figuring out what an item is named you can enable debug tooltips by changing the "Enable debug logging" to true in the configuration file.  This will have the following effect:
 
 * If Waila is installed, when you look at a block you will get extra debug information.  This information will include it's full name (i.e. Minecraft:cobblestone), any subtype information (i.e. Minecraft:wool:0 for white wool), what Forge OreDicitonary names it is associated with, and what Thermal Recycling thinks of it.
 * If NEI is installed hovering your mouse over the item in the display will show you the same tooltip information.
