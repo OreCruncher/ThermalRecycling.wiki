@@ -23,7 +23,7 @@ Various levels of decomposition cores can be crafted, each level granting specia
 
 Crafting of these cores is similar to that of the different tiers of Thermal Expansion machines.  You can use an appropriate machine frame while crafting the core, or an existing core can be upgraded using and upgrade recipe.
 
-Because of output variability the Scrap Assessor can be used to show the scrapping outcome when processing an item.  Hovering the cursor over an item in the Scrap Assessor output region will show lore that contains this probability information.  This information will change based on the level of decomposition core installed.
+Because of output variability the [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-Assessor][Scrap Assessor]] can be used to show the scrapping outcome when processing an item.  Hovering the cursor over an item in the [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-Assessor][Scrap Assessor]] output region will show lore that contains this probability information.  This information will change based on the level of decomposition core installed.
 
 (This lore can be disabled by changing the configuration settings in the config file.)
 
