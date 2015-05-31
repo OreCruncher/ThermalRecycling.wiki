@@ -10,7 +10,7 @@ Crafting of these cores is similar to that of the different tiers of Thermal Exp
 
 Because of the new dynamic that Scrap Assessor has been enhanced to show the outcome probability when processing a component.  Hovering over an item in the Scrap Assessor output region will show lore that contains this probability information.  This information will change based on the Core: Decomposition installed.
 
-(This lore can be disabled by changing the configuration settings in the config file.  The lore is generated server side, not client side.  Depending on how heavily a server is used turning the lore off could help with tick processing.)
+(This lore can be disabled by changing the configuration settings in the config file.)
 
 ###Creative Mode
 If you are playing in Creative Mode and want to spawn in the different Tiers of decomposition cores use the `/give` command:
