@@ -1,5 +1,3 @@
-###Core: Decomposition
-
 Various levels of decomposition cores can be crafted, each level granting special abilities to the scrapping process:
 
 * __Basic__ - This is the standard core that is already present.  Nothing is changed.
