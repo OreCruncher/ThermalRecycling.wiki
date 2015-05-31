@@ -6,9 +6,9 @@ The scrapping behavior of the [[https://github.com/OreCruncher/ThermalRecycling/
 The decomposition core allows the [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]] to break an item down into it's components (ingredients).  The extraction core allows for the extraction of dust resources from Scrap and Scrap Boxes.
 
 *** Extraction Core
-Extraction core operation is pretty straight forward.  When installed the [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]] will only accept Scrap and Scrap Boxes as input.  When processed the [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]] will convert the scrap item into some sort of dust based on the quality of the scrap.
+Extraction core operation is pretty straight forward.  When installed the [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]] will only accept [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes][Scrap and Scrap Boxes]] as input.  When processed the [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]] will convert the scrap item into some sort of dust based on the quality of the scrap.
 
-Extracting a Scrap Box is better than using the Scrap itself.  By default a Scrap Box gets a bonus when extracted, counting as 9 pieces of scrap rather than the 8 pieces it takes to make.  This bonus can be adjusted by changing the configuration file.
+Extracting a [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes][Scrap Box]] is better than using the [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes][Scrap]] itself.  By default a [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes][Scrap Box]] gets a bonus when extracted, counting as 9 pieces of scrap rather than the 8 pieces it takes to make.  This bonus can be adjusted by changing the configuration file.
 
 *** Decomposition Core
 Various levels of decomposition cores can be crafted, each level granting special abilities to the scrapping process:
@@ -26,7 +26,7 @@ Because of output variability the Scrap Assessor can be used to show the scrappi
 (This lore can be disabled by changing the configuration settings in the config file.)
 
 *** Creative Mode
-If you are playing in Creative Mode and want to spawn in the different Tiers of decomposition cores use the `/give` command:
+If you are playing in Creative Mode and want to spawn in the different Tiers of decomposition cores use the =/give= command:
 
 #+BEGIN_EXAMPLE
 /give OreCruncher recycling:ProcessingCore 1 0 {Level:0}
