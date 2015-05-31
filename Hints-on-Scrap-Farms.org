@@ -38,6 +38,15 @@ The operation of the [[https://github.com/OreCruncher/ThermalRecycling/wiki/Ther
 
 + Buffering input to the [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]] with Hoppers or BuildCraft chutes can make things "chatty" between the [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]] and those buffering devices.  On a small scale it doesn't add too much overhead, but in large scale farms it could cause lag issues for the server.
 
+*** Screen Shots
+These screenshots are of a scrap farm I built for performance profiling.  It is not the most efficient way to do things, but it should give you an idea of what is possible.
+
+The farm uses MineFactory Reloaded for harvesting vanilla Spruce trees.  The cows provide sewage which is converted to fertilizer to make the Spruce trees grow faster.  Sawmills cut the logs into planks, which in turn are fed into the Thermal Recyclers.  Debris and Sawdust are converted to fuel for the Steam Dynamos.  A series of Cyclic Assemblers combine the various scrap levels into Scrap Boxes which are fed to a dedicated Thermal Recycler with an Extraction core.  The output is then sent to the cache wall.
+
+[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/farm1.png]]
+
+[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/farm2.png]]
+
 *** Last words
 + Pistons
 + Forestry Crates
