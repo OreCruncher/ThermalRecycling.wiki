@@ -4,6 +4,7 @@ Reduce! Reuse! Recycle!
 ![](https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/in_action.png)
 
 Discussion thread on [MinecraftForums](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2411844-thermalrecycling-reduce-reuse-recycle).
+Official mod releases on [CurseForge](http://minecraft.curseforge.com/mc-mods/229666-thermal-recycling).
 
 **NOTE: The content of this Wiki is up-to-date with the latest BETA build on [CurseForge](http://minecraft.curseforge.com/mc-mods/229666-thermal-recycling).  Information related to ALPHA/work-in-progress items will be specifically called out.**
 
