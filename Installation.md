@@ -7,3 +7,5 @@ Installation of ThermalRecycling is pretty straight forward:
 * Run Minecraft at least once to force the config file to generate.
 
 * [Edit](https://github.com/OreCruncher/ThermalRecycling/wiki/Configuration-File) the `recycling.cfg` file based on needs.
+
+During startup a log file is created in the `./minecraft` directory.  This log file contains a list of recipes that the mod decided on as well as information related to the weight tables it uses for handling scrapping and Scrap Box usage.
