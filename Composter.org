@@ -21,7 +21,7 @@ To supply brown and green material you can manually place directly into the Comp
 The Composter has several operation states:
 
 |Status|Description|
-|------+-----------|
+|-------------+-----------|
 |Idle|The Composter is not doing anything|
 |Active|The Composter is in the process of turning brown and green ingredients into bone meal.  The arrow will progress left to right indicating level of progress.  The block will give off slight illumination indicating that it is active.|
 |Needs more water|The machine does not have enough water to process the brown and green ingredients in it's inventory.  Water splashing animation will play around the Composter while in this state.|
