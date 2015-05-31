@@ -13,3 +13,10 @@ Crafting of these cores is similar to that of the different tiers of Thermal Exp
 Because of the new dynamic that Scrap Assessor has been enhanced to show the outcome probability when processing a component.  Hovering over an item in the Scrap Assessor output region will show lore that contains this probability information.  This information will change based on the Core: Decomposition installed.
 
 (This lore can be disabled by changing the configuration settings in the config file.  The lore is generated server side, not client side.  Depending on how heavily a server is used turning the lore off could help with tick processing.)
+
+###Creative Mode
+If you are playing in Creative Mode and want to spawn in the different Tiers of decomposition cores use the `/give` command:
+
+    /give OreCruncher recycling:ProcessingCore 1 0 {Level:0}
+
+The command above would give the player OreCruncher one Core: Decomposition (Basic).  To give a higher tier core change the value of Level in the command: 0-Basic, 1-Hardened, 2-Reinforced, 3-Resonant, 4-Ethereal.  Note that if you give yourself an Ethereal core this way it will not have the enchantment glow, but it will still function.
