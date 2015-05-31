@@ -30,11 +30,11 @@ To help automate the process of making Scrap Boxes and Compressed Sawdust use Th
 *** Server Impacts
 The operation of the Thermal Recycler has been tuned toward farm situations where there is a large volume of repeat work that occurs.  Based on this here are some thoughts on server impacts:
 
-+ Giving a Thermal Recycler the same item type over and over has the smallest impact on the server.  What this means is if a Thermal Recycler is scrapping coal and you keep feeding it coal, it can reuse a lot of the cached information which minimizes the overhead of recalculation.
++ Giving a Thermal Recycler the same item type over and over has the smallest impact on the server.  What this means is if a Thermal Recycler is scrapping coal and you keep feeding it coal, it can reuse a lot of the cached information which minimizes the overhead of calculation.
 
 + The Thermal Recycler is smart enough to remember the last six different item types it scrapped.  So in our farm if the Thermal Recycler is scrapping carrots, potatoes, and wheat it will remember what it did for each of those and reuse any cached information.  It's not as efficient as the first case above, but again it is better than recalculating.
 
-+ Worse case is if a Thermal Recycler is getting different items and not matching what it just recently completed or doesn't match what's in its internal operation cache.  In this case the Thermal Recycler has to recalculate what it needs to do.  If the Thermal Recycler is not heavily used the impact is negligible.  If it is heavily used it's not efficient.  Segment the farm so that the piping system favors Recyclers based on item type.
++ Worse case is if a Thermal Recycler is getting different items and not matching what it just recently completed or doesn't match what's in its internal operation cache.  In this case the Thermal Recycler has to calculate what it needs to do.  If the Thermal Recycler is not heavily used the impact is negligible.  If it is heavily used it's not efficient.  Segment the farm so that the piping system favors Recyclers based on item type.
 
 + Buffering input to the Thermal Recycler with Hoppers or BuildCraft chutes can make things "chatty" between the Thermal Recycler and those buffering devices.  On a small scale it doesn't add too much overhead, but in large scale farms it could cause lag issues for the server.
 
