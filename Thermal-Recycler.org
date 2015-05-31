@@ -20,10 +20,12 @@ You can attach piping and RF power mechanisms to the Thermal Recycler.  Items ca
 
 The machine has several states it reports visually as well as textually:
 
-+ **Idle** - the machine is not doing anything
-+ **Active** - the arrow will progress left to right indicating level of progress.  During operation the machine will give off a green particle effect similar to that of the happy Villager animation.  Gotta go green!
-+ **Jammed** - the machine cannot fit any more items into the output slots.  Items have to be removed.  When in this state the Recycler will give off a red particle effect - similar to that of redstone ore blocks.
-+ **No Power** - the machine does not have enough energy to operate.  The power bar gives a visual indication about how much power it has.
-+ **No Resources** - the machine needs multiple items as input.  For example, to recycle oak logs requires 32 logs to be inserted.
+|Status|Description|
+|------+-----------|
+|Idle|The machine is not doing anything|
+|Active|The arrow will progress left to right indicating level of progress.  During operation the machine will give off a green particle effect similar to that of the happy Villager animation.  Gotta go green!|
+|Jammed|The machine cannot fit any more items into the output slots.  Items have to be removed.  When in this state the Recycler will give off a red particle effect - similar to that of redstone ore blocks.|
+|No Power|The machine does not have enough energy to operate.  The power bar gives a visual indication about how much power it has.|
+|No Resources|The machine needs multiple items as input.  For example, to recycle oak logs requires 32 logs to be inserted.|
 
 The Thermal Recycler will not consume an item until it reaches 100% progress.  If an item is removed prior to that time operation will stop and progress will reset.
