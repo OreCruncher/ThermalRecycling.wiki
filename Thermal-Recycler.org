@@ -7,8 +7,8 @@ The Thermal Recycler has several operational modes depending on the [[https://gi
 |Core|Energy Required|Description|
 |----+---------------+-----------|
 |No core|800|The Recycler operates in scrapping mode.  Items it accepts will be scrapped based on the items scrap quality rating.|
-|Core: Decomposition|1600|The Recycler will attempt to break the item down into it's component parts.  During this process it is possible that a component could be lost, made into scrap, or turned into dust.|
-|Core: Extraction|3200|The Recycler will only accept [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes][Scrap and Scrap Boxes]].  These have a chance of being converted into metallic dust, or converted into a higher tier piece of scrap.|
+|[[https://github.com/OreCruncher/ThermalRecycling/wiki/Processing-Cores][Core: Decomposition]]|1600|The Recycler will attempt to break the item down into it's component parts.  During this process it is possible that a component could be lost, made into scrap, or turned into dust.|
+|[[https://github.com/OreCruncher/ThermalRecycling/wiki/Processing-Cores][Core: Extraction]]|3200|The Recycler will only accept [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes][Scrap and Scrap Boxes]].  These have a chance of being converted into metallic dust, or converted into a higher tier piece of scrap.|
 
 The Recycler has an internal energy storage of 60000 RF.  The device will charge at the rate of 120RF/t, and will use 40RF/t during operations.  The use rate is constant meaning that depending on the core installed the time required to process an item will change.
 
