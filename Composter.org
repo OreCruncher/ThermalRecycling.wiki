@@ -1,4 +1,4 @@
-![Composter](https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ComposterGui.png)
+[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ComposterGui.png]]
 
 The Composter is a non-powered device that helps make crops grow.  Through the magic of Composting brown material is combined with green material and some water to make bone meal.  The Composter uses this bone meal to make crops grow in a 9x9 area around it.  For it to operate it needs to see the sky - nothing can block it from above, and it needs to placed in a world that has a sky.
 
@@ -20,13 +20,15 @@ To supply brown and green material you can manually place directly into the Comp
 
 The Composter has several operation states:
 
-* __Idle__ - the Composter is not doing anything
-* __Active__ - the Composter is in the process of turning brown and green ingredients into bone meal.  The arrow will progress left to right indicating level of progress.  The block will give off slight illumination indicating that it is active.
-* __Needs more water__ - the machine does not have enough water to process the brown and green ingredients in it's inventory.  Water splashing animation will play around the Composter while in this state.
-* __Can't see sky__ - the Composter is placed in a dimension that does not have sky, or there is a block above it that is obscuring visibility.
+|Status|Description|
+|------+-----------|
+|Idle|The Composter is not doing anything|
+|Active|The Composter is in the process of turning brown and green ingredients into bone meal.  The arrow will progress left to right indicating level of progress.  The block will give off slight illumination indicating that it is active.|
+|Needs more water|The machine does not have enough water to process the brown and green ingredients in it's inventory.  Water splashing animation will play around the Composter while in this state.|
+|Can't see sky|The Composter is placed in a dimension that does not have sky, or there is a block above it that is obscuring visibility.|
 
-![Composter Working](https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ComposterWorking.png)
+[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ComposterWorking.png]]
 
 As indicated above the Composter will scan the 9x9 area around it looking for anything that can be grown using bone meal (i.e. implements the IGrowable interface).  It only does this scan if there is bone meal available for it to use.  Roughly, it checks 10 blocks per second, or 1 block per 2 ticks.  Since there are 81 blocks in the scan area it can take 8 seconds to scan through the entire region.  The image shows the Composter working planted Wheat.  Notice the Waila HUD showing the wheat as having a BROWN compost value.
 
-The Composter __does not__ harvest crops or plant seeds.  This has to be done manually, or some other method of automation needs to be used.  I personally like Thaumcraft golems - they looks so productive when they do their tasks.
+The Composter **does not** harvest crops or plant seeds.  This has to be done manually, or some other method of automation needs to be used.  I personally like Thaumcraft golems - they looks so productive when they do their tasks.
