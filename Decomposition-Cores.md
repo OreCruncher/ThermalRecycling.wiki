@@ -1,4 +1,4 @@
-The scrapping behavior of the Thermal Recycler can be changed by installing a decomposition core.  Various levels of decomposition cores can be crafted, each level granting special abilities to the scrapping process:
+The scrapping behavior of the [Thermal Recycler](https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler) can be changed by installing a decomposition core.  Various levels of decomposition cores can be crafted, each level granting special abilities to the scrapping process:
 
 * __Basic__ - This is the standard core that is already present.  Nothing is changed.
 * __Hardened__ - This core reduces the chance of destroying an item or having it made into Debris by 50%.  As a consequence the chances of keeping a component, dusting, converted to scrap, etc. are increased.
