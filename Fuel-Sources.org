@@ -15,4 +15,4 @@ Some of the output of the scrapping process can be used as fuel in a furnace or 
 
 For comparison a piece of Coal has a burn time of 1600, and a Block of Coal has a burn time of 16000.  These values can be adjusted by settings in the configuration file.
 
-If [Advanced Generators](http://minecraft.curseforge.com/mc-mods/223622-advanced-generators) 0.9.13.72+ in the modpack Thermal Recycling will automatically register Debris and Block of Scrap as carbon sources for Syngas production.
+If [[http://minecraft.curseforge.com/mc-mods/223622-advanced-generators][Advanced Generators]] 0.9.13.72+ in the modpack Thermal Recycling will automatically register Debris and Block of Scrap as carbon sources for Syngas production.
