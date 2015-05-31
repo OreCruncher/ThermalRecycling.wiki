@@ -1,6 +1,6 @@
 *NOTE: This applies to the v0.3.6.1ALPHA release*
 
-It is possible to farm [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes][scrap].  Key is finding the right source material and setting up the right [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]] configurations to make the scrap.  Below are suggestions of what to look for and considerations when building a farm.  Your mileage may vary depending on what mods are in your modpack.
+It is possible to farm [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes][scrap]].  Key is finding the right source material and setting up the right [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]] configurations to make the scrap.  Below are suggestions of what to look for and considerations when building a farm.  Your mileage may vary depending on what mods are in your modpack.
 
 The discussion below assumes that the farm is producing Wood Logs and Saplings.  Mods such as MineFactory Reloaded and Forestry have mechanisms for automating such production.  I am sure there are other mods that do similar things.  The key is having some sort of renewable source of material to scrap.
 
