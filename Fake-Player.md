@@ -1,0 +1,1 @@
+Thermal Recycling uses a "fake player" when the Composter attempts to bone meal a crop.  The fake player is named "[ThermalRecycling]".
