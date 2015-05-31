@@ -28,6 +28,8 @@ Because of output variability the Scrap Assessor can be used to show the scrappi
 *** Creative Mode
 If you are playing in Creative Mode and want to spawn in the different Tiers of decomposition cores use the `/give` command:
 
-    /give OreCruncher recycling:ProcessingCore 1 0 {Level:0}
+#+BEGIN_EXAMPLE
+/give OreCruncher recycling:ProcessingCore 1 0 {Level:0}
+#+END_EXAMPLE
 
 The command above would give the player OreCruncher one Core: Decomposition (Basic).  To give a higher tier core change the value of Level in the command: 0-Basic, 1-Hardened, 2-Reinforced, 3-Resonant, 4-Ethereal.  Note that if you give yourself an Ethereal core this way it will not have the enchantment glow, but it will still function.
