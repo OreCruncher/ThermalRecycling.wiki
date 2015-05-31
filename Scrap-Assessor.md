@@ -1,5 +1,5 @@
-###Scrap Assessor
-![Scrap Assessor](https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ScrapAssessorGui.png) ![Scrap Assessor w/Decomposition Core](https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ScrapAssessorGuiDecomp.png)
+![Scrap Assessor](https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ScrapAssessorGui.png)
+![Scrap Assessor w/Decomposition Core](https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ScrapAssessorGuiDecomp.png)
 
 The Scrap Assessor is a non-powered device that allows you to find out what a [Thermal Recycler](https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler) will do with an item.  The image on the left does not have a Core: Decomposition upgrade installed, so it will show what the Recycler would return when it scraps the item.
 
