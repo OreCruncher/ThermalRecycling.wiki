@@ -1,10 +1,10 @@
 *NOTE: This applies to the v0.3.6.1ALPHA release*
 
-It is possible to farm scrap.  Key is finding the right source material and setting up the right Thermal Recycler configurations to make the scrap.  Below are suggestions of what to look for and considerations when building a farm.  Your mileage may vary depending on what mods are in your modpack.
+It is possible to farm scrap.  Key is finding the right source material and setting up the right [Thermal Recycler](https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler) configurations to make the scrap.  Below are suggestions of what to look for and considerations when building a farm.  Your mileage may vary depending on what mods are in your modpack.
 
 The discussion below assumes that the farm is producing Wood Logs and Saplings.  Mods such as MineFactory Reloaded and Forestry have mechanisms for automating such production.  I am sure there are other mods that do similar things.  The key is having some sort of renewable source of material to scrap.
 
-For a Wood Log, the scrapping recipe could produce a single piece of Sawdust.  The actual output is dependent on the core installed in the Thermal Recycler.  Below is a table of possible outcomes for items that have a scrap value of NONE:
+For a Wood Log, the scrapping recipe could produce a single piece of Sawdust.  The actual output is dependent on the core installed in the [Thermal Recycler](https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler).  Below is a table of possible outcomes for items that have a scrap value of NONE:
 
 |Outcome|No Core|Basic|Hardened|Reinforced|Resonant|Ethereal|
 |-------+-------+-----+--------+----------+--------+--------|
@@ -17,9 +17,9 @@ For a Wood Log, the scrapping recipe could produce a single piece of Sawdust.  T
 |Superior Scrap|-|-|-|-|-|-|
 
 Several things to note from the chart:
-+ There is no chance to get Standard and Superior scrap directly from scrapping NONE items.  To have a chance to get those scrap items you will need to process the Inferior Scrap in a Thermal Recycler with an Extraction core installed.  Of course it is recommended to make Scrap Boxes first.
++ There is no chance to get Standard and Superior scrap directly from scrapping NONE items.  To have a chance to get those scrap items you will need to process the Inferior Scrap in a [Thermal Recycler](https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler) with an Extraction core installed.  Of course it is recommended to make Scrap Boxes first.
 + To maximize Inferior Scrap yield install a Resonant core.  There is a 8x more chance over no core installed, and just over 4x more than a Core: Decomposition (Basic).
-+ If you want Debris in order to supplement a power system run the Thermal Recycler without a core.  The scrap operation is faster and has the highest yield of Debris.
++ If you want Debris in order to supplement a power system run the [Thermal Recycler](https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler) without a core.  The scrap operation is faster and has the highest yield of Debris.
 + The Hardened core is much better than the Basic core for scrapping and should be readily accessible.  If you have the resources skip the Basic core.
 + For items such as logs and saplings the scrap output is Sawdust.  This means that Keep and Dust outcomes will always result in Sawdust.  Based on the chart above the better the core the more chance of getting Sawdust.
 
@@ -28,18 +28,16 @@ Depending on what you are trying to accomplish you can prep the logs prior to sc
 To help automate the process of making Scrap Boxes and Compressed Sawdust use Thermal Expansion's Cyclic Assembler.  If you happen to have RFTools in the pack take a look at it's Crafter.  BuildCraft's Autocrafter is OK, but the Cyclic Assembler and RFTools Crafter are better suited for automation.
 
 *** Server Impacts
-The operation of the Thermal Recycler has been tuned toward farm situations where there is a large volume of repeat work that occurs.  Based on this here are some thoughts on server impacts:
+The operation of the [Thermal Recycler](https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler) has been tuned for farm situations where there is a large volume of repeat work that occurs.  Based on this here are some thoughts on server impacts:
 
-+ Giving a Thermal Recycler the same item type over and over has the smallest impact on the server.  What this means is if a Thermal Recycler is scrapping coal and you keep feeding it coal, it can reuse a lot of the cached information which minimizes the overhead of calculation.
++ Giving a [Thermal Recycler](https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler) the same item type over and over has the smallest impact on the server.  What this means is if a [Thermal Recycler](https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler) is scrapping coal and you keep feeding it coal, it can reuse a lot of the cached information which minimizes the overhead of calculation.
 
-+ The Thermal Recycler is smart enough to remember the last six different item types it scrapped.  So in our farm if the Thermal Recycler is scrapping carrots, potatoes, and wheat it will remember what it did for each of those and reuse any cached information.  It's not as efficient as the first case above, but again it is better than recalculating.
++ The [Thermal Recycler](https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler) is smart enough to remember the last six different item types it scrapped.  So in our farm if the [Thermal Recycler](https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler) is scrapping carrots, potatoes, and wheat it will remember what it did for each of those and reuse any cached information.  It's not as efficient as the first case above, but again it is better than recalculating.
 
-+ Worse case is if a Thermal Recycler is getting different items and not matching what it just recently completed or doesn't match what's in its internal operation cache.  In this case the Thermal Recycler has to calculate what it needs to do.  If the Thermal Recycler is not heavily used the impact is negligible.  If it is heavily used it's not efficient.  Segment the farm so that the piping system favors Recyclers based on item type.
++ Worse case is if a [Thermal Recycler](https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler) is getting different items and not matching what it just recently completed or doesn't match what's in its internal operation cache.  In this case the [Thermal Recycler](https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler) has to calculate what it needs to do.  If the [Thermal Recycler](https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler) is not heavily used the impact is negligible.  If it is heavily used it's not efficient.  Segment the farm so that the piping system favors Recyclers based on item type.
 
-+ Buffering input to the Thermal Recycler with Hoppers or BuildCraft chutes can make things "chatty" between the Thermal Recycler and those buffering devices.  On a small scale it doesn't add too much overhead, but in large scale farms it could cause lag issues for the server.
++ Buffering input to the [Thermal Recycler](https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler) with Hoppers or BuildCraft chutes can make things "chatty" between the [Thermal Recycler](https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler) and those buffering devices.  On a small scale it doesn't add too much overhead, but in large scale farms it could cause lag issues for the server.
 
 *** Last words
 + Pistons
 + Forestry Crates
-
-
