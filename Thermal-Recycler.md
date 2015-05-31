@@ -1,4 +1,3 @@
-###Thermal Recycler
 ![Thermal Recycler](https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ThermalRecyclerGuiDecomp.png)
 
 The Thermal Recycler is a machine that accepts items and breaks them down into smaller parts.  Without a core upgrade, the Thermal Recycler will scrap the item turning it into [Inferior](https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes), [Standard](https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes), or [Superior](https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes) scrap.  There is a chance, though, that the item will be lost and nothing will be gained.
