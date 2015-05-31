@@ -12,11 +12,11 @@ The Thermal Recycler has several operational modes depending on the [[https://gi
 
 The Recycler has an internal energy storage of 60000 RF.  The device will charge at the rate of 120RF/t, and will use 40RF/t during operations.  The use rate is constant meaning that depending on the core installed the time required to process an item will change.
 
-The recipes that the Thermal Recycler uses are obtained internally from the Minecraft recipe list.  The recipes that are used are filtered based on the mods that are supported by Thermal Recycling.  Furthermore, some recipes will be filtered out to avoid situations where an infinite supply of resource could be obtained with little work.  To assist you another machine called the Scrap Assessor can be used to give an analysis of what the Recycler will do with the item.
+The recipes that the Thermal Recycler uses are derived from the crafting recipes registered with Minecraft/Forge as well as specialized lists from supported mods.  Thermal Recycling essentially reverse engineers a recipe, removing anything from the output that could cause game imbalance.  The only recipes that Thermal Recycling will pay attention to are items from mods that are directly supported or have been whitelisted by the modpack author using the configuration file.  Use the [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-Assessor][Scrap Assessor]] to find out how an item will be handled by the Thermal Recycler.
 
-Most any item can be placed into the input slot of the thermal recycler.  Some items are automatically block, such as ingots, blocks, and dusts as defined by the Forge Ore Dictionary.  If you are unable to place an item in the input slot it is blocked.
+Most any item can be placed into the input slot of the Thermal Recycler.  Some items are automatically block, such as ingots, blocks, and dusts as defined by the Forge Ore Dictionary.  If you are unable to place an item in the input slot it is blocked.
 
-You can attach piping and RF power mechanisms to the Thermal Recycler.  Items can only be inserted into the input slot, and extracted from the output slots.  The core slot has to be manually manipulated by you.  
+You can attach piping and RF power mechanisms to the Thermal Recycler.  Items can only be inserted into the input slot, and extracted from the output slots.  The core upgrade slot has to be manually manipulated by you.  
 
 The machine has several states it reports visually as well as textually:
 
