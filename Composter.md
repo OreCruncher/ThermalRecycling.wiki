@@ -1,4 +1,3 @@
-###Composter
 ![Composter](https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ComposterGui.png)
 
 The Composter is a non-powered device that helps make crops grow.  Through the magic of Composting brown material is combined with green material and some water to make bone meal.  The Composter uses this bone meal to make crops grow in a 9x9 area around it.  For it to operate it needs to see the sky - nothing can block it from above, and it needs to placed in a world that has a sky.
