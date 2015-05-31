@@ -2,7 +2,7 @@
 
 The Thermal Recycler is a machine that accepts items and breaks them down into smaller parts.  Without a core upgrade, the Thermal Recycler will scrap the item turning it into [Inferior](https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes), [Standard](https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes), or [Superior](https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes) scrap.  There is a chance, though, that the item will be lost and nothing will be gained.
 
-The Thermal Recycler has several operational modes depending on the core upgrade installed:
+The Thermal Recycler has several operational modes depending on the [core upgrade](https://github.com/OreCruncher/ThermalRecycling/wiki/Processing-Cores) installed:
 
 * __No core upgrade.__  The Recycler operates in scrapping mode.  Items it accepts will be scrapped based on the items scrap quality rating.
 * __Core: Decomposition.__  The Recycler will attempt to break the item down into it's component parts.  During this process it is possible that a component could be lost, made into scrap, or turned into dust.
