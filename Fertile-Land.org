@@ -1,5 +1,7 @@
 *NOTE: This applies to v0.3.7.xALPHA*
 
+|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/Material1.png]]|Handful of Worms|
+
 Fertile Land can grow Crops and Reeds without the need of irrigation.  Also, Crops planted on Fertile Land are immune to trampling.  The Fertile Land block can be placed into the world like normal blocks, and can be harvested by Silktouch items.  If a Fertile Land block is broken by non-Silktouch means it will drop a dirt block.
 
 To create Fertile Land you will need a Handful of Worms.  Worms are gathered by breaking *Grass* blocks.  Each Grass block that breaks has a chance of dropping a Handful of Worms.  The player has to break the block using a non-Silktouch item - explosions and machine harvesting will not drop worms.  The chance of dropping worms can be modified by changing the configuration file.
