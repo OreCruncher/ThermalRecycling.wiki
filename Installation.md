@@ -1,3 +1,5 @@
+The mod is supported on Oracle Java 7 and 8.  If you use another brand of JRE your experience may vary.
+
 Thermal Recycling is built using [Forge 10.13.2.1291](http://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.7.10.html).  It is the recommended Forge build at the time of this writing.  Some players have used later versions of Forge with success, but your experience may vary.
 
 Thermal Recycling requires Thermal Expansion 4.x to be apart of the modpack.  [Thermal Expansion 4.x](http://teamcofh.com/downloads/) has it's own dependency requirements.  They are noted toward the bottom of the linked page.
