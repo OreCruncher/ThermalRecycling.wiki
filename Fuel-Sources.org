@@ -10,6 +10,7 @@ Some of the output of the scrapping process can be used as fuel in a furnace or 
 |Superior Scrap Box|16000|
 |Debris|200|
 |Block of Scrap|2000|
+|Paper Log (v0.3.7.xALPHA)|800|
 
 For comparison a piece of Coal has a burn time of 1600, and a Block of Coal has a burn time of 16000.  These values can be adjusted by settings in the configuration file.
 
