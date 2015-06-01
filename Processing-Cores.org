@@ -1,7 +1,7 @@
 The scrapping behavior of the [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]] can be changed by installing a processing core.  There are two types of processing cores available:
 
-|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/ProcessingCore0.png]]|Core: Decomposition|
-|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/ProcessingCore1.png]]|Core: Extraction|
+|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/ProcessingCore0.png|width=32px]]|Core: Decomposition|
+|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/ProcessingCore1.png|width=32px]]|Core: Extraction|
 
 The decomposition core allows the [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]] to break an item down into it's components (ingredients).  The extraction core allows for the extraction of dust resources from Scrap and Scrap Boxes.
 
