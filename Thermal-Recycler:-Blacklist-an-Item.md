@@ -1,5 +1,3 @@
-*This discussion applies to v0.3.6.2ALPHA+*
-
 Modpack authors now have the ability to blacklist items from the Thermal Recycler.  When blacklisted the item cannot be inserted into the [Thermal Recycler](https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler) or the [Scrap Assessor](https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-Assessor).  The most common need of blacklisting is if a modpack author feels that an item is too easy to produce for the amount of scrap that is generated.
 
 By default the configuration entry will look something like:
