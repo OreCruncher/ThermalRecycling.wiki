@@ -1,5 +1,3 @@
-**This applies to v0.3.6.xALPHA releases**
-
 Some of the output of the scrapping process can be used as fuel in a furnace or other machines that take furnace fuel, such as a Steam Dynamo.  The table below outlines the fuel possibilities.
 
 |Source|Burn Time|
