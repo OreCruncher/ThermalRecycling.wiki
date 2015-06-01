@@ -16,8 +16,6 @@ Scrap can also be placed into a crafting grid to make Scrap Boxes.  As with scra
 
 The only use for Debris is placing them into a crafting grid in a 3x3 pattern to make a [Block of Scrap](https://github.com/OreCruncher/ThermalRecycling/wiki/Block-of-Scrap).  It is similar to dirt hardness and resistance wise, and good for filling up large holes.  If you are a heavy user of BuildCraft quarries you know what I mean.
 
-###v0.3.6.xALPHA
-
 Debris is worth 200 fuel units in a furnace or anything else that consumes furnace fuel, like a Steam Dynamo. If you have Advanced Generators 0.9.13.72+ in your modpack Debris acts as a carbon source for Syngas production.
 
 (For comparison a piece of coal is worth 1600 fuel units.)
