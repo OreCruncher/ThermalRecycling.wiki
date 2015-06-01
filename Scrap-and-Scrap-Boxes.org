@@ -1,4 +1,4 @@
-|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrap0.png]]|Inferior Scrap|
+|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrap0.png|width=32px]]|Inferior Scrap|
 |[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrapBox0.png]]|Inferior Scrap Box|
 |[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrap1.png]]|(Standard) Scrap|
 |[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrapBox1.png]]|(Standard) Scrap Box|
