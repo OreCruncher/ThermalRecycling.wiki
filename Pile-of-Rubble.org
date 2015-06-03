@@ -8,4 +8,17 @@ Piles of Rubble can be found in the various tunnels and caves that exist under g
 
 The loot table for the Pile of Rubble is registered with the ChestGenHook infrastructure using the name "pileOfRubble".  The list can be modified by other mods, or scripting tools like MineTweaker.
 
-You can disable this world generation feature by editing the configuration file.
+You can modify the behavior of this feature by changing settings in the configuration file:
+
+#+BEGIN_QUOTE
+rubble {
+    # Attempts per chunk to place rubble piles (higher more frequent discovery) [range: 0 ~ 2147483647, default: 80]
+    I:Density=80
+
+    # Enable/Disable Pile of Rubble worldgen [default: false]
+    B:Disable=false
+
+    # Number of stacks to drop when rubble pile is broken [range: 0 ~ 2147483647, default: 3]
+    I:"Number of Drops"=3
+}
+#+END_QUOTE
