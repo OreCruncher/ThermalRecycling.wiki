@@ -2,6 +2,8 @@
 
 [[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/pile_of_rubble.png]]
 
-Piles of Rubble can be found in the various tunnels and caves that exist under ground.  The pile can be broken using a pick axe.  When broke it will drop a random collection of potentially useful items, such as coal, torches, and food.  The Pile of Rubble cannot be Silktouched and has to be broken to get the drops.
+Think you are the only one to lose items when mining?  Sometimes the loss of someone else can be your gain...
+
+Piles of Rubble can be found in the various tunnels and caves that exist under ground.  The pile can be broken using a pick axe.  When broke it will drop a random collection of potentially useful items, such as coal, torches, and food.  The Pile of Rubble cannot be Silktouched.
 
 The loot table for the Pile of Rubble is registered with the ChestGenHook infrastructure using the name "pileOfRubble".  The list can be modified by other mods, or scripting tools like MineTweaker.
