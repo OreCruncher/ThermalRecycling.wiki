@@ -10,7 +10,7 @@ The loot table for the Pile of Rubble is registered with the ChestGenHook infras
 
 You can modify the behavior of this feature by changing settings in the configuration file:
 
-#+BEGIN_QUOTE
+#+BEGIN_EXAMPLE
 rubble {
     # Attempts per chunk to place rubble piles (higher more frequent discovery) [range: 0 ~ 2147483647, default: 80]
     I:Density=80
@@ -21,4 +21,4 @@ rubble {
     # Number of stacks to drop when rubble pile is broken [range: 0 ~ 2147483647, default: 3]
     I:"Number of Drops"=3
 }
-#+END_QUOTE
+#+END_EXAMPLE
