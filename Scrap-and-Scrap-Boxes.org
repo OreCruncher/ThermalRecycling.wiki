@@ -30,3 +30,13 @@ Debris can be used to make Blocks of Scrap.  Place them into a crafting grid in 
 Debris is worth 200 fuel units in a furnace or anything else that consumes furnace fuel, like a Steam Dynamo. If you have Advanced Generators 0.9.13.72+ in your modpack Debris acts as a carbon source for Syngas production.
 
 (For comparison a piece of coal is worth 1600 fuel units.)
+
+***v0.3.8.xALPHA+
+You can use Scrap and Scrap Boxes as repair agents (right slot) in an Anvil.  The amount of damage repaired and the XP required is determined by the quality of the Scrap or Scrap Box as indicated in the table above.
+
+The behavior of the repair operation differs in the following way:
+
++ The amount of XP required for the repair operation is flat, meaning it will cost that amount of XP regardless of the amount of damage repaired or the enchantments that are on the item.
++ The more Scrap / Scrap Boxes you have in the right slot of the anvil the more damage will be repaired in the operation.  The operation will only consume the amount of repair material necessary to repair the item.
++ Depending on amount of damage repaired there may be some wasted scrap.  For example, if you have an Iron Pick with 4 damage it will take two Inferior scrap to repair since each piece of scrap repairs 3 points of damage.
++ The anvil is only damaged once in the operation.
