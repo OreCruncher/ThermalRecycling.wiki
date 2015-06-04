@@ -31,7 +31,7 @@ Debris is worth 200 fuel units in a furnace or anything else that consumes furna
 
 (For comparison a piece of coal is worth 1600 fuel units.)
 
-***v0.3.8.xALPHA+
+*** v0.3.8.xALPHA+
 You can use Scrap and Scrap Boxes as repair agents (right slot) in an Anvil.  The amount of damage repaired and the XP required is determined by the quality of the Scrap or Scrap Box as indicated in the table above.
 
 The behavior of the repair operation differs in the following way:
