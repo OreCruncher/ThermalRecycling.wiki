@@ -1,4 +1,4 @@
-[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/Material1.png|width=32px]]|Handful of Worms|
+|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/Material1.png|width=32px]]|Handful of Worms|
 
 Fertile Land can grow Crops and Reeds without the need of irrigation.  Also, Crops planted on Fertile Land are immune to trampling.  The Fertile Land block can be placed into the world like normal blocks, and can be harvested by Silktouch items.  If a Fertile Land block is broken by non-Silktouch means it will drop a dirt block.  Fertile Land looks like Minecraft Farmland.
 
