@@ -8,7 +8,7 @@
 |[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrapBox2.png|width=32px]]|Superior Scrap Box|243|6|
 |[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/Debris0.png|width=32px]]|Debris|-|-|
 
-***v0.3.8.xALPHA+*
+**v0.3.8.xALPHA+*
 
 When the [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]] processes an item there there are certain things that can happen with a component:
 
