@@ -1,5 +1,3 @@
-*Applies to v0.3.7.2ALPHA+*
-
 [[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/pile_of_rubble.png]]
 
 Think you are the only one to lose items when mining?  Sometimes the loss of someone else can be your gain...
