@@ -14,4 +14,4 @@ The range units is in blocks.  For example if you set the merge range to 2 any c
 The merge may not happen right away.  There are several things which may delay a merge:
 
 + The merge operations do not occur every tick.  Operations are staggered to prevent lagging the server.
-+ There is a decay timer on dropped items.  Once the decay timer expires the items can merge.
++ There is a pickup delay on dropped items.  Once the delay expires the items can merge.
