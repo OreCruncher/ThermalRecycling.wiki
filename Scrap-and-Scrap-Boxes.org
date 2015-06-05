@@ -1,11 +1,11 @@
 |Icon|Name|Repair Amount*|XP Levels Required*|
 |----+----+-------------+-----------|
-|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrap0.png|width=32px]]|Inferior Scrap|3|2|
-|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrapBox0.png|width=32px]]|Inferior Scrap Box|27|2|
-|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrap1.png|width=32px]]|(Standard) Scrap|9|3|
-|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrapBox1.png|width=32px]]|(Standard) Scrap Box|81|3|
-|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrap2.png|width=32px]]|Superior Scrap|27|4|
-|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrapBox2.png|width=32px]]|Superior Scrap Box|243|4|
+|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrap0.png|width=32px]]|Inferior Scrap|15|3|
+|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrapBox0.png|width=32px]]|Inferior Scrap Box|135|3|
+|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrap1.png|width=32px]]|(Standard) Scrap|30|4|
+|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrapBox1.png|width=32px]]|(Standard) Scrap Box|270|4|
+|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrap2.png|width=32px]]|Superior Scrap|60|5|
+|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrapBox2.png|width=32px]]|Superior Scrap Box|540|5|
 |[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/Debris0.png|width=32px]]|Debris|-|-|
 
 *NOTE: Repair and XP amount are for v0.3.8.xALPHA+*
