@@ -17,3 +17,7 @@ The following are mods that are recognized by Thermal Recycling.  Mods that are 
 * RFTools
 * Chicken Chunks
 * ExtrabiomesXL
+* Simply Jetpacks
+* Solar Flux
+* RF Drills
+* RF Windmills
