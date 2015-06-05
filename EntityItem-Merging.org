@@ -1,4 +1,4 @@
-*Applied to v0.3.8.1ALPHA+*
+*Applies to v0.3.8.1ALPHA+*
 
 Thermal Recycling is capable of merging EntityItems that are laying on the ground into larger stacks.  The purpose is to reduce the number of entities that have to be ticked and managed by Minecraft.  This is useful for server configuration where a number of blocks are left on the ground to decay, whether by accident or intent.
 
