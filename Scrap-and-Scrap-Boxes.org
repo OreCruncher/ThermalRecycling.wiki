@@ -41,7 +41,7 @@ The behavior of the repair operation differs in the following way:
 + Depending on amount of damage repaired there may be some wasted scrap.  For example, if you have an Iron Pick with 4 damage it will take two Inferior scrap to repair since each piece of scrap repairs 3 points of damage.
 + The anvil is only damaged once in the operation.
 
-You can also rename an item using Scrap as a repair agent.  When done this way the cost of rename is 5 XP Levels and will cost 1 Scrap/Scrap Box.  The most cost effective way to rename an item is to use Inferior Scrap as the agent.
+You can also rename an item using Scrap as a repair agent.  When done this way the cost of rename is 3 XP Levels and will cost 1 Scrap/Scrap Box.  The most cost effective way to rename an item is to use Inferior Scrap as the agent.
 
 The ability to use Scrap/Scrap Boxes as repair agents in an Anvil can be disabled by changing the configuration file:
 
