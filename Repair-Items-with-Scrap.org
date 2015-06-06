@@ -1,5 +1,3 @@
-*** v0.3.8.xALPHA+
-
 |Icon|Name|Repair Amount*|XP Levels Required*|
 |----+----+-------------+-----------|
 |[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrap0.png|width=32px]]|Inferior Scrap|15|3|
