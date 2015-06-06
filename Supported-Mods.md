@@ -21,3 +21,4 @@ The following are mods that are recognized by Thermal Recycling.  Mods that are 
 * Solar Flux
 * RF Drills
 * RF Windmills
+* Redstone Arsenal
