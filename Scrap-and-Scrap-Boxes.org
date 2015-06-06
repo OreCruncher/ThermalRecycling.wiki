@@ -1,4 +1,4 @@
-|Icon|Name|Repair Amount*|XP Levels Required*|
+|Icon|Name|Repair Amount|XP Levels Required|
 |----+----+-------------+-----------|
 |[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrap0.png|width=32px]]|Inferior Scrap|15|3|
 |[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrapBox0.png|width=32px]]|Inferior Scrap Box|135|3|
@@ -8,7 +8,7 @@
 |[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrapBox2.png|width=32px]]|Superior Scrap Box|540|5|
 |[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/Debris0.png|width=32px]]|Debris|-|-|
 
-*NOTE: Repair and XP amount are for v0.3.8.xALPHA+*
+(Information on repairing can be found [[https://github.com/OreCruncher/ThermalRecycling/wiki/Repair-Items-with-Scrap][here]])
 
 When the [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]] processes an item there there are certain things that can happen with a component:
 
