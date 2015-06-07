@@ -22,3 +22,5 @@ The following are mods that are recognized by Thermal Recycling.  Mods that are 
 * RF Drills
 * RF Windmills
 * Redstone Arsenal
+* Redstone Armory
+* Applied Energistics 2 rv2
