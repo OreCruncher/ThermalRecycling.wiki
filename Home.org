@@ -33,7 +33,7 @@ Some other highlights for Thermal Recycling:
 
 [[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/pile_of_rubble.png]]
 
-Further information about these machines can be found on the [[https://github.com/OreCruncher/ThermalRecycling/wiki][Wiki]].   A complete list of supported mods can be found [[https://github.com/OreCruncher/ThermalRecycling/wiki/Supported-Mods][here]].
+Further information about Thermal Recycling can be found on the [[https://github.com/OreCruncher/ThermalRecycling/wiki][Wiki]].   A complete list of supported mods can be found [[https://github.com/OreCruncher/ThermalRecycling/wiki/Supported-Mods][here]].
 
 *I would like to hear from you!*  Feel free to PM any comments.  Also, if you have a suggestion for improving the mod go to the projects [[https://github.com/OreCruncher/ThermalRecycling/issues][Issue]] page and create an entry. 
 
