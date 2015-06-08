@@ -31,6 +31,8 @@ Some other highlights for Thermal Recycling:
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Pile-of-Rubble][Pile of Rubble]].  Find these underground when mining.  Break them to get random items.
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Repair-Items-with-Scrap][Better than Bondo]]!  Use Scrap/Scrap Boxes to repair/rename items in an Anvil.
 
+[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/pile_of_rubble.png]]
+
 Further information about these machines can be found on the [[https://github.com/OreCruncher/ThermalRecycling/wiki][Wiki]].   A complete list of supported mods can be found [[https://github.com/OreCruncher/ThermalRecycling/wiki/Supported-Mods][here]].
 
 *I would like to hear from you!*  Feel free to PM any comments.  Also, if you have a suggestion for improving the mod go to the projects [[https://github.com/OreCruncher/ThermalRecycling/issues][Issue]] page and create an entry. 
