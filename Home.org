@@ -1,0 +1,40 @@
+###Welcome to Recycling, Thermally!
+Reduce! Reuse! Recycle!
+
+[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/in_action.png]]
+
+Discussion thread on [[http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2411844-thermalrecycling-reduce-reuse-recycle][MinecraftForums]].
+
+Official mod releases on [[http://minecraft.curseforge.com/mc-mods/229666-thermal-recycling][CurseForge]].
+
+**NOTE: The content of this Wiki is up-to-date with the latest BETA build on [[http://minecraft.curseforge.com/mc-mods/229666-thermal-recycling][CurseForge]].  Information related to ALPHA/work-in-progress items will be specifically called out.**
+
+Tired of accidentally creating 1e64 Pneumatic Servos when building machines in an Applied Energistics crafting grid? Have a bunch of iron and diamond armor looted from dungeon chests that you wish you can break apart? Have a bunch of metal blocks you want to combine to make new alloys, but don't want to break them into ingots, first? Well, this mod is for you!
+
+Thermal Recycling is a Thermal Expansion 4.x add-on mod that adds several machines that can process all that extra stuff to produce raw materials and do useful things:
+
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]] - breaks an item down into it's component parts, or converts them to scrap which can be used for other things.
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-Assessor][Scrap Assessor]] - allows you to see how an item will be processed based on the processing core installed.
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Composter][Composter]] - takes green and brown material as input and accelerates crop growth around the block.
+
+[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ComposterWorking.png]]
+
+For a lot of basic items additional Redstone Furnace, Pulverizer, Sawmill, and Induction Smelter recipes are added so that ingredients can be recovered.  For example, pulverizing an Iron Door will give back 6 Iron Dust.  These recipes show up in the normal fashion with NEI.
+
+The recipes for Thermal Recycler are not available via NEI because of the high variability of what it can produce.To get these recipes use the Scrap Assessor with the corresponding upgrade.
+
+Some other highlights for Thermal Recycling:
+
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Paper-Logs][Paper Logs and Paper Log Maker]].  Used to make furnace fuel from paper.
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Fertile-Land][Fertile Land]].  Immune to trampling and doesn't need irrigation.  Craft using worms that are found when digging up Grass blocks.
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Pile-of-Rubble][Pile of Rubble]].  Find these underground when mining.  Break them to get random items.
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Repair-Items-with-Scrap][Better than Bondo]]!  Use Scrap/Scrap Boxes to repair/rename items in an Anvil.
+
+Further information about these machines can be found on the [[https://github.com/OreCruncher/ThermalRecycling/wiki][Wiki]].   A complete list of supported mods can be found [[https://github.com/OreCruncher/ThermalRecycling/wiki/Supported-Mods][here]].
+
+I would like to hear from you!  Feel free to PM any comments.  Also, if you have a suggestion for improving the mod go to the projects [[https://github.com/OreCruncher/ThermalRecycling/issues][Issue]] page and create an entry. 
+
+If you find a bug the best place to get let me know about it is the [[https://github.com/OreCruncher/ThermalRecycling/issues][Issue tracker]].  This allows others from different sites to see the problem and allows me to track it in a better way.  If you have general questions related to game play or want to share your experience with other players there is a thread for the mod on [[http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2411844-thermalrecycling-reduce-reuse-recycle][MinecraftForums]] that you can use. 
+
+###Donations
+I am fortunate in life and I believe in paying it forward.  Instead of asking for donations, I ask that you give to causes that improve the world, or to volunteer locally.
