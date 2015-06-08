@@ -33,9 +33,9 @@ Some other highlights for Thermal Recycling:
 
 Further information about these machines can be found on the [[https://github.com/OreCruncher/ThermalRecycling/wiki][Wiki]].   A complete list of supported mods can be found [[https://github.com/OreCruncher/ThermalRecycling/wiki/Supported-Mods][here]].
 
-I would like to hear from you!  Feel free to PM any comments.  Also, if you have a suggestion for improving the mod go to the projects [[https://github.com/OreCruncher/ThermalRecycling/issues][Issue]] page and create an entry. 
+*I would like to hear from you!*  Feel free to PM any comments.  Also, if you have a suggestion for improving the mod go to the projects [[https://github.com/OreCruncher/ThermalRecycling/issues][Issue]] page and create an entry. 
 
-If you find a bug the best place to get let me know about it is the [[https://github.com/OreCruncher/ThermalRecycling/issues][Issue tracker]].  This allows others from different sites to see the problem and allows me to track it in a better way.  If you have general questions related to game play or want to share your experience with other players there is a thread for the mod on [[http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2411844-thermalrecycling-reduce-reuse-recycle][MinecraftForums]] that you can use. 
+*If you find a bug the best place to get let me know about it is the [[https://github.com/OreCruncher/ThermalRecycling/issues][Issue tracker]].*  This allows others from different sites to see the problem and allows me to track it in a better way.  If you have general questions related to game play or want to share your experience with other players there is a thread for the mod on [[http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2411844-thermalrecycling-reduce-reuse-recycle][MinecraftForums]] that you can use. 
 
 *** Donations
 I am fortunate in life and I believe in paying it forward.  Instead of asking for donations, I ask that you give to causes that improve the world, or to volunteer locally.
