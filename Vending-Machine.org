@@ -1,0 +1,11 @@
+*NOTE: This applies to the v0.3.9.2ALPHA release*
+
+#+BEGIN_QUOTE
+One man's trash is another man's treasure.
+#+END_QUOTE
+
+Sometimes the best thing you can do with an unused items is to trade it to someone else for something you value.  To assist in this endeavor I present the Vending Machine.
+
+[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/vending_initial_placement.png]]
+
+When placed it looks like an unused crate that has been place upright on it's side.
