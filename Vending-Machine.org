@@ -12,4 +12,4 @@ When placed it looks like an unused crate that has been place upright on it's si
 
 [[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/vending_configure.png]]
 
-The Vending Machine can be configured for up to six different trades.  Each trade is comprised of three different slots: two ask slots and one offer slot.  The ask slots define what a player would give in return for the item(s) in the offer slot.
+The Vending Machine can be configured for up to six different trades.  Each trade is comprised of three different slots: two ask slots and one offer slot.  The ask slots define what a player would give in return for the item(s) in the offer slot.  In the image above a player can give one gold bar and 5 gold nuggets and recieve 16 obsidian in return.
