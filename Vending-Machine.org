@@ -4,7 +4,7 @@
 One man's trash is another man's treasure.
 #+END_QUOTE
 
-Sometimes the best thing you can do with an unused items is to trade it to someone else for something you value.  To assist in this endeavor I present the Vending Machine.
+Sometimes the best thing you can do with an unused item is to trade it to someone else for something you value.  To assist in this endeavor I present the Vending Machine.
 
 [[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/vending_initial_placement.png]]
 
