@@ -13,3 +13,7 @@ When placed it looks like an unused crate that has been place upright on it's si
 [[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/vending_configure.png]]
 
 The Vending Machine can be configured for up to six different trades.  Each trade is comprised of three different slots: two ask slots and one offer slot.  The ask slots define what a player would give in return for the item(s) in the offer slot.  In the image above a player can give one Gold Ingot and 5 Gold Nuggets and recieve 16 Obsidian in return.  Also, if a player wanted that Bookshelf they can give some Iron Ingots.
+
+[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/vending_after_configure.png]]
+
+Once a Vending Machine is configured the contents of the trades will be displayed inside Vending Machine rendering.  This view would give traders an idea of what is being offered for trade as well as what is wanted in return without having to open up the Vending Machine.  The item stack display is sensitive to how far away the player is away from the Vending Machine.  At certain ranges the quantity information and the item stacks will not render.
