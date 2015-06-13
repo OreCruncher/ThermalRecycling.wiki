@@ -42,3 +42,14 @@ A trade could fail for several different reasons:
 + The Vending Machine does not have space in it's inventory to accept items in return.
 + The player does not have space in their inventory to get the item.
 + The player does not have the right items to give in exchange.
+
+*** Server Vending Machines
+A Server Vending machine essentially has a bottomless inventory.  It has infinite amount of items to hand out, and can accept an infinite amount of items in return.  The operation is similar to Admin signs that are found on Bukkit servers.
+
+[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/vending_after_lock.png]]
+
+To configure a Vending Machine for Server operation is pretty easy.  As OP, equip a Signalum Security Lock from Thermal Expansion, and right click the Vending Machine with the lock.  This will toggle the Vending Machine to admin mode.  The name that is on the Vending Machine will change to "Server Shop".  Clicking on the Vending Machine again with the Signalum Security Lock will take it out of admin mode.
+
+*** Other Notes
++ A player can give items away for free by not setting the ask slots.  The Vending Machine will keep giving out item stacks until it runs out of those items from it's internal inventory.
++ A Server Vending Machine will give out an infinite supply of items if no ask slots are configured, so be careful.
