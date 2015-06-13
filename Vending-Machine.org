@@ -8,4 +8,8 @@ Sometimes the best thing you can do with an unused items is to trade it to someo
 
 [[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/vending_initial_placement.png]]
 
-When placed it looks like an unused crate that has been place upright on it's side.
+When placed it looks like an unused crate that has been place upright on it's side.  The first player that access the Vending Machine after placement will take ownership and their name will be displayed on the exterior surface.  In the image above "OreCruncher" placed the Vending Machine and accessed it.
+
+[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/vending_configure.png]]
+
+The Vending Machine can be configured for up to six different trades.  Each trade 
