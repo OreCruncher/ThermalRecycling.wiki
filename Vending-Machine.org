@@ -17,3 +17,28 @@ The Vending Machine can be configured for up to six different trades.  Each trad
 [[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/vending_after_configure.png]]
 
 Once a Vending Machine is configured the contents of the trades will be displayed inside Vending Machine rendering.  This view would give traders an idea of what is being offered for trade as well as what is wanted in return without having to open up the Vending Machine.  The item stack display is sensitive to how far away the player is away from the Vending Machine.  At certain ranges the quantity information and the item stacks will not render.
+
+[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/vending_trade.png]]
+
+If a non-owner opens up the Vending Machine they will be presented with the trade dialog above.  If an owner wants to access the trade dialog they can shift + right click with an empty hand.
+
+*** Configuration
+Configuration is pretty straight forward.  The trade slots are ghost slots.  Clicking on them with an item stack will set the slot to that item type and quantity.  When the mouse cursor is over a slot several other short cuts methods for manipulating the slot content are available:
+
++ Wheel on the mouse.  This will cause the quantity to go up/down depending on the direction the wheel is scrolled.
++ Left Click.  Reduce the stack by one.
++ Shift+Left Click.  Reduce the stack by half.
++ Right Click.  Increment the stack by one.
++ Shift+Right Click. Double the stack size.
+
+The region below the configuration slots is the Vending Machines inventory.  Items that are to be handed out are placed into this inventory.  Items that a player gives in return are also placed into this inventory.  Make sure you leave empty space to hold incoming trade items.  If there isn't space a trade will not happen.
+
+*** Trading
+Trading is pretty easy.  Just click on the item stack that is being offered for trade.  The item(s) that are wanted in exchange are automatically taken from the player inventory and added to the Vending Machine inventory.  The offered item will automatically be placed directly into the player inventory.
+
+A trade could fail for several different reasons:
+
++ The Vending Machine ran out of a particular item to give out.
++ The Vending Machine does not have space in it's inventory to accept items in return.
++ The player does not have space in their inventory to get the item.
++ The player does not have the right items to give in exchange.
