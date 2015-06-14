@@ -29,3 +29,6 @@ The machine has several states it reports visually as well as textually:
 |No Resources|The machine needs multiple items as input.  For example, to recycle wood planks requires 2 planks to be inserted.|
 
 The Thermal Recycler will not consume an item until it reaches 100% progress.  If an item is removed prior to that time operation will stop and progress will reset.
+
+*** v3.9.3ALPHA+
+Scrapping a magic item/book will give Bottles of Enchanting as a *component* when scrapped.  The number of bottles given is based on the quantity/strength of enchantments that are on the item.
