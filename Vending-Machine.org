@@ -54,6 +54,7 @@ To configure a Vending Machine for Server operation is pretty easy.  As OP, equi
 + A player can give items away for free by not setting the ask slots.  The Vending Machine will keep giving out item stacks until it runs out of those items from it's internal inventory.
 + A Server Vending Machine will give out an infinite supply of items if no ask slots are configured, so be careful.
 + Once ownership is established, the only player that can break a Vending Machine is the owner or someone that is OP.
++ By default transport pipes cannot connect to a Vending Machine.  This is to prevent siphoning of items in unprotected regions.  If a server has region protection in place transport pipe connection could be enabled to allow for automated inventory management.
 
 *** Configuration Settings
 #+BEGIN_EXAMPLE
