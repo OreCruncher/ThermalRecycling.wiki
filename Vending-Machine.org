@@ -1,4 +1,4 @@
-*NOTE: This applies to the v0.3.9.2ALPHA release*
+*NOTE: This applies to the v0.3.9.2ALPHA+ release*
 
 #+BEGIN_QUOTE
 One man's trash is another man's treasure.
