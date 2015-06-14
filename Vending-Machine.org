@@ -55,6 +55,7 @@ To configure a Vending Machine for Server operation is pretty easy.  As OP, equi
 + A Server Vending Machine will give out an infinite supply of items if no ask slots are configured, so be careful.
 + Once ownership is established, the only player that can break a Vending Machine is the owner or someone that is OP.
 + By default transport pipes cannot connect to a Vending Machine.  This is to prevent siphoning of items in unprotected regions.  If a server has region protection in place transport pipe connection could be enabled to allow for automated inventory management.
++ The Vending Machine works well with mods that add types of currency, such as [[http://minecraft.curseforge.com/mc-mods/223694-utility-modders-minecraft-money][Minecraft Money]].
 
 *** Configuration Settings
 #+BEGIN_EXAMPLE
