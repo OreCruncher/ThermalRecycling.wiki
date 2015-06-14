@@ -22,7 +22,7 @@ Once a Vending Machine is configured the contents of the trades will be displaye
 
 If a non-owner opens up the Vending Machine they will be presented with the trade dialog above.  If an owner wants to access the trade dialog they can shift + right click with an empty hand.
 
-*** Configuration
+*** Configuring Trades
 Configuration is pretty straight forward.  The trade slots are ghost slots.  Clicking on them with an item stack will set the slot to that item type and quantity.  When the mouse cursor is over a slot several other short cuts methods for manipulating the slot content are available:
 
 + Wheel on the mouse.  This will cause the quantity to go up/down depending on the direction the wheel is scrolled.
@@ -33,7 +33,7 @@ Configuration is pretty straight forward.  The trade slots are ghost slots.  Cli
 
 The region below the configuration slots is the Vending Machines inventory.  Items that are to be handed out are placed into this inventory.  Items that a player gives in return are also placed into this inventory.  Make sure you leave empty space to hold incoming trade items.  If there isn't space a trade will not happen.
 
-*** Trading
+*** Trading Items
 Trading is pretty easy.  Just click on the item stack that is being offered for trade.  The item(s) that are wanted in exchange are automatically taken from the player inventory and added to the Vending Machine inventory.  The offered item will automatically be placed directly into the player inventory.
 
 A trade could fail for several different reasons:
@@ -54,3 +54,20 @@ To configure a Vending Machine for Server operation is pretty easy.  As OP, equi
 + A player can give items away for free by not setting the ask slots.  The Vending Machine will keep giving out item stacks until it runs out of those items from it's internal inventory.
 + A Server Vending Machine will give out an infinite supply of items if no ask slots are configured, so be careful.
 + Once ownership is established, the only player that can break a Vending Machine is the owner or someone that is OP.
+
+*** Configuration Settings
+#+BEGIN_EXAMPLE
+vending {
+    # Blocks connection of item transport pipes to a Vending Machine [default: true]
+    B:"Disallow Pipe Connection"=true
+
+    # Block range when items are rendered in a Vending Machine [range: 0 ~ 64, default: 6]
+    I:"Item Render Range"=6
+
+    # Block range when the name is rendered for a Vending Machine [range: 0 ~ 64, default: 8]
+    I:"Name Render Range"=8
+
+    # Block range when item quantities are rendered for a Vending Machine [range: 0 ~ 64, default: 4]
+    I:"Quantity Render Range"=4
+}
+#+END_EXAMPLE
