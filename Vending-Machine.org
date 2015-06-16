@@ -55,7 +55,7 @@ To configure a Vending Machine for Server operation is pretty easy.  As OP, equi
 
 As a Vending Machine owner, the color of the name displayed on the Vending Machine exterior can be customized.  To change the color equip a piece of dye (as defined by the Forge OreDictionary "dye" entry, which includes the standard Minecraft dye items) and right click the Vending Machine.  This will change the foreground color of the name to match the dye that was used.
 
-Setting the background color is a little more complicated.  By default the background color is black.  To change this click on the Vending Machine *twice* with a piece of dye.  First time will set the foreground color to the name, the second time will set the background color.  You will then have to reset the foreground color to the desired color.
+Setting the background color is a little more complicated.  By default the background color is black.  To change this click on the Vending Machine *twice* with a piece of dye.  First time will set the name foreground color, the second time will set the background color.  You will then have to reset the foreground color to the desired color.
 
 (Shift click is not possible with dye.  That action is blocked down in the Minecraft code. :\)
 
