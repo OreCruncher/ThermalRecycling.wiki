@@ -50,6 +50,15 @@ A Server Vending machine essentially has a bottomless inventory.  It has infinit
 
 To configure a Vending Machine for Server operation is pretty easy.  As OP, equip a Signalum Security Lock from Thermal Expansion, and right click the Vending Machine with the lock.  This will toggle the Vending Machine to admin mode.  The name that is on the Vending Machine will change to "Server Shop".  Clicking on the Vending Machine again with the Signalum Security Lock will take it out of admin mode.
 
+*** Setting Title Colors
+*v0.3.9.5ALPHA+*
+
+As a Vending Machine owner, the color of the name displayed on the Vending Machine exterior can be customized.  To change the color equip a piece of dye (as defined by the Forge OreDictionary "dye" entry) and right click the Vending Machine.  This will change the foreground color of the name to match the dye that was used.
+
+Setting the background color is a little more complicated.  By default the background color is black.  To change this click on the Vending Machine *twice* with a piece of dye.  First time will set the foreground color to the name, the second time will set the background color.  You will then have to reset the foreground color to the desired color.
+
+(Shift click is not possible with dye.  That action is blocked down in the Minecraft code. :\)
+
 *** Other Notes
 + A player can give items away for free by not setting the ask slots.  The Vending Machine will keep giving out item stacks until it runs out of those items from it's internal inventory.
 + A Server Vending Machine will give out an infinite supply of items if no ask slots are configured, so be careful.
