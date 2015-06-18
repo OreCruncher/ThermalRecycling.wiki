@@ -25,3 +25,35 @@ The ability to use Scrap/Scrap Boxes as repair agents in an Anvil can be disable
 # Enable/Disable repair of items using scrap in an anvil [default: false]
 B:"Disable Anvil Repair"=false
 #+END_EXAMPLE
+
+*v0.3.6.5ALPHA+*
+
+The amount scrap and scrap boxes repair can also be tuned:
+
+#+BEGIN_EXAMPLE
+"repair settings" {
+    # Level cost to use Poor Scrap for repair [range: 0 ~ 64, default: 3]
+    I:"Poor Scrap Level Cost"=3
+
+    # Poor Scrap Repair Value [range: 0 ~ 64, default: 3]
+    I:"Poor Scrap Repair Value"=3
+
+    # Level cost to rename an item [range: 0 ~ 64, default: 3]
+    I:"Rename Cost"=3
+
+    # Multiplier for a Scrap Box [range: 0 ~ 64, default: 9]
+    I:"Scrapbox Multiplier"=9
+
+    # Level cost to use Standard Scrap for repair [range: 0 ~ 64, default: 4]
+    I:"Standard Scrap Level Cost"=4
+
+    # Standard Scrap Repair Value [range: 0 ~ 64, default: 6]
+    I:"Standard Scrap Repair Value"=6
+
+    # Level cost to use Superior Scrap for repair [range: 0 ~ 64, default: 5]
+    I:"Superior Scrap Level Cost"=5
+
+    # Superior Scrap Repair Value [range: 0 ~ 64, default: 12]
+    I:"Superior Scrap Repair Value"=12
+}
+#+END_EXAMPLE
