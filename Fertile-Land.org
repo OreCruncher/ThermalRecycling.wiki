@@ -8,7 +8,7 @@ The recipe for Fertile Land is shapeless.  Place Dirt, a Handful of Worms, and a
 
 Fertile Land works well with the Composter.
 
-*NOTE: Handful of Worms can be fed to a chicken.  The chicken will spawn 0-3 eggs in response. (v0.3.9.3ALPHA+)*
+The Handful of Worms can be fed to a chicken.  If the chicken is a baby it will be made into an adult.  If the chicken is an adult, the time interval for the next time it lays an egg will be reduced.
 
 The drop chance for worms can be changed using the configuration file:
 
