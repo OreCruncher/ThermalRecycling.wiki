@@ -1,11 +1,11 @@
 |Icon|Name|Repair Amount|XP Levels Required|
 |----+----+-------------+-----------|
-|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrap0.png|width=32px]]|Inferior Scrap|15|3|
-|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrapBox0.png|width=32px]]|Inferior Scrap Box|135|3|
-|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrap1.png|width=32px]]|(Standard) Scrap|30|4|
-|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrapBox1.png|width=32px]]|(Standard) Scrap Box|270|4|
-|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrap2.png|width=32px]]|Superior Scrap|60|5|
-|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrapBox2.png|width=32px]]|Superior Scrap Box|540|5|
+|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrap0.png|width=32px]]|Inferior Scrap|3|3|
+|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrapBox0.png|width=32px]]|Inferior Scrap Box|27|3|
+|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrap1.png|width=32px]]|(Standard) Scrap|6|4|
+|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrapBox1.png|width=32px]]|(Standard) Scrap Box|54|4|
+|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrap2.png|width=32px]]|Superior Scrap|12|5|
+|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrapBox2.png|width=32px]]|Superior Scrap Box|108|5|
 |[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/Debris0.png|width=32px]]|Debris|-|-|
 
 You can use Scrap and Scrap Boxes as repair agents (right slot) in an Anvil.  The amount of damage repaired and the XP required is determined by the quality of the Scrap or Scrap Box as indicated in the table above.
