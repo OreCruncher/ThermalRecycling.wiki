@@ -32,3 +32,13 @@ The Thermal Recycler will not consume an item until it reaches 100% progress.  I
 
 *** v3.9.3ALPHA+
 Scrapping a magic item/book will give Bottles of Enchanting as a *component* when scrapped.  The number of bottles given is based on the quantity/strength of enchantments that are on the item.
+
+*v0.3.9.5ALPHA+*
+The divisor used to calculate the number of enchanting bottles to give can be tuned.  The higher the number, the smaller quantity of bottles that can be given.  Setting the value too low can give a large amount of bottles so test and evaluate if it is changed.
+
+#+BEGIN_EXAMPLE
+general {
+    # Divisor value for calculating number of bottles to return when scrapping (higher means less bottles; 0 disables) [range: 0 ~ 2147483647, default: 44]
+    I:"Bottled Experience Value"=44
+}
+#+END_EXAMPLE
