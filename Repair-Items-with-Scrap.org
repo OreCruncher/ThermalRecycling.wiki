@@ -26,8 +26,6 @@ The ability to use Scrap/Scrap Boxes as repair agents in an Anvil can be disable
 B:"Disable Anvil Repair"=false
 #+END_EXAMPLE
 
-*v0.3.6.5ALPHA+*
-
 The amount scrap and scrap boxes repair can also be tuned:
 
 #+BEGIN_EXAMPLE
