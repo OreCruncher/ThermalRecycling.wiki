@@ -1,6 +1,7 @@
 [[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/scrap_assessor_image.png]]
 
-The Scrap Assessor is a non-powered device that allows you to find out what a [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]] will do with an item.  
+The Scrap Assessor is a non-powered device that allows you to find out what a [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]] will do with an item.
+  
 [[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ScrapAssessorGui.png]]
 [[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ScrapAssessorGuiDecomp.png]]
 
