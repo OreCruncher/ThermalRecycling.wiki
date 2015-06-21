@@ -18,7 +18,8 @@
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Paper-Logs][Paper Log]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Paper-Logs][Paper Log Maker]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes][Scrap and Scrap Boxes]]
-+ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Processing-Cores][Processing Cores]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Processing-Cores][Core: Decomposition]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Processing-Cores][Core: Extraction]]
 
 *Miscellaneous*
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/EntityItem-Merging][Entity Item Merging]]
