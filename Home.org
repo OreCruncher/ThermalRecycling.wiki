@@ -23,6 +23,8 @@ Thermal Recycling is a Thermal Expansion 4.x add-on mod that adds several machin
 
 For a lot of basic items additional Redstone Furnace, Pulverizer, Sawmill, and Induction Smelter recipes are added so that ingredients can be recovered.  For example, pulverizing an Iron Door will give back 6 Iron Dust.  These recipes show up in the normal fashion with NEI.
 
+[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/vending_setup.png]]
+
 The recipes for Thermal Recycler are not available via NEI because of the high variability of what it can produce.To get these recipes use the Scrap Assessor with the corresponding upgrade.
 
 Some other highlights for Thermal Recycling:
