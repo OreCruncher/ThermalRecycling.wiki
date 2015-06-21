@@ -2,6 +2,7 @@
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Installation][Installation]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/License][License]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Configuration-File][Configuration]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Supported-Mods][Supported Mods]]
 
 *Machines*
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]]
@@ -16,3 +17,12 @@
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Paper-Logs][Paper Log and Paper Log Maker]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes][Scrap and Scrap Boxes]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Processing-Cores][Processing Cores]]
+
+*Miscellaneous*
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/EntityItem-Merging][Entity Item Merging]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Fake-Player][Fake Player]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Fuel-Sources][Fuel Sources]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Hints-on-Scrap-Farms][Hints on Scrap Farms]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Repair-Items-with-Scrap][Repair Items with Scrap]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler:-Blacklist-an-Item][Thermal Recycler: Blacklist an Item]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Tooltip-Examples][Tooltip Examples]]
