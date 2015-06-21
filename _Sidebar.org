@@ -1,3 +1,8 @@
+*General*
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Installation][Installation]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/License][License]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Configuration-File][Configuration]]
+
 *Machines*
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-Assessor][Scrap Assessor]]
