@@ -1,12 +1,12 @@
 *Machines*
-* [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]]
-* [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-Assessor][Scrap Assessor]]
-* [[https://github.com/OreCruncher/ThermalRecycling/wiki/Composter][Composter]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-Assessor][Scrap Assessor]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Composter][Composter]]
 
 *Items*
-* [[https://github.com/OreCruncher/ThermalRecycling/wiki/Block-of-Scrap][Block of Scrap]]
-* [[https://github.com/OreCruncher/ThermalRecycling/wiki/Fertile-Land][Fertile Land]]
-* [[https://github.com/OreCruncher/ThermalRecycling/wiki/Fertile-Land][Handful of Worms]]
-* [[https://github.com/OreCruncher/ThermalRecycling/wiki/Paper-Logs][Paper Log and Paper Log Maker]]
-* [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes][Scrap and Scrap Boxes]]
-* [[https://github.com/OreCruncher/ThermalRecycling/wiki/Processing-Cores][Processing Cores]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Block-of-Scrap][Block of Scrap]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Fertile-Land][Fertile Land]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Fertile-Land][Handful of Worms]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Paper-Logs][Paper Log and Paper Log Maker]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes][Scrap and Scrap Boxes]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Processing-Cores][Processing Cores]]
