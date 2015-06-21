@@ -1,4 +1,6 @@
 *Machines*
 [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]]
+
 [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-Assessor][Scrap Assessor]]
+
 [[https://github.com/OreCruncher/ThermalRecycling/wiki/Composter][Composter]]
