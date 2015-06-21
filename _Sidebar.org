@@ -11,9 +11,9 @@
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Vending-Machine][Vending Machine]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Pile-of-Rubble][Pile of Rubble]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Block-of-Scrap][Block of Scrap]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Fertile-Land][Fertile Land]]
 
 *Items*
-+ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Fertile-Land][Fertile Land]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Fertile-Land][Handful of Worms]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Paper-Logs][Paper Log]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Paper-Logs][Paper Log Maker]]
