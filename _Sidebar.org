@@ -9,6 +9,7 @@
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-Assessor][Scrap Assessor]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Composter][Composter]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Vending-Machine][Vending Machine]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Pile-of-Rubble][Pile of Rubble]]
 
 *Items*
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Block-of-Scrap][Block of Scrap]]
