@@ -3,6 +3,7 @@
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/License][License]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Configuration-File][Configuration]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Supported-Mods][Supported Mods]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Online-Version-Checking][Online Version Checking]]
 
 *Machines/Blocks*
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]]
