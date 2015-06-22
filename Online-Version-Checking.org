@@ -7,7 +7,7 @@ The online checking behavior can be disabled by changing the configuration file:
     B:"Enable Online Version Check"=true
 #+END_EXAMPLE
 
-###Notes
+*** Notes
 + Message is only displayed when logging into a private world.  Will not trigger when logging into a server.
 + Version check only activates when running a client.  Does not run when the mod is activated on a server.
 + ALPHA versions of the mod do not count as a "newer" version.
