@@ -18,6 +18,7 @@
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Paper-Logs][Paper Log]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Paper-Logs][Paper Log Maker]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes][Scrap and Scrap Boxes]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Litter-Bag][Litter Bag]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Processing-Cores][Core: Decomposition]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Processing-Cores][Core: Extraction]]
 
