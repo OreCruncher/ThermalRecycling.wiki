@@ -1,0 +1,13 @@
+When Thermal Recycling is loaded it will start a background process to determine whether it's version is the newest available.  It does this by reading information from the Thermal Recycling central repository and comparing it against it's version information.  If the mod is not the current version, a message will be given to the player when the login to a local world.
+
+The online checking behavior can be disabled by changing the configuration file:
+
+#+BEGIN_EXAMPLE
+    # Enables/disables online version checking [default: true]
+    B:"Enable Online Version Check"=true
+#+END_EXAMPLE
+
+###Notes
++ Message is only displayed when logging into a private world.  Will not trigger when logging into a server.
++ Version check only activates when running a client.  Does not run when the mod is activated on a server.
++ ALPHA versions of the mod do not count as a "newer" version.
