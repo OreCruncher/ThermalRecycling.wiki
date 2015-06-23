@@ -11,6 +11,6 @@ This world generation feature can be turned off via the configuration file:
     B:"Enable Village Worldgen"=true
 #+END_EXAMPLE
 
-### Notes
+*** Notes
 + Only vanilla Minecraft trades are available.  Mod specific merchant trades are not included. Those trades are to be managed by the applicable mod.
 + Trades that result in the player getting Emeralds are automatically excluded.
