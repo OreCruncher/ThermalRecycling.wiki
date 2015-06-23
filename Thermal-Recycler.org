@@ -20,13 +20,13 @@ You can attach piping and RF power mechanisms to the Thermal Recycler.  Items ca
 
 The machine has several states it reports visually as well as textually:
 
-|Status|Description|
+|Status|Icon|Description|
 |------+-----------|
 |Idle||The machine is not doing anything|
 |Active||The arrow will progress left to right indicating level of progress.  During operation the machine will give off a green particle effect similar to that of the happy Villager animation.  Gotta go green!|
-|Jammed|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/jammed_indicator.png]]|The item in the input slot cannot be recycled, or machine cannot fit any more items into the output slots.  Items have to be removed.  When in this state the Recycler will give off a red particle effect - similar to that of redstone ore blocks.|
-|No Power|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/out_of_power_indicator.png]]|The machine does not have enough energy to operate.  The power bar gives a visual indication about how much power it has.|
-|No Resources|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/no_resources_indicator.png]]|The machine needs multiple items as input.  For example, to recycle wood planks requires 2 planks to be inserted.|
+|Jammed|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/jammed_indicator.png|width=32px]]|The item in the input slot cannot be recycled, or machine cannot fit any more items into the output slots.  Items have to be removed.  When in this state the Recycler will give off a red particle effect - similar to that of redstone ore blocks.|
+|No Power|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/out_of_power_indicator.png|width=32px]]|The machine does not have enough energy to operate.  The power bar gives a visual indication about how much power it has.|
+|No Resources|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/no_resources_indicator.png|width=32px]]|The machine needs multiple items as input.  For example, to recycle wood planks requires 2 planks to be inserted.|
 
 The Thermal Recycler will not consume an item until it reaches 100% progress.  If an item is removed prior to that time operation will stop and progress will reset.
 
