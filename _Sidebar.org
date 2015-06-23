@@ -31,3 +31,4 @@
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Repair-Items-with-Scrap][Repair Items with Scrap]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler:-Blacklist-an-Item][Thermal Recycler: Blacklist an Item]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Tooltip-Examples][Tooltip Examples]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Village-Generation][Village World Generation]]
