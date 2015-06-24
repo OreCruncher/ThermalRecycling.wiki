@@ -60,8 +60,8 @@ Setting the background color is a little more complicated.  By default the backg
 + A Server Vending Machine will give out an infinite supply of items if no ask slots are configured, so be careful.
 + Once ownership is established, the only player that can break a Vending Machine is the owner or someone that is OP.
 + By default transport pipes cannot connect to a Vending Machine.  This is to prevent siphoning of items in unprotected regions.  If a server has region protection in place transport pipe connection could be enabled to allow for automated inventory management.
-+ *v0.4.1.1ALPHA+* Regardless of the transport pipe connection, Vending Machines that are configured for server operation, or are owned by `[Thermal Recycling]` will automatically block pipe connections.
-+ *v0.4.1.1ALPHA+* The Vending Machine will not drop it's inventory when in server mode or are owned by `[Thermal Recycling]`.
++ *v0.4.1.1ALPHA+* Regardless of the transport pipe connection, Vending Machines that are configured for server operation, or are owned by =[Thermal Recycling]= will automatically block pipe connections.
++ *v0.4.1.1ALPHA+* The Vending Machine will not drop it's inventory when in server mode or are owned by =[Thermal Recycling]=.
 + The Vending Machine works well with mods that add types of currency, such as [[http://minecraft.curseforge.com/mc-mods/223694-utility-modders-minecraft-money][Minecraft Money]].
 
 *** Configuration Settings
