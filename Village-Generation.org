@@ -16,4 +16,4 @@ This world generation feature can be turned off via the configuration file:
 *** Notes
 + Only vanilla Minecraft trades are available.  Mod specific merchant trades are not included. Those trades are to be managed by the applicable mod.
 + Players will be able to buy/sell to the limits of the items configured in the Vending Machine.
-+ Vending Machines owned by =[Thermal Recycling]= cannot be broken by players.  Also, the Vending Machine will not drop it's inventory when blown up, but the Vending Machine itself may drop.  An OP can break the Vending Machine, but the inventory is not drop.
++ Vending Machines owned by =[Thermal Recycling]= cannot be broken by players.  Also, the Vending Machine will not drop it's inventory when blown up, but the Vending Machine itself may drop.  An OP can break the Vending Machine, but the inventory will not drop.
