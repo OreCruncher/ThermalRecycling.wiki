@@ -1,8 +1,8 @@
-*NOTE: Applies to v0.4.1ALPHA+*
+*NOTE: Applies to v0.4.1.1ALPHA+*
 
 [[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/village_gen.png]]
 
-Thermal Recycling adds a small village structure to world generation.  A Vending Machine will be placed and populated with random Vanilla merchant trades.  Since the Vending Machine is in admin mode it will have an infinite amount of items to hand out to the player.
+Thermal Recycling adds a small village structure to world generation.  A Vending Machine will be placed and populated with random Vanilla merchant trades.  The Vending Machine will be owned by the mod and will have an external name of `[Thermal Recycling]` (the FakePlayer name).
 
 This world generation feature can be turned off via the configuration file:
 
@@ -13,4 +13,4 @@ This world generation feature can be turned off via the configuration file:
 
 *** Notes
 + Only vanilla Minecraft trades are available.  Mod specific merchant trades are not included. Those trades are to be managed by the applicable mod.
-+ Trades that result in the player getting Emeralds are automatically excluded.
++ Players will be able to buy/sell to the limits of the items configured in the Vending Machine.
