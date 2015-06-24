@@ -2,7 +2,7 @@
 
 [[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/bab3ddfb26b20b085d57e0521817ade1c62ec00c/docs/images/village_gen.png]]
 
-Thermal Recycling adds a small village structure to world generation.  A Vending Machine will be placed and populated with random Vanilla merchant trades.  The Vending Machine will be owned by the mod and will have an external name of =[Thermal Recycling]= (the FakePlayer name).
+Thermal Recycling adds a small village structure to world generation.  A Vending Machine will be placed and populated with random Vanilla merchant trades.  The Vending Machine will be owned by the mod and will have an external name of =Vend-O-nnnn= where nnnn is the Villager profession used to populate the Vending Machine.
 
 The content of the Vending Machine will be random based on the Villager professions in Minecraft (Farmer, Librarian, Priest, Blacksmith, or Butcher).  When the Vending Machine is placed, the mod will randomly select a profession, and based on that profession will randomly select up to 6 trades to configure.  The quantity of an item for trade is random and enough material is added to the Vending Machine inventory to cover.
 
@@ -16,5 +16,5 @@ This world generation feature can be turned off via the configuration file:
 *** Notes
 + Only vanilla Minecraft trades are available.  Mod specific merchant trades are not included. Those trades are to be managed by the applicable mod through the use of the mod specific Villager.
 + Players will be able to buy/sell to the limits of the items configured in the Vending Machine.
-+ Vending Machines owned by =[Thermal Recycling]= cannot be broken by players.  Also, the Vending Machine will not drop it's inventory when blown up, but the Vending Machine itself may drop.  An OP can break the Vending Machine, but the inventory will not drop.
++ Vending Machines owned by Thermal Recycling cannot be broken by players.  Also, the Vending Machine will not drop it's inventory when blown up, but the Vending Machine itself may drop.  An OP can break the Vending Machine, but the inventory will not drop.
 + Item transport pipes cannot connect to the village generated Vending Machine regardless of the configuration settings.
