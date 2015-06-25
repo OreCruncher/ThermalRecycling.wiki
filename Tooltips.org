@@ -11,3 +11,5 @@ The section in the Waila HUD where Thermal Recycling provides data can be change
     # Display data in Waila 0: header, 1: body, 2: footer [range: 0 ~ 2, default: 2]
     I:"Waila Data Location"=2
 #+END_EXAMPLE
+
+There is also mod specific Waila setting to toggle whether to restrict Waila HUD information to when the player is sneaking.  This setting can be access using the normal Waila configuration system within the game (NUMPAD_0).
