@@ -3,7 +3,7 @@ To invent, you need a good imagination and a pile of junk.
  – Thomas Edison
 #+END_QUOTE
 
-First off the only scrap farm that is right is the one you are happy with.  If you want to build a scrap farm that is highly efficient that maximizes scrap yield while minimizing resource investment, great!  Want a scrap farm that is worthy of [[http://rubegoldberg.com/][Rube Goldberg's]] praises, even better!  (Guess which one I favor.)
+First off the only scrap farm that is right is the one you are happy with.  If you want to build a scrap farm that is highly efficient that maximizes scrap yield while minimizing resource investment, great!  Want a scrap farm that is worthy of [[http://rubegoldberg.com/][Rube Goldberg's]] praises, even better!
 
 It is possible to farm [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes][scrap]].  Key is finding the right source material and setting up the right [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]] configurations to make the scrap.  Below are suggestions of what to look for and considerations when building a farm.  Your mileage may vary depending on what mods are in your modpack.
 
