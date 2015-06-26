@@ -6,7 +6,7 @@ Thermal Recycling requires Thermal Expansion 4.x to be apart of the modpack.  [T
 
 Installation of ThermalRecycling is pretty straight forward:
 
-* Download the mod from the [Release](https://github.com/OreCruncher/ThermalRecycling/releases) page and drop it into the `./minecraft/mods` folder in your install directory.
+* Download the mod from [CurseForge](http://minecraft.curseforge.com/mc-mods/229666-thermal-recycling/files) page and drop it into the `./minecraft/mods` folder.
 
 * Run Minecraft at least once to force the config file to generate.
 
