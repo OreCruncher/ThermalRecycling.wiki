@@ -5,4 +5,4 @@ Thermal Recycling will delay decomposition of Forge registered recipes until the
 The [[http://minecraft.curseforge.com/mc-mods/224029-minetweaker3][MineTweaker]] scripts do not have to be on the client for Thermal Recycling to work.  Recipe information Thermal Recycling uses is sourced from the server.  Displays within the Scrap Assessor and the Thermal Recycler will remain consistent with the server configuration state.
 
 *** Known Limitations
-+ Thermal Recycling will not detect [[http://minecraft.curseforge.com/mc-mods/224029-minetweaker3][MineTweaker]] reload requests.  The server has to be restarted so that Thermal Recycling can properly detect the recipe modifications.
++ Thermal Recycling will not detect [[http://minecraft.curseforge.com/mc-mods/224029-minetweaker3][MineTweaker]] reload requests.  The server has to be restarted so that Thermal Recycling can properly detect the new recipe modifications.
