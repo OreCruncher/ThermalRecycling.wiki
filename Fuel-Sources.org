@@ -2,15 +2,15 @@ Some of the output of the scrapping process can be used as fuel in a furnace or 
 
 |Icon|Source|Burn Time|
 |----+------+---------|
-|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrap0.png]]|Inferior Scrap|400|
+|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrap0.png|width=32px]]|Inferior Scrap|400|
 |[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrap1.png]]|Standard Scrap|800|
 |[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrap2.png]]|Superior Scrap|1600|
 |[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrapBox0.png]]|Inferior Scrap Box|4000|
 |[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrapBox1.png]]|Standard Scrap Box|8000|
 |[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RecyclingScrapBox2.png]]|Superior Scrap Box|16000|
-||Debris|200|
-||Block of Scrap|2000|
-||Paper Log|800|
+|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/Debris0.png]]|Debris|200|
+|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/blocks/scrap_block.png]]|Block of Scrap|2000|
+|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/Material0.png]]|Paper Log|800|
 
 For comparison a piece of Coal has a burn time of 1600, and a Block of Coal has a burn time of 16000.  If [[http://minecraft.curseforge.com/mc-mods/223622-advanced-generators][Advanced Generators]] 0.9.13.72+ in the modpack Thermal Recycling will automatically register Debris and Block of Scrap as carbon sources for [[http://bdew.net/generators/syngas/][Syngas]] production.
 
