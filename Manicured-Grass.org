@@ -4,7 +4,7 @@
 
 Need to reclaim an area that was previously used for mining?  Need to patch up creeper craters? Now you can beautify the area when it is reclaimed!
 
-|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/Material3.png|width=32px]]|Shears|
+|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/Material3.png|width=32px]]|Garden Shears|
 
 The Manicured Grass block gives the visual appeal of a well maintained lawn.  To create this look use Garden Shears on a Grass block by right clicking.  This will turn the Grass block into Manicured Grass with the stripes oriented based on your facing.  Shift right clicking with the shears will convert a 3x3 area around the target block.
 
