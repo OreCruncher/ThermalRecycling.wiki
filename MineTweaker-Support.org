@@ -1,8 +1,8 @@
 *NOTE: Applies to v0.4.2ALPHA+*
 
-Thermal Recycling will delay decomposition of Forge registered recipes until the last possible moment prior to the server starting up a World.  This is to allow MineTweaker to run it's scripts and apply whatever recipe tweaks the modpack author had in mind.
+Thermal Recycling will delay decomposition of Forge registered recipes until the last possible moment prior to the server starting up a World.  This is to allow [[http://minecraft.curseforge.com/mc-mods/224029-minetweaker3][MineTweaker]] to run it's scripts and apply whatever recipe tweaks the modpack author had in mind.
 
-The MineTweaker scripts do not have to be on the client for Thermal Recycling to work.  Recipe information it uses is sourced from the server.  Displays within the Scrap Assessor and the Thermal Recycler will remain consistent with the server configuration state.
+The [[http://minecraft.curseforge.com/mc-mods/224029-minetweaker3][MineTweaker]] scripts do not have to be on the client for Thermal Recycling to work.  Recipe information it uses is sourced from the server.  Displays within the Scrap Assessor and the Thermal Recycler will remain consistent with the server configuration state.
 
 *** Known Limitations
-+ Thermal Recycling will not detect MineTweaker reload requests.  The server has to be restarted so that Thermal Recycling can properly detect the recipe modifications.
++ Thermal Recycling will not detect [[http://minecraft.curseforge.com/mc-mods/224029-minetweaker3][MineTweaker]] reload requests.  The server has to be restarted so that Thermal Recycling can properly detect the recipe modifications.
