@@ -4,7 +4,6 @@ This section describes information that can be seen in the various Waila and NEI
 
 The recipe output for an item will have tooltip information for each of the items.  This information shows the probability as to what will happen when processing the item in the Thermal Recycler.  In the example above, the Scrap Assessor has a [[https://github.com/OreCruncher/ThermalRecycling/wiki/Processing-Cores][Core: Decomposition (Basic)]] upgraded installed.  A fully repaired set of shears will have 2 Iron Ingots as output.  For each Iron Ingot the tooltip shows what could happen if it is scrapped.
 
-*** v0.4.1.2ALPHA+
 The section in the Waila HUD where Thermal Recycling provides data can be changed by a setting in the configuration file:
 
 #+BEGIN_EXAMPLE
