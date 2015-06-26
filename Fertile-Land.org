@@ -19,3 +19,5 @@ I:"Worm Drop Chance"=20
 # Chance that breaking a grass block will drop worms when raining (1 in N) [range: 0 ~ 2147483647, default: 8]
 I:"Worm Drop Chance (Rain)"=8
 #+END_EXAMPLE
+
+If for some reason you want to disable the dropping of worms you can set the chance value to the largest possible number.  Strictly speaking this will not disable the feature, but the chances of a worm drop would be like playing the lottery.
