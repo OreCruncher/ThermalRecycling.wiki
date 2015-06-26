@@ -13,3 +13,5 @@ The Manicured Grass block gives the visual appeal of a well maintained lawn.  To
 + You cannot place plants onto Manicured Grass, though plants that exist prior to the use of Garden Shears will remain.
 + When broke will drop as Dirt.
 + Will drop Handful of Worms like regular Grass.
+
+In case folks are wondering what inspired me to put into a recycling mod, take a look at [[http://www.vbgov.com/government/departments/parks-recreation/parks-trails/city-parks/Pages/mount-trashmore-park.aspx][this]].  As a kid I lived in this area when it was built and it sticks in my mind to this day.
