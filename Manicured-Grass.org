@@ -10,7 +10,7 @@ The Manicured Grass block gives the visual appeal of a well maintained lawn.  To
 
 *Notes*
 + Manicured Grass cannot be bone mealed.
-+ You cannot place plants onto Manicured Grass, though plants that exist prior to the use of Garden Shears will remain.
++ You cannot place plants onto Manicured Grass, though plants that exist prior to the use of Garden Shears will remain.  They will decay over time because Manicured Grass cannot sustain them.
 + When broke will drop as Dirt.
 + Will drop Handful of Worms like regular Grass.
 
