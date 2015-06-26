@@ -1,5 +1,3 @@
-*NOTE: Applies to v0.4.1.1ALPHA+*
-
 [[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/bab3ddfb26b20b085d57e0521817ade1c62ec00c/docs/images/village_gen.png]]
 
 Thermal Recycling adds a small village structure to world generation.  A Vending Machine will be placed and populated with random Vanilla merchant trades.  The Vending Machine will be owned by the mod and will have an external name of =Vend-O-nnnn= where nnnn is the Villager profession used to populate the Vending Machine.
