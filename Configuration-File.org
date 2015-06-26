@@ -91,7 +91,6 @@ mods {
 
     # Display data in Waila 0: header, 1: body, 2: tail [range: 0 ~ 2, default: 2]
     I:"Waila Data Location"=2
-    B:"Waila Reveal on Sneak"=true
 
     # ModIds to add to the internal whitelist [default: ]
     S:Whitelist <
