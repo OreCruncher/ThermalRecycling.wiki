@@ -12,5 +12,6 @@ The list of items that are considered trash can be modified by editing the confi
         minecraft:sand:*
         minecraft:gravel
         minecraft:dirt
+        minecraft:snowball
     >
 #+END_EXAMPLE
