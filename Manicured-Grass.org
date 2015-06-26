@@ -1,5 +1,3 @@
-*NOTE: Applies to v0.4.1.2ALPHA+*
-
 [[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/lawn.png]]
 
 Need to reclaim an area that was previously used for mining?  Need to patch up creeper craters? Now you can beautify the area when it is reclaimed!
