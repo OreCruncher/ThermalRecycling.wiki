@@ -66,7 +66,7 @@ machines {
     }
 
     vending {
-        # Blocks connection of item transport piCATEGORY_MACHINES_VENDINGpes to a Vending Machine [default: true]
+        # Blocks connection of item transport pipes to a Vending Machine [default: true]
         B:"Disallow Pipe Connection"=true
 
         # Block range when items are rendered in a Vending Machine [range: 0 ~ 64, default: 6]
@@ -91,6 +91,7 @@ mods {
 
     # Display data in Waila 0: header, 1: body, 2: tail [range: 0 ~ 2, default: 2]
     I:"Waila Data Location"=2
+    B:"Waila Reveal on Sneak"=true
 
     # ModIds to add to the internal whitelist [default: ]
     S:Whitelist <
