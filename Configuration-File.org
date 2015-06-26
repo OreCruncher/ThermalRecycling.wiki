@@ -1,4 +1,4 @@
-An example configuration file is below.  The comments in the file should help explain what an option can do.
+An example =recycling.cfg= configuration file is below.  The comments in the file should help explain what an option can do.
 
 #+BEGIN_EXAMPLE
 # Configuration file
@@ -31,6 +31,9 @@ logging {
     # Enables/disables debug logging of the mod [default: false]
     B:"Enable Debug Logging"=true
 
+    # Enables/disables online version checking [default: true]
+    B:"Enable Online Version Check"=true
+
     # Enables/disables logging of recipes to the Forge log during startup [default: true]
     B:"Enable Recipe Logging"=true
 }
@@ -62,6 +65,20 @@ machines {
         B:"Enhanced Lore"=true
     }
 
+    vending {
+        # Blocks connection of item transport piCATEGORY_MACHINES_VENDINGpes to a Vending Machine [default: true]
+        B:"Disallow Pipe Connection"=true
+
+        # Block range when items are rendered in a Vending Machine [range: 0 ~ 64, default: 6]
+        I:"Item Render Range"=6
+
+        # Block range when the name is rendered for a Vending Machine [range: 0 ~ 64, default: 8]
+        I:"Name Render Range"=8
+
+        # Block range when item quantities are rendered for a Vending Machine [range: 0 ~ 64, default: 4]
+        I:"Quantity Render Range"=4
+    }
+
 }
 
 
@@ -71,6 +88,10 @@ mods {
 
     # Enables/disables display of scrap information via Waila [default: true]
     B:"Enable Waila Display"=true
+
+    # Display data in Waila 0: header, 1: body, 2: tail [range: 0 ~ 2, default: 2]
+    I:"Waila Data Location"=2
+    B:"Waila Reveal on Sneak"=true
 
     # ModIds to add to the internal whitelist [default: ]
     S:Whitelist <
@@ -86,9 +107,6 @@ recycle {
 
         # Enable/Disable whether recycling recipes for items from [BuildCraft|Core] are added [default: true]
         B:"BuildCraft|Core"=true
-
-        # Enable/Disable whether recycling recipes for items from [BuildCraft|Energy] are added [default: true]
-        B:"BuildCraft|Energy"=true
 
         # Enable/Disable whether recycling recipes for items from [BuildCraft|Factory] are added [default: true]
         B:"BuildCraft|Factory"=true
@@ -169,6 +187,49 @@ recycle {
         B:simplyjetpacks=true
     }
 
+    general {
+        # Divisor value for calculating number of bottles to return when scrapping (higher means less bottles; 0 disables) [range: 0 ~ 2147483647, default: 44]
+        I:"Bottled Experience Value"=44
+
+        # Enable/Disable repair of items using scrap in an anvil [default: false]
+        B:"Disable Anvil Repair"=false
+
+        # Controls whether a Scrap Box will spawn items on right click [default: true]
+        B:"Enable Scrapbox Spawning"=true
+
+        # Controls whether mod specific village generation will occur [default: true]
+        B:"Enable Village Worldgen"=true
+
+        # Max distance to merge items on the ground (0 to disable) [range: 0.0 ~ 6.0, default: 0.0]
+        S:"EntityItem Merge Range"=0.0
+
+        # List of items to delete from inventory when using a Litter Bag [default: [minecraft:cobblestone], [minecraft:sandstone:*], [minecraft:sand:*], [minecraft:gravel], [minecraft:dirt], [minecraft:snowball]]
+        S:"Inventory Trash List" <
+            minecraft:cobblestone
+            minecraft:sandstone:*
+            minecraft:sand:*
+            minecraft:gravel
+            minecraft:dirt
+         >
+
+        # Chance that breaking a grass block will drop worms (1 in N) [range: 0 ~ 2147483647, default: 20]
+        I:"Worm Drop Chance"=20
+
+        # Chance that breaking a grass block will drop worms when raining (1 in N) [range: 0 ~ 2147483647, default: 8]
+        I:"Worm Drop Chance (Rain)"=8
+    }
+
+    rubble {
+        # Attempts per chunk to place rubble piles (higher more frequent discovery) [range: 0 ~ 2147483647, default: 80]
+        I:Density=80
+
+        # Enable/Disable Pile of Rubble worldgen [default: false]
+        B:Disable=false
+
+        # Number of stacks to drop when rubble pile is broken [range: 0 ~ 2147483647, default: 3]
+        I:"Number of Drops"=3
+    }
+
     recipe {
 
         control {
@@ -188,30 +249,32 @@ recycle {
 
     }
 
-    general {
-        # Enable/Disable repair of items using scrap in an anvil [default: false]
-        B:"Disable Anvil Repair"=false
+}
 
-        # Controls whether a Scrap Box will spawn items on right click [default: true]
-        B:"Enable Scrapbox Spawning"=true
 
-        # Max distance to merge items on the ground (0 to disable) [range: 0.0 ~ 6.0, default: 0.0]
-        S:"EntityItem Merge Range"=1.5
+"repair settings" {
+    # Level cost to use Poor Scrap for repair [range: 0 ~ 64, default: 3]
+    I:"Poor Scrap Level Cost"=3
 
-        # Chance that breaking a grass block will drop worms (1 in N) [range: 0 ~ 2147483647, default: 15]
-        I:"Worm Drop Chance"=15
-    }
+    # Poor Scrap Repair Value [range: 0 ~ 64, default: 3]
+    I:"Poor Scrap Repair Value"=3
 
-    rubble {
-        # Attempts per chunk to place rubble piles (higher more frequent discovery) [range: 0 ~ 2147483647, default: 80]
-        I:Density=80
+    # Level cost to rename an item [range: 0 ~ 64, default: 3]
+    I:"Rename Cost"=3
 
-        # Enable/Disable Pile of Rubble worldgen [default: false]
-        B:Disable=false
+    # Multiplier for a Scrap Box [range: 0 ~ 64, default: 9]
+    I:"Scrapbox Multiplier"=9
 
-        # Number of stacks to drop when rubble pile is broken [range: 0 ~ 2147483647, default: 3]
-        I:"Number of Drops"=3
-    }
+    # Level cost to use Standard Scrap for repair [range: 0 ~ 64, default: 4]
+    I:"Standard Scrap Level Cost"=4
 
+    # Standard Scrap Repair Value [range: 0 ~ 64, default: 6]
+    I:"Standard Scrap Repair Value"=6
+
+    # Level cost to use Superior Scrap for repair [range: 0 ~ 64, default: 5]
+    I:"Superior Scrap Level Cost"=5
+
+    # Superior Scrap Repair Value [range: 0 ~ 64, default: 12]
+    I:"Superior Scrap Repair Value"=12
 }
 #+END_EXAMPLE
