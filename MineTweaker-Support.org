@@ -19,35 +19,49 @@ import mods.recycling.RecipeDataRegistry;
 
 var iron = <minecraft:iron_ingot>;
 
-// Sets the ScrapValue of the specified item. 0: NONE, 1: INFERIOR, 2: STANDARD, 3: SUPERIOR
-ItemDataRegistry.setScrapValue(iron, 3);
+// Sets the ScrapValue of the specified item.
+// SCRAPVALUE_NONE
+// SCRAPVALUE_INFERIOR
+// SCRAPVALUE_STANDARD
+// SCRAPVALUE_SUPERIOR
+ItemDataRegistry.setScrapValue(iron, SCRAPVALUE_SUPERIOR);
 
-// Sets the CompostValue of the specified item. 0: NONE, 1: GREEN, 2: BROWN
-ItemDataRegistry.setCompostIngredient(<minecraft:wheat>, 1);
+// Sets the CompostValue of the specified item.
+// COMPOSTVALUE_NONE
+// COMPOSTBVALUE_GREEN
+// COMPOSTVALUE_BROWN
+ItemDataRegistry.setCompostIngredient(<minecraft:wheat>, COMPOSTVALUE_GREEN);
 
-// Tells ThermalRecycling to ignore the recipe during the scan phase. TRUE: ignore the recipe, FALSE: include the recipe
+// Tells ThermalRecycling to ignore the recipe during the scan phase.
+// TRUE: ignore the recipe
+// FALSE: include the recipe
+//
 // Even if a recipe is ignored one can be added using MineTweaker.  This setting affects
 // the automated process.
 ItemDataRegistry.setIgnoreRecipe(<minecraft:torch>, true);
 
-// Tells ThermalRecycling to scrub this item from recipe output. TRUE: scrub from output, FALSE: keep the item
+// Tells ThermalRecycling to scrub this item from recipe output.
+// TRUE: scrub from output
+// FALSE: keep the item
+//
 // This affects only the automated process.  The item can still be added manually using the MineTweaker
 // system.
 ItemDataRegistry.setScrubFromOutput(<minecraft:lava_bucket>, true);
 
-// Tells ThermalRecycling to block the item from being processed in a Thermal Recycler. TRUE: jam the machine, FALSE: process
-ItemDataRegistry.setBlockedFromScrapping(<minecraft:glass>, false);
+// Tells ThermalRecycling to block the item from being processed in a Thermal Recycler.
+// TRUE: jam the machine
+// FALSE: process
+ItemDataRegistry.setBlockedFromScrapping(<minecraft:glass>, true);
 
 // Registers a new recipe for the ThermalRecycler.  Rules can be a bit complicated:
 //
 // If it doesn't already exist it is inserted
 // If it exists, and the quantity matches, it is ignored
 // If it exists, and the quantity is greater, it replaces the existing recipe
-RecipeDataRegistry.add(<minecraft:iron_door>, [<minecraft:iron_ingot> * 3]);
+RecipeDataRegistry.add(<minecraft:iron_door>, [<minecraft:iron_ingot> * 6]);
 
 // Removes the recipe for the specified item from the list.  Note that it could be added
-// back by the Thermal Recycling scan.  If you want to block that behavior use
-// the setIgnoreRecipe() mentioned above.
+// back by the Thermal Recycling scan.
 RecipeDataRegistry.remove(<minecraft:iron_door>);
 
 // Further examples:
