@@ -11,15 +11,58 @@ The [[http://minecraft.curseforge.com/mc-mods/224029-minetweaker3][MineTweaker]]
 
 If MineTweaker3 is loaded Thermal Recycler will register with MineTweaker so that scripts can be written to modify item and recipe behavior.
 
-(The following is a sample.  More detailed documentation to follow.)
-
 #+BEGIN_EXAMPLE
+// Example script for things you can do to modify Thermal Recycling behavior.
+
 import mods.recycling.ItemDataRegistry;
 import mods.recycling.RecipeDataRegistry;
 
 var iron = <minecraft:iron_ingot>;
 
+// Sets the ScrapValue of the specified item. 0: NONE, 1: INFERIOR, 2: STANDARD, 3: SUPERIOR
 ItemDataRegistry.setScrapValue(iron, 3);
+
+// Sets the CompostValue of the specified item. 0: NONE, 1: GREEN, 2: BROWN
+ItemDataRegistry.setCompostIngredient(<minecraft:wheat>, 1);
+
+// Tells ThermalRecycling to ignore the recipe during the scan phase. TRUE: ignore the recipe, FALSE: include the recipe
+// Even if a recipe is ignored one can be added using MineTweaker.  This setting affects
+// the automated process.
+ItemDataRegistry.setIgnoreRecipe(<minecraft:torch>, true);
+
+// Tells ThermalRecycling to scrub this item from recipe output. TRUE: scrub from output, FALSE: keep the item
+// This affects only the automated process.  The item can still be added manually using the MineTweaker
+// system.
+ItemDataRegistry.setScrubFromOutput(<minecraft:lava_bucket>, true);
+
+// Tells ThermalRecycling to block the item from being processed in a Thermal Recycler. TRUE: jam the machine, FALSE: process
+ItemDataRegistry.setBlockedFromScrapping(<minecraft:glass>, false);
+
+// Registers a new recipe for the ThermalRecycler.  Rules can be a bit complicated:
+//
+// If it doesn't already exist it is inserted
+// If it exists, and the quantity matches, it is ignored
+// If it exists, and the quantity is greater, it replaces the existing recipe
 RecipeDataRegistry.add(<minecraft:iron_door>, [<minecraft:iron_ingot> * 3]);
+
+// Removes the recipe for the specified item from the list.  Note that it could be added
+// back by the Thermal Recycling scan.
 RecipeDataRegistry.remove(<minecraft:iron_door>);
+
+// Further examples:
+
+// Sets all wool to a ScrapValue of SUPERIOR
+ItemDataRegistry.setScrapValue(<minecraft:wool:*>, 3);
+
+// Except for the black wool - we want that INFERIOR
+ItemDataRegistry.setScrapValue(<minecraft:wool:15>, 1);
+
+// Strange but true - scrap a stack of logs and have receive a bunch of bread
+RecipeDataRegistry.add(<minecraft:log:*> * 64, [<minecraft:bread> * 32]);
+
+// Scrap all wool to some string
+RecipeDataRegistry.add(<minecraft:wool:*>, [<minecraft:string> * 4]);
+
+// Except for black which can give more
+RecipeDataRegistry.add(<minecraft:wool:15>, [<minecraft:string> * 32]);
 #+END_EXAMPLE
