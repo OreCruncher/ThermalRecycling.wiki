@@ -46,7 +46,8 @@ ItemDataRegistry.setBlockedFromScrapping(<minecraft:glass>, false);
 RecipeDataRegistry.add(<minecraft:iron_door>, [<minecraft:iron_ingot> * 3]);
 
 // Removes the recipe for the specified item from the list.  Note that it could be added
-// back by the Thermal Recycling scan.
+// back by the Thermal Recycling scan.  If you want to block that behavior use
+// the setIgnoreRecipe() mentioned above.
 RecipeDataRegistry.remove(<minecraft:iron_door>);
 
 // Further examples:
