@@ -67,10 +67,10 @@ RecipeDataRegistry.remove(<minecraft:iron_door>);
 // Further examples:
 
 // Sets all wool to a ScrapValue of SUPERIOR
-ItemDataRegistry.setScrapValue(<minecraft:wool:*>, 3);
+ItemDataRegistry.setScrapValue(<minecraft:wool:*>, SCRAPVALUE_SUPERIOR);
 
 // Except for the black wool - we want that INFERIOR
-ItemDataRegistry.setScrapValue(<minecraft:wool:15>, 1);
+ItemDataRegistry.setScrapValue(<minecraft:wool:15>, SCRAPVALUE_INFERIOR);
 
 // Strange but true - scrap a stack of logs and have receive a bunch of bread
 RecipeDataRegistry.add(<minecraft:log:*> * 64, [<minecraft:bread> * 32]);
@@ -80,4 +80,5 @@ RecipeDataRegistry.add(<minecraft:wool:*>, [<minecraft:string> * 4]);
 
 // Except for black which can give more
 RecipeDataRegistry.add(<minecraft:wool:15>, [<minecraft:string> * 32]);
+
 #+END_EXAMPLE
