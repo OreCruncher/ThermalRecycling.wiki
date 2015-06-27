@@ -65,7 +65,7 @@ ItemDataRegistry.setScrapValue(<minecraft:wool:*>, SCRAPVALUE_SUPERIOR);
 // Except for the black wool - we want that INFERIOR
 ItemDataRegistry.setScrapValue(<minecraft:wool:15>, SCRAPVALUE_INFERIOR);
 
-// Strange but true - scrap a stack of logs and have receive a bunch of bread
+// Strange but true - scrap a stack of logs and receive a bunch of bread
 RecipeDataRegistry.add(<minecraft:log:*> * 64, [<minecraft:bread> * 32]);
 
 // Scrap all wool to some string
