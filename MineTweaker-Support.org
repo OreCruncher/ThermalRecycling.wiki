@@ -6,3 +6,20 @@ The [[http://minecraft.curseforge.com/mc-mods/224029-minetweaker3][MineTweaker]]
 
 *** Known Limitations
 + Thermal Recycling will not detect [[http://minecraft.curseforge.com/mc-mods/224029-minetweaker3][MineTweaker]] reload requests.  The server has to be restarted so that Thermal Recycling can properly detect the new recipe modifications.
+
+*Applies to v0.4.2.1ALPHA+*
+
+If MineTweaker3 is loaded Thermal Recycler will register with MineTweaker so that scripts can be written to modify item and recipe behavior.
+
+(The following is a sample.  More detailed documentation to follow.)
+
+#+BEGIN_EXAMPLE
+import mods.recycling.ItemDataRegistry;
+import mods.recycling.RecipeDataRegistry;
+
+var iron = <minecraft:iron_ingot>;
+
+ItemDataRegistry.setScrapValue(iron, 3);
+RecipeDataRegistry.add(<minecraft:iron_door>, [<minecraft:iron_ingot> * 3]);
+RecipeDataRegistry.remove(<minecraft:iron_door>);
+#+END_EXAMPLE
