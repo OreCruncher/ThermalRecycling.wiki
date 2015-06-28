@@ -51,6 +51,11 @@ machines {
         # Control whether client displays visual effects [default: true]
         B:"Enable FX"=true
 
+        # Recipes containing these items will be ignored [default: [ProjectE:item.pe_philosophers_stone]]
+        S:"Recipe Component Blacklist" <
+            ProjectE:item.pe_philosophers_stone
+         >
+
         # The bonus amount of scrap a scrapbox will get when processed with Core: Extraction [range: 0 ~ 4, default: 1]
         I:"Scrapbox Bonus"=1
     }
@@ -212,10 +217,10 @@ recycle {
             minecraft:dirt
          >
 
-        # Chance that breaking a grass block will drop worms (1 in N) [range: 0 ~ 2147483647, default: 20]
+        # Chance that breaking a grass block will drop worms (1 in N) [range: 1 ~ 2147483647, default: 20]
         I:"Worm Drop Chance"=20
 
-        # Chance that breaking a grass block will drop worms when raining (1 in N) [range: 0 ~ 2147483647, default: 8]
+        # Chance that breaking a grass block will drop worms when raining (1 in N) [range: 1 ~ 2147483647, default: 8]
         I:"Worm Drop Chance (Rain)"=8
     }
 
