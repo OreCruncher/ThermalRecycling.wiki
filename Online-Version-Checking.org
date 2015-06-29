@@ -2,7 +2,7 @@ When Thermal Recycling is loaded it will start a background process to determine
 
 [[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/version_update.png]]
 
-The text between the square brackets ("[]") is clickable.  When clicked it will offer to open up the Internet browser at the Thermal Recycling homepage on CurseForge.
+The text between the square brackets ("[ ]") is clickable.  When clicked it will offer to open up the Internet browser at the Thermal Recycling homepage on CurseForge.
 
 The online checking behavior can be disabled by changing the configuration file:
 
