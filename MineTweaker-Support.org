@@ -73,6 +73,19 @@ RecipeDataRegistry.add(<minecraft:wool:*>, [<minecraft:string> * 4]);
 
 // Except for black which can give more
 RecipeDataRegistry.add(<minecraft:wool:15>, [<minecraft:string> * 32]);
+
+
+// v0.4.3.0ALPHA+
+// Extraction!  If iron ore is extracted there is a 50% chance to give stone.
+// The null entry means nothing is given.
+ExtractionDataRegistry.add(<minecraft:iron_ore>, null, 1);
+ExtractionDataRegistry.add(<minecraft:iron_ore>, <minecraft:stone>, 1);
+
+// Remove the netherrack extraction recipe
+ExtractionDataRegistry.remove(<minecraft:netherrack>);
+
+// Extract an iron door to get a pumpkin
+ExtractionDataRegistry.add(<minecraft:iron_door>, <minecraft:pumpkin>, 1);
 #+END_EXAMPLE
 
 *** Known Limitations
