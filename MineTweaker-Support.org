@@ -9,6 +9,7 @@ If MineTweaker3 is loaded Thermal Recycler will register with MineTweaker so tha
 
 import mods.recycling.ItemDataRegistry;
 import mods.recycling.RecipeDataRegistry;
+import mods.recycling.ExtractionDataRegistry;
 
 var iron = <minecraft:iron_ingot>;
 
