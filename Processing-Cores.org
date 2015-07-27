@@ -15,7 +15,7 @@ Extracting Scrap Boxes is superior than extracting the same tier of Scrap.  The 
 Other items can be extracted as well to obtain other resources:
 
 + Soul Sand => Sand, Gravel, or Ghast Tear
-+ Netherrack => Gravel, Glowstone Dust, or Redstone Dust
++ Netherrack => Gravel, Glowstone Dust, Redstone Dust, or Electrum Dust
 + End Stone => Stone or Ender Pearl
 + Pumpkin => 6 Pumpkin Seeds
 + Melon => 12 Melon Seeds
