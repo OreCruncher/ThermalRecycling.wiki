@@ -6,9 +6,20 @@ The scrapping behavior of the [[https://github.com/OreCruncher/ThermalRecycling/
 The decomposition core allows the [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]] to break an item down into it's components (ingredients).  The extraction core allows for the extraction of dust resources from Scrap and Scrap Boxes.
 
 *** Extraction Core
-Extraction core operation is pretty straight forward.  When installed the [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]] will only accept [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes][Scrap and Scrap Boxes]] as input.  When processed the [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]] will convert the scrap item into some sort of dust based on the quality of the scrap.
+The Extraction Core allows resources to be "extracted" from other items using the [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]].  Most common items to be extracted are [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes][Scrap and Scrap Boxes]].
 
-Extracting a [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes][Scrap Box]] is better than using the [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes][Scrap]] itself.  By default a [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-and-Scrap-Boxes][Scrap Box]] gets a bonus when extracted, counting as 9 pieces of scrap rather than the 8 pieces it takes to make.  This bonus can be adjusted by changing the configuration file.
+Extracting Scrap Boxes is superior than extracting the same tier of Scrap.  The Scrap Box extraction yields the equivalent of 9 Scrap of the same tier using the same amount of power and time.  The bonus given to a Scrap Box can be adjusted by changing the configuration file.
+
+_Applies to v0.4.3.0ALPHA+_
+
+Other items can be extracted as well to obtain other resources:
+
++ Soul Sand => Sand, Gravel, or Ghast Tear
++ Netherrack => Gravel, Glowstone Dust, or Redstone Dust
++ End Stone => Stone or Ender Pearl
++ Pumpkin => 6 Pumpkin Seeds
++ Melon => 12 Melon Seeds
++ Wheat => Wheat Seeds
 
 *** Decomposition Core
 Various levels of decomposition cores can be crafted, each level granting special abilities to the scrapping process:
