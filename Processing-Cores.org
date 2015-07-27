@@ -10,7 +10,7 @@ The Extraction Core allows resources to be "extracted" from other items using th
 
 Extracting Scrap Boxes is superior than extracting the same tier of Scrap.  The Scrap Box extraction yields the equivalent of 9 Scrap of the same tier using the same amount of power and time.  The bonus given to a Scrap Box can be adjusted by changing the configuration file.
 
-_Applies to v0.4.3.0ALPHA+_
+*Applies to v0.4.3.0ALPHA+*
 
 Other items can be extracted as well to obtain other resources:
 
