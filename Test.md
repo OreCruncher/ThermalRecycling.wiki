@@ -1,1 +1,1 @@
-[![Master Branch](https://travis-ci.org/OreCruncher/ThermalRecycling.svg?branch=master)](https://travis-ci.org/OreCruncher/ThermalRecycling)
+[![Master Branch](http://widget.mcf.li/mc-mods/minecraft/mb-battlegear-2)](https://travis-ci.org/OreCruncher/ThermalRecycling)
