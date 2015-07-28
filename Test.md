@@ -1,1 +1,0 @@
-![Test](http://htmlpreview.github.io/?http://widget.mcf.li/mc-mods/minecraft/mb-battlegear-2)
