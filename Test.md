@@ -1,1 +1,1 @@
-<div src="http://widget.mcf.li/mc-mods/minecraft/mb-battlegear-2" width="100%" style="border: none;"></div>
+<iframe src="http://widget.mcf.li/mc-mods/minecraft/mb-battlegear-2" width="100%" style="border: none;"></iframe>
