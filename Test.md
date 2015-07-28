@@ -1,1 +1,1 @@
-[![Master Branch](https://widget.mcf.li/mc-mods/minecraft/mb-battlegear-2)]http://widget.mcf.li/mc-mods/minecraft/mb-battlegear-2)
+[![Test](https://widget.mcf.li/mc-mods/minecraft/mb-battlegear-2)](http://widget.mcf.li/mc-mods/minecraft/mb-battlegear-2)
