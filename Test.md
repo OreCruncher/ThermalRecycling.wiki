@@ -1,0 +1,1 @@
+[![Master Branch](https://travis-ci.org/OreCruncher/ThermalRecycling.svg?branch=master)](https://travis-ci.org/OreCruncher/ThermalRecycling)
