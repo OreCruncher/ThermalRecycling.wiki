@@ -1,1 +1,1 @@
-[![Test](https://widget.mcf.li/mc-mods/minecraft/mb-battlegear-2)](http://widget.mcf.li/mc-mods/minecraft/mb-battlegear-2)
+[![Test](http://htmlpreview.github.com/?https://widget.mcf.li/mc-mods/minecraft/mb-battlegear-2)](http://widget.mcf.li/mc-mods/minecraft/mb-battlegear-2)
