@@ -76,7 +76,6 @@ RecipeDataRegistry.add(<minecraft:wool:*>, [<minecraft:string> * 4]);
 RecipeDataRegistry.add(<minecraft:wool:15>, [<minecraft:string> * 32]);
 
 
-// v0.4.3.0ALPHA+
 // Extraction!  If iron ore is extracted there is a 50% chance to give stone.
 // The null entry means nothing is given.  Each successive add for an input item
 // will add a weight table entry.  If you are not sure what a weight table is
