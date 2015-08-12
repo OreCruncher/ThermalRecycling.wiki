@@ -20,4 +20,4 @@ I:"Worm Drop Chance"=20
 I:"Worm Drop Chance (Rain)"=8
 #+END_EXAMPLE
 
-If for some reason you want to disable the dropping of worms you can set the chance value to the largest possible number.  Strictly speaking this will not disable the feature, but the chances of a worm drop would be like playing the lottery.
+If for some reason you want to disable the dropping of worms you can set "Worm Drop Chance" to 0 or the largest possible number.
