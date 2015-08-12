@@ -13,11 +13,11 @@ The Handful of Worms can be fed to a chicken.  If the chicken is a baby it will 
 The drop chance for worms can be changed using the configuration file:
 
 #+BEGIN_EXAMPLE
-# Chance that breaking a grass block will drop worms (1 in N) [range: 0 ~ 2147483647, default: 20]
+# Chance that breaking a grass block will drop worms (1 in N) [range: 1 ~ 2147483647, default: 20]
 I:"Worm Drop Chance"=20
 
-# Chance that breaking a grass block will drop worms when raining (1 in N) [range: 0 ~ 2147483647, default: 8]
+# Chance that breaking a grass block will drop worms when raining (1 in N) [range: 1 ~ 2147483647, default: 8]
 I:"Worm Drop Chance (Rain)"=8
 #+END_EXAMPLE
 
-If for some reason you want to disable the dropping of worms you can set "Worm Drop Chance" to 0 or the largest possible number.
+If for some reason you want to disable the dropping of worms you can set "Worm Drop Chance" to the largest possible number (2147483647).
