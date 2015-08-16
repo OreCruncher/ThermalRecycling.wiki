@@ -1,1 +1,3 @@
 [[https://github.com/OreCruncher/ThermalRecycling/wiki][Wiki home]].
+
+NOTE: Make sure you have the most up-to-date version of the mod.  Fixes are being made and will show up in newer versions.  The official download location can be found on [[http://minecraft.curseforge.com/mc-mods/229666-thermal-recycling][Curse Forge]].
