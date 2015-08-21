@@ -2,4 +2,7 @@ NOTE: Applies to v0.4.3.5+
 
 |Icon|Name|Health|Saturation|Effect|
 |----+----+------+----------+------|
+|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/soylentGreen.png|width=32px]]|Soylent Green|10|1.0|-|
+|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/soylentRed.png|width=32px]]|Soylent Red|2|0.3|Regeneration I 10 seconds|
+|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/soylentYellow.png|width=32px]]|Soylent Yellow|2|0.3|Night Vision 30 seconds|
 |----+----+------+----------+------|
