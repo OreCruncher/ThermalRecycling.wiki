@@ -6,3 +6,15 @@ NOTE: Applies to v0.4.3.5+
 |[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/soylentRed.png|width=32px]]|Soylent Red|2|0.3|Regeneration I 10 seconds|
 |[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/soylentYellow.png|width=32px]]|Soylent Yellow|2|0.3|Night Vision 30 seconds|
 |----+----+------+----------+------|
+
+(For comparison Cooked Beef has Health of 8, and Saturation of 0.8.)
+
+Soylent Food can be created by using the Thermal Recycler and the Extraction core:
+
++ Soylent Green: 16 Rotten Flesh
++ Soylent Yellow: 6 Pumpkins, 12 Carrots, 16 Potatoes, or 12 Apples
++ Soylent Red: 6 Raw Beef, 8 Raw Pork Chops, 12 Raw Fish, or 8 Raw Chicken
+
+Soylent Green is like normal food and obeys the standard eating rules.  Soylent Yellow and Red can be eaten at any time to get the bonus effect.
+
+NOTE: Soylent Green can be received as a drop for killing Villagers, Villager Zombies, and regular Players.  It can also be received as a drop for breaking a Pile of Rubble.
