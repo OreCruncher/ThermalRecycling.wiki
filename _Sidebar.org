@@ -7,6 +7,9 @@
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Online-Version-Checking][Online Version Checking]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/MineTweaker-Support][MineTweaker3 Support]]
 
+*Food*
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Soylent-Food][Soylent Food]]
+
 *Machines/Blocks*
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-Assessor][Scrap Assessor]]
