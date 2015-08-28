@@ -25,3 +25,4 @@ The following are mods that are recognized by Thermal Recycling.  Mods that are 
 * Redstone Armory
 * Applied Energistics 2 rv2
 * Immersive Engineering
+* AgriCraft
