@@ -1,5 +1,3 @@
-NOTE: Applies to v0.4.3.5+
-
 |Icon|Name|Health|Saturation|Effect|
 |----+----+------+----------+------|
 |[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/soylentGreen.png|width=32px]]|Soylent Green|10|1.0|-|
