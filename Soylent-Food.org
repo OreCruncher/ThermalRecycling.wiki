@@ -16,5 +16,5 @@ Soylent Food can be created by using the Thermal Recycler and the Extraction cor
 Soylent Green is like normal food and obeys the standard eating rules.  Soylent Yellow and Red can be eaten at any time to get the bonus effect.
 
 Notes:
-+ Soylent Green can be received as a drop for killing Villagers, Villager Zombies, and regular Players.  It can also be received as a drop for breaking a Pile of Rubble.
++ Soylent Green can be received as a drop when a *player* kills Villagers, Villager Zombies, and regular Players.  It can also be received as a drop for breaking a Pile of Rubble.
 + Motivation for Soylent food comes from a very good movie, [[https://en.wikipedia.org/wiki/Soylent_Green][Soylent Green]].
