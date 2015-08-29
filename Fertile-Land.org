@@ -23,4 +23,4 @@ I:"Worm Drop Chance (Rain)"=8
 If for some reason you want to disable the dropping of worms you can set "Worm Drop Chance" to the largest possible number (2147483647).
 
 Notes:
-+ Starting with [[http://minecraft.curseforge.com/mc-mods/225635-agricraft][AgriCraft 1.4.0-beta2]] crop sticks can be placed on Fertile Land.
++ Starting with [[http://minecraft.curseforge.com/mc-mods/225635-agricraft][AgriCraft 1.4.0-beta-2]] crop sticks can be placed on Fertile Land.
