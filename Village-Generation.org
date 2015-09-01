@@ -9,6 +9,12 @@ This world generation feature can be turned off via the configuration file:
 #+BEGIN_EXAMPLE
     # Controls whether mod specific village generation will occur [default: true]
     B:"Enable Village Worldgen"=true
+
+    # Maxium number of vending machines to generate in a village [range: 1 ~ 5, default: 1]
+    I:"Village Structure Count"=1
+
+    # Relative weight for structure during village generation (higher = more common) [range: 1 ~ 1000, default: 10]
+    I:"Village Structure Weight"=10
 #+END_EXAMPLE
 
 *ThermalRecycling v0.4.4.0ALPHA+*
