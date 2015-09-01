@@ -11,6 +11,20 @@ This world generation feature can be turned off via the configuration file:
     B:"Enable Village Worldgen"=true
 #+END_EXAMPLE
 
+*ThermalRecycling v0.4.4.0ALPHA+*
+In addition to the basic Vanilla trade professions, three additional ones are added by ThermalRecycling:
+
++ Herder: will contain spawn eggs for vanilla livestock (cows, chickens, sheep, etc.)
++ Arborist: will contain trades for vanilla logs and saplings
++ Hunter: will contain trades for drops, such as bones, spider eyes, blaze rods, and skulls
+
+The additional trade types can be turned off using the configuration file:
+
+#+BEGIN_EXAMPLE
+    # Enables extra Village Gen vending types for Vending Machine [default: true]
+    B:"Enable Extra Village Vending Types"=true
+#+END_EXAMPLE
+
 *** Notes
 + Only vanilla Minecraft trades are available.  Mod specific merchant trades are not included.  This is done so that mod authors can develop their own gameplay mechanics.
 + Players will be able to buy/sell to the limits of the items configured in the Vending Machine.
