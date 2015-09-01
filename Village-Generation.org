@@ -18,16 +18,16 @@ Village Vending professions have been refactored and now has the following behav
 + Selection of the profession used to randomize content for a village vending machine is now weighted.  This means that some vending professions are rarer than others. (Higher weight means more common.  If you want to find out more about this search the internet for Weight Tables.)
 + Custom vending professions can be created using MineTweaker scripts.
 
-|Profession|Weight|Comments|
+|Profession|Weight|Tweaker Name|Comments|
 |----------+------+--------|
-|Farmer|100|Vanilla gen|
-|Librarian|50|Vanilla gen|
-|Priest|75|Vanilla gen|
-|Blacksmith|100|Vanilla gen|
-|Butcher|100|Vanilla gen|
-|Herder|80|Spawn eggs for vanilla livestock (cows, chickens, sheep, etc.)|
-|Arborist|100|Vanilla logs and saplings|
-|Hunter|50|Trades for drops, such as bones, spider eyes, blaze rods, and skulls|
+|Farmer|100|N/A|Vanilla gen|
+|Librarian|50|N/A|Vanilla gen|
+|Priest|75|N/A|Vanilla gen|
+|Blacksmith|100|N/A|Vanilla gen|
+|Butcher|100|N/A|Vanilla gen|
+|Herder|80|msg.VendoFormat.Herder|Spawn eggs for vanilla livestock (cows, chickens, sheep, etc.)|
+|Arborist|100|msg.VendoFormat.Arborist|Vanilla logs and saplings|
+|Hunter|50|msg.VendoFormat.Hunter|Trades for drops, such as bones, spider eyes, blaze rods, and skulls|
 |----------+------+--------|
 
 The additional trade types can be turned off using the configuration file:
