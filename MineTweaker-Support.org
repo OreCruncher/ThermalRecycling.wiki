@@ -4,7 +4,7 @@ The [[http://minecraft.curseforge.com/mc-mods/224029-minetweaker3][MineTweaker]]
 
 If MineTweaker3 is loaded Thermal Recycler will register with MineTweaker so that scripts can be written to modify item and recipe behavior.
 
-Information on the various constants defined by Thermal Recycling can be found [[https://github.com/OreCruncher/ThermalRecycling/blob/master/src/main/java/org/blockartistry/mod/ThermalRecycling/tweaker/Constants.java][here]].  Look down in the `register()` method.
+Information on the various constants defined by Thermal Recycling can be found [[https://github.com/OreCruncher/ThermalRecycling/blob/master/src/main/java/org/blockartistry/mod/ThermalRecycling/tweaker/Constants.java][here]].  Look down in the =register()= method.
 
 #+BEGIN_EXAMPLE
 // Example script for things you can do to modify Thermal Recycling behavior.
