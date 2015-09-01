@@ -10,6 +10,7 @@ If MineTweaker3 is loaded Thermal Recycler will register with MineTweaker so tha
 import mods.recycling.ItemDataRegistry;
 import mods.recycling.RecipeDataRegistry;
 import mods.recycling.ExtractionDataRegistry;
+import mods.recycling.VendingProfessionRegistry; // ThermalRecycling v0.4.4.0ALPHA+
 
 var iron = <minecraft:iron_ingot>;
 
@@ -88,6 +89,15 @@ ExtractionDataRegistry.remove(<minecraft:netherrack>);
 
 // Extract an iron door to get a pumpkin
 ExtractionDataRegistry.add(<minecraft:iron_door>, <minecraft:pumpkin>, 1);
+
+// ThermalRecycling v0.4.4.0ALPHA+
+// Setup a new village vending trade
+var id = VendingProfessionRegistry.createProfession("Soylent", COLOR_BLACK, COLOR_LIGHTBLUE);
+VendingProfessionRegistry.addTrade(id, <minecraft:emerald>, 2, 4, null, 0, 0, <recycling:soylentGreen>, 2, 2, 0.7);
+VendingProfessionRegistry.addTrade(id, <minecraft:emerald>, 2, 4, null, 0, 0, <recycling:soylentYellow>, 2, 2, 0.7);
+VendingProfessionRegistry.addTrade(id, <minecraft:emerald>, 2, 4, null, 0, 0, <recycling:soylentRed>, 2, 2, 0.7);
+
+
 #+END_EXAMPLE
 
 *** Known Limitations
