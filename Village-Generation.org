@@ -15,7 +15,7 @@ This world generation feature can be turned off via the configuration file:
 
 Village Vending professions have been refactored and now has the following behavior:
 + Generation of vanilla trade lists is now delegated down to Minecraft code.  This means that trades for mods that modify the vanilla trade lists will be included in the trade lists.
-+ Selection of the profession used to randomize content for a village vending machine is now weighted.  This means the rarity of the profession will cause more randomness. (Higher weight means more common.  If you want to find out more about this search the internet for Weight Tables.)
++ Selection of the profession used to randomize content for a village vending machine is now weighted.  This means that some vending professions are rarer than others. (Higher weight means more common.  If you want to find out more about this search the internet for Weight Tables.)
 + Custom vending professions can be created using MineTweaker scripts.
 
 |Profession|Weight|Comments|
