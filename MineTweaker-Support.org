@@ -110,7 +110,10 @@ VendingProfessionRegistry.addTrade(id, <minecraft:emerald>, 2, 4, <minecraft:coa
 // Soylent Red.
 VendingProfessionRegistry.addTrade(id, <minecraft:iron_ore>, 2, 4, null, 0, 0, <recycling:soylentRed>, 2, 2, 0.7);
 
-
+// Add a trade to an existing Vending Profession.  This trade is added to the Herder profession.
+// It allows a player to give 2-4 Soylent Green in exchange for 1-2 emeralds.
+id = VendingProfessionRegistry.findProfession("msg.VendoFormat.Herder");
+VendingProfessionRegistry.addTrade(id, <recycling:soylentGreen>, 2, 4, null, 0, 0, <minecraft:emerald>, 1, 2, 0.7);
 #+END_EXAMPLE
 
 *** Known Limitations
