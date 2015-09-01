@@ -91,11 +91,22 @@ ExtractionDataRegistry.remove(<minecraft:netherrack>);
 ExtractionDataRegistry.add(<minecraft:iron_door>, <minecraft:pumpkin>, 1);
 
 // ThermalRecycling v0.4.4.0ALPHA+
-// Setup a new village vending trade
-var id = VendingProfessionRegistry.createProfession("Soylent", COLOR_BLACK, COLOR_LIGHTBLUE);
+// Setup a new village vending trade.  The title that will show will be "Vend-O-Soylent", and
+// will be colored black on light blue.  The selection will have a weight of 1000 which will
+// cause it to be the most commonly selected vending profession.
+var id = VendingProfessionRegistry.createProfession("Soylent", COLOR_BLACK, COLOR_LIGHTBLUE, 1000);
+
+// This will setup a single trade.  The trade the player will be asked to give 2-4 emeralds, and
+// in exchange they will get 2 Soylent Green. The probably of selection for trade is 70% (0.7).
 VendingProfessionRegistry.addTrade(id, <minecraft:emerald>, 2, 4, null, 0, 0, <recycling:soylentGreen>, 2, 2, 0.7);
-VendingProfessionRegistry.addTrade(id, <minecraft:emerald>, 2, 4, null, 0, 0, <recycling:soylentYellow>, 2, 2, 0.7);
-VendingProfessionRegistry.addTrade(id, <minecraft:emerald>, 2, 4, null, 0, 0, <recycling:soylentRed>, 2, 2, 0.7);
+
+// This will add another trade that will accept 2-4 emeralds and 1 coal in exchange for
+// 2 Soylent Red.  As with the first there is a 70% chance of selection.
+VendingProfessionRegistry.addTrade(id, <minecraft:emerald>, 2, 4, <minecraft:coal>, 1, 1, <recycling:soylentYellow>, 2, 2, 0.7);
+
+// Similar to the others, but the player would give 2-4 iron ore in exchange for 2
+// Soylent Red.
+VendingProfessionRegistry.addTrade(id, <minecraft:iron_ore>, 2, 4, null, 0, 0, <recycling:soylentRed>, 2, 2, 0.7);
 
 
 #+END_EXAMPLE
