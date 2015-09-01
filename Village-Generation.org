@@ -12,6 +12,19 @@ This world generation feature can be turned off via the configuration file:
 #+END_EXAMPLE
 
 *ThermalRecycling v0.4.4.0ALPHA+*
+
+|Profession|Weight|Comments|
+|----------+------+--------|
+|Farmer|100|Vanilla gen|
+|Librarian|50|Vanilla gen|
+|Priest|75|Vanilla gen|
+|Blacksmith|100|Vanilla gen|
+|Butcher|100|Vanilla gen|
+|Herder|80||
+|Arborist|100||
+|Hunter|50||
+|----------+------+--------|
+
 In addition to the basic Vanilla trade professions, three additional ones are added by ThermalRecycling:
 
 + Herder: will contain spawn eggs for vanilla livestock (cows, chickens, sheep, etc.)
