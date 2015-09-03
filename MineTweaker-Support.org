@@ -110,6 +110,8 @@ ExtractionDataRegistry.add(<minecraft:iron_door>, <minecraft:pumpkin>, 1);
 #+END_EXAMPLE
 
 **** Village Vending Machine Professions
+The Vending Profession Registry contains a list of all professions and trade tables that could be used by Thermal Recycling's village world generation logic when creating a vending machine.
+
 NOTE: Constants for colors can be found [[https://github.com/OreCruncher/ThermalRecycling/blob/master/src/main/java/org/blockartistry/mod/ThermalRecycling/tweaker/Constants.java][here]].
 #+BEGIN_EXAMPLE
 // ThermalRecycling v0.4.4.0ALPHA+
