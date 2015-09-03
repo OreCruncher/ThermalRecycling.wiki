@@ -7,6 +7,8 @@ If MineTweaker3 is loaded Thermal Recycler will register with MineTweaker so tha
 Information on the various constants defined by Thermal Recycling can be found [[https://github.com/OreCruncher/ThermalRecycling/blob/master/src/main/java/org/blockartistry/mod/ThermalRecycling/tweaker/Constants.java][here]].  Look down in the =register()= method.
 
 **** Item Data Registry
+The Item Data Registry allows modification of Thermal Recycling item attributes for any given or generic version of an item.  *Any* item can be modified this way without needing to have direct support for a mod by Thermal Recycling.
+
 #+BEGIN_EXAMPLE
 // Example script for things you can do to modify Thermal Recycling behavior.
 
@@ -27,7 +29,7 @@ ItemDataRegistry.setScrapValue(iron, SCRAPVALUE_SUPERIOR);
 // COMPOSTVALUE_BROWN
 ItemDataRegistry.setCompostIngredient(<minecraft:wheat>, COMPOSTVALUE_GREEN);
 
-// Tells ThermalRecycling to ignore the recipe during the scan phase.
+// Tells ThermalRecycling to ignore the recipe during the recipe scan phase.
 // TRUE: ignore the recipe
 // FALSE: include the recipe
 //
@@ -51,6 +53,8 @@ ItemDataRegistry.setBlockedFromScrapping(<minecraft:glass>, true);
 #+END_EXAMPLE
 
 **** Recipe Data Registry
+The Recipe Data Registry contains the list of recipes for the Thermal Recycler when the decomposition core is installed.
+
 #+BEGIN_EXAMPLE
 import mods.recycling.RecipeDataRegistry;
 import mods.recycling.ItemDataRegistry;
@@ -86,6 +90,8 @@ RecipeDataRegistry.add(<minecraft:wool:15>, [<minecraft:string> * 32]);
 #+END_EXAMPLE
 
 **** Extraction Data Registry
+The Extraction Data Registry contains the list of recipes that the Thermal Recycler will use when an extraction core is installed.
+
 #+BEGIN_EXAMPLE
 import mods.recycling.ExtractionDataRegistry;
 
