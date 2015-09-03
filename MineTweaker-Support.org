@@ -92,7 +92,7 @@ ExtractionDataRegistry.remove(<minecraft:netherrack>);
 ExtractionDataRegistry.add(<minecraft:iron_door>, <minecraft:pumpkin>, 1);
 #+END_EXAMPLE
 
-***Village Vending Machine Professions***
+**** Village Vending Machine Professions
 #+BEGIN_EXAMPLE
 // ThermalRecycling v0.4.4.0ALPHA+
 import mods.recycling.VendingProfessionRegistry;
@@ -120,7 +120,7 @@ id = VendingProfessionRegistry.findProfession("msg.VendoFormat.Herder");
 VendingProfessionRegistry.addTrade(id, <recycling:soylentGreen>, 2, 4, null, 0, 0, <minecraft:emerald>, 1, 2, 0.7);
 #+END_EXAMPLE
 
-***Pile of Rubble Loot Table***
+**** Pile of Rubble Loot Table
 #+BEGIN_EXAMPLE
 // v0.4.4.1ALPHA+
 import mods.recycling.RubblePileDataRegistry;
