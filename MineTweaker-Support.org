@@ -143,6 +143,7 @@ import mods.recycling.RubblePileDataRegistry;
 
 // Rubble piles!  Remove Soylent Green...
 RubblePileDataRegistry.remove(<recycling:soylentGreen>);
+
 // ...and add a stack of diamonds (item, min, max, weight).
 RubblePileDataRegistry.add(<minecraft:diamond>, 64, 64, 1000);
 #+END_EXAMPLE
