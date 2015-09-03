@@ -145,6 +145,8 @@ VendingProfessionRegistry.addTrade(id, <recycling:soylentGreen>, 2, 4, null, 0, 
 #+END_EXAMPLE
 
 **** Pile of Rubble Loot Table
+The Rubble Pile Data Registry facilitates modification of the underlying ChestHook entry for Pile of Rubble.
+
 #+BEGIN_EXAMPLE
 // v0.4.4.1ALPHA+
 import mods.recycling.RubblePileDataRegistry;
