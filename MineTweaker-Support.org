@@ -39,11 +39,12 @@ ItemDataRegistry.setIgnoreRecipe(<minecraft:torch>, true);
 // TRUE: scrub from output
 // FALSE: keep the item
 //
-// This affects only the automated process.  The item can still be added manually using the MineTweaker
-// system.
+// This affects only the automated process.  The item can still be added manually
+// using the MineTweaker system.
 ItemDataRegistry.setScrubFromOutput(<minecraft:lava_bucket>, true);
 
-// Tells ThermalRecycling to block the item from being processed in a Thermal Recycler.
+// Tells ThermalRecycling to block the item from being processed in a Thermal
+// Recycler.
 // TRUE: jam the machine
 // FALSE: process
 ItemDataRegistry.setBlockedFromScrapping(<minecraft:glass>, true);
@@ -54,15 +55,16 @@ ItemDataRegistry.setBlockedFromScrapping(<minecraft:glass>, true);
 import mods.recycling.RecipeDataRegistry;
 import mods.recycling.ItemDataRegistry;
 
-// Registers a new recipe for the ThermalRecycler.  Rules can be a bit complicated:
+// Registers a new recipe for the ThermalRecycler.  Rules can be a bit
+// complicated:
 //
 // If it doesn't already exist it is inserted
 // If it exists, and the quantity matches, it is ignored
 // If it exists, and the quantity is greater, it replaces the existing recipe
 RecipeDataRegistry.add(<minecraft:iron_door>, [<minecraft:iron_ingot> * 6]);
 
-// Removes the recipe for the specified item from the list.  Note that it could be added
-// back by the Thermal Recycling scan.
+// Removes the recipe for the specified item from the list.  Note that it could
+// be added back by the Thermal Recycling scan.
 RecipeDataRegistry.remove(<minecraft:iron_door>);
 
 // Further examples:
