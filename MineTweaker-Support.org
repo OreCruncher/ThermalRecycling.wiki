@@ -6,12 +6,11 @@ If MineTweaker3 is loaded Thermal Recycler will register with MineTweaker so tha
 
 Information on the various constants defined by Thermal Recycling can be found [[https://github.com/OreCruncher/ThermalRecycling/blob/master/src/main/java/org/blockartistry/mod/ThermalRecycling/tweaker/Constants.java][here]].  Look down in the =register()= method.
 
+**** Item Data Registry
 #+BEGIN_EXAMPLE
 // Example script for things you can do to modify Thermal Recycling behavior.
 
 import mods.recycling.ItemDataRegistry;
-import mods.recycling.RecipeDataRegistry;
-import mods.recycling.ExtractionDataRegistry;
 
 var iron = <minecraft:iron_ingot>;
 
@@ -48,6 +47,12 @@ ItemDataRegistry.setScrubFromOutput(<minecraft:lava_bucket>, true);
 // TRUE: jam the machine
 // FALSE: process
 ItemDataRegistry.setBlockedFromScrapping(<minecraft:glass>, true);
+#+END_EXAMPLE
+
+**** Recipe Data Registry
+#+BEGIN_EXAMPLE
+import mods.recycling.RecipeDataRegistry;
+import mods.recycling.ItemDataRegistry;
 
 // Registers a new recipe for the ThermalRecycler.  Rules can be a bit complicated:
 //
@@ -76,7 +81,11 @@ RecipeDataRegistry.add(<minecraft:wool:*>, [<minecraft:string> * 4]);
 
 // Except for black which can give more
 RecipeDataRegistry.add(<minecraft:wool:15>, [<minecraft:string> * 32]);
+#+END_EXAMPLE
 
+**** Extraction Data Registry
+#+BEGIN_EXAMPLE
+import mods.recycling.ExtractionDataRegistry;
 
 // Extraction!  If iron ore is extracted there is a 50% chance to give stone.
 // The null entry means nothing is given.  Each successive add for an input item
