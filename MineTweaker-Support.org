@@ -118,12 +118,13 @@ var id = VendingProfessionRegistry.createProfession("Soylent", COLOR_BLACK, COLO
 // of selection for trade is 70% (0.7).
 VendingProfessionRegistry.addTrade(id, <minecraft:emerald>, 2, 4, null, 0, 0, <recycling:soylentGreen>, 2, 2, 0.7);
 
-// This will add another trade that will accept 2-4 emeralds and 1 coal in exchange
-// for 2 Soylent Yellow.  As with the first there is a 70% chance of selection.
+// This will add another trade that will accept 2-4 emeralds and 1 coal in
+// exchange for 2 Soylent Yellow.  As with the first there is a 70% chance of
+// selection.
 VendingProfessionRegistry.addTrade(id, <minecraft:emerald>, 2, 4, <minecraft:coal>, 1, 1, <recycling:soylentYellow>, 2, 2, 0.7);
 
-// Similar to the others, but the player would give 2-4 iron ore in exchange for 2
-// Soylent Red.
+// Similar to the others, but the player would give 2-4 iron ore in exchange
+// for 2 Soylent Red.
 VendingProfessionRegistry.addTrade(id, <minecraft:iron_ore>, 2, 4, null, 0, 0, <recycling:soylentRed>, 2, 2, 0.7);
 
 // Add a trade to an existing Vending Profession.  This trade is added to the
