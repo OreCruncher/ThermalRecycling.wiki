@@ -2,28 +2,7 @@
 
 Thermal Recycling adds a small village structure to world generation.  A Vending Machine will be placed and populated with random Vanilla merchant trades.  The Vending Machine will be owned by the mod and will have an external name of =Vend-O-nnnn= where nnnn is the Villager profession used to populate the Vending Machine.
 
-The content of the Vending Machine will be random based on the Villager professions in Minecraft (Farmer, Librarian, Priest, Blacksmith, or Butcher).  When the Vending Machine is placed by worldgen, the mod will randomly select a profession, and based on that profession will randomly select up to 6 trades to configure.  The quantity of an item for trade is random and enough material is added to the Vending Machine inventory to cover.
-
-This world generation feature can be turned off via the configuration file:
-
-#+BEGIN_EXAMPLE
-    # Controls whether mod specific village generation will occur [default: true]
-    B:"Enable Village Worldgen"=true
-
-    # Maxium number of vending machines to generate in a village [range: 1 ~ 5, default: 1]
-    I:"Village Structure Count"=1
-
-    # Relative weight for structure during village generation (higher = more common) [range: 1 ~ 1000, default: 10]
-    I:"Village Structure Weight"=10
-#+END_EXAMPLE
-
-*ThermalRecycling v0.4.4.0ALPHA+*
-
-Village Vending professions have been refactored and now has the following behavior:
-+ Generation of vanilla trade lists is now delegated down to Minecraft code.  This means that trades for mods that modify the vanilla trade lists will be included in the trade lists.
-+ Selection of the profession used to randomize content for a village vending machine is now weighted.  This means that some vending professions are rarer than others. (Higher weight means more common.  If you want to find out more about this search the internet for Weight Tables.)
-+ Custom vending professions can be created using MineTweaker scripts.
-+ Existing custom vending professions can be modified.  Builtin vanilla trades cannot be modified using this API.
+The content of the Vending Machine will be random based on the Villager professions in Minecraft.  When the Vending Machine is placed by worldgen, the mod will randomly select a profession, and based on that profession will randomly select up to 6 trades to configure.  The quantity of an item for trade is random and enough material is added to the Vending Machine inventory to cover.
 
 |Profession|Weight|Tweaker Name|Comments|
 |----------+------+--------|
@@ -37,9 +16,18 @@ Village Vending professions have been refactored and now has the following behav
 |Hunter|50|msg.VendoFormat.Hunter|Trades for drops, such as bones, spider eyes, blaze rods, and skulls|
 |----------+------+--------|
 
-The additional trade types can be turned off using the configuration file:
+This world generation feature can be modified using the configuration file:
 
 #+BEGIN_EXAMPLE
+    # Controls whether mod specific village generation will occur [default: true]
+    B:"Enable Village Worldgen"=true
+
+    # Maxium number of vending machines to generate in a village [range: 1 ~ 5, default: 1]
+    I:"Village Structure Count"=1
+
+    # Relative weight for structure during village generation (higher = more common) [range: 1 ~ 1000, default: 10]
+    I:"Village Structure Weight"=10
+
     # Enables extra Village Gen vending types for Vending Machine [default: true]
     B:"Enable Extra Village Vending Types"=true
 #+END_EXAMPLE
@@ -49,3 +37,5 @@ The additional trade types can be turned off using the configuration file:
 + Players will be able to buy/sell to the limits of the items configured in the Vending Machine.
 + Vending Machines owned by Thermal Recycling cannot be broken by players.  Also, the Vending Machine will not drop it's inventory when blown up, but the Vending Machine itself may drop.  An OP can break the Vending Machine, but the inventory will not drop.
 + Item transport pipes cannot connect to a village generated Vending Machine regardless of the configuration settings.
++ Custom vending professions can be created using MineTweaker scripts.
++ Existing custom vending professions can be modified.  Builtin vanilla trades cannot be modified using this API.
