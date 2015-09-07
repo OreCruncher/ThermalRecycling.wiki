@@ -114,7 +114,6 @@ The Vending Profession Registry contains a list of all professions and trade tab
 
 NOTE: Constants for colors can be found [[https://github.com/OreCruncher/ThermalRecycling/blob/master/src/main/java/org/blockartistry/mod/ThermalRecycling/tweaker/Constants.java][here]].
 #+BEGIN_EXAMPLE
-// ThermalRecycling v0.4.4.0ALPHA+
 import mods.recycling.VendingProfessionRegistry;
 
 // Setup a new village vending trade.  The title that will show will be
@@ -148,7 +147,6 @@ VendingProfessionRegistry.addTrade(id, <recycling:soylentGreen>, 2, 4, null, 0, 
 The Rubble Pile Data Registry facilitates modification of the underlying ChestHook entry for Pile of Rubble.
 
 #+BEGIN_EXAMPLE
-// v0.4.4.1ALPHA+
 import mods.recycling.RubblePileDataRegistry;
 
 // Rubble piles!  Remove Soylent Green...
