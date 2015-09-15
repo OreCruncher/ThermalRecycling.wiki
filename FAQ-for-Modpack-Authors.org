@@ -1,3 +1,5 @@
+This page contains important questions related to the use of Thermal Recycling in a modpack.  As a former server owner and pack author I certainly understand the concern recycling conjures up in terms of exploits or an easy path to resources.  I had these thoughts in mind when creating this mod and I hope that I did enough in terms of design and features to help reduce or mitigate the chances of these things occurring.
+
 *How does Thermal Recycling mitigate duping of items?*
 
 Duping in this case is enabling some sort of processing cycle between Thermal Recycling and other machines in order to produce infinite supply of resources.  Thermal Recycling helps mitigate this by:
