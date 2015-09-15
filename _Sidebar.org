@@ -1,6 +1,7 @@
 *General*
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Installation][Installation]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/License][License]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/FAQ-for-Modpack-Authors][FAQ for Modpack Authors]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Configuration-File][Configuration]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Tooltips-and-Waila-HUD][Tooltips and Waila HUD]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Supported-Mods][Supported Mods]]
