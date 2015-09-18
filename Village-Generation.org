@@ -15,6 +15,7 @@ The content of the Vending Machine will be random based on the Villager professi
 |Arborist|100|msg.VendoFormat.Arborist|Vanilla logs and saplings|
 |Hunter|50|msg.VendoFormat.Hunter|Trades for drops, such as bones, spider eyes, blaze rods, and skulls|
 |Tinker|50|msg.VendoFormat.Tinker|_v1.0.2.1ALPHA+_ Rails of various types, pistons, daylight sensor, etc.|
+|Dyer|80|msg.VendoFormat.Dyer|_v1.0.2.1ALPHA+_ Sells various colored dyes|
 |----------+------+--------|
 
 This world generation feature can be modified using the configuration file:
