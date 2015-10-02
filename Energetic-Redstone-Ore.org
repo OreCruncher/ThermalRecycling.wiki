@@ -12,3 +12,5 @@ Energetic Redstone Ore looks like regular Redstone Ore, but with the following d
 |[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/EnergeticRedstoneDust0.png|width=32px]]|Energized Redstone Dust|
 
 Energized Redstone Dust can be used in recipes just like regular redstone dust.  However, Energized Redstone Dust is used specifically in the crafting of Fuel Cells in order to make RTG Energy Cells.
+
+By default 10% of the Redstone Ore generated in the world will be replaced by a Energized Redstone Ore block.  The frequency of replacement can be adjusted by changing the configuration file.
