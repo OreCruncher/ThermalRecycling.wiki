@@ -2,7 +2,7 @@
 
 [[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/BatteryRackGui.png]]
 
-The Battery Rack allows power from portable devices, such as the RTG Energy Cell, to be routed into RF power networks.  (An item that implements the IEnergyContainerItem interface is supported.)
+The Battery Rack allows power from portable devices, such as the [[https://github.com/OreCruncher/ThermalRecycling/wiki/RTG-Energy-Cell][RTG Energy Cell], to be routed into RF power networks.  (An item that implements the =IEnergyContainerItem= interface is supported.)
 
 The power gauge on the left of the GUI display reflects the energy status of the power cell placed in the input slot as the Battery Rack does not have any internal power storage.
 
