@@ -20,6 +20,7 @@
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Block-of-Scrap][Block of Scrap]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Fertile-Land][Fertile Land]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Manicured-Grass][Manicured Grass]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Energetic-Redstone-Ore][Energetic Redstone Ore]]
 
 *Items*
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Fertile-Land][Handful of Worms]]
