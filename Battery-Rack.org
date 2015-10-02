@@ -13,4 +13,4 @@ Power cables can only connect to the back, top, and bottom of the Battery Rack; 
 Other devices that can be inserted into the Battery Rack are:
 + Thermal Expansion energy cells and capacitors
 + Restone Arsenal powered tools, weapons and armor
-+ EnderIO Capacitory Banks and Empowered Dark Steel armor
++ EnderIO Capacitor Banks and Empowered Dark Steel armor
