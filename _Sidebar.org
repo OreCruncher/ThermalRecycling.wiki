@@ -32,6 +32,7 @@
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Processing-Cores][Core: Decomposition]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Processing-Cores][Core: Extraction]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Manicured-Grass][Garden Shears]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/RTG-Energy-Cell][RTG Energy Cell]]
 
 *Miscellaneous*
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/EntityItem-Merging][Entity Item Merging]]
