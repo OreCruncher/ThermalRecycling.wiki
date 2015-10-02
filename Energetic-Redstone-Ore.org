@@ -1,2 +1,8 @@
 1.0.2.1ALPHA+
 [[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/energetic_redstone_ore.png]]
+
+Energetic Redstone Ore looks like regular Redstone Ore, but with the following differences:
+
++ The ore will always glow regardless if stepped on or hit.
++ Will always give off the redstone particle effect.
++ When mined will drop Energized Redstone Dust.
