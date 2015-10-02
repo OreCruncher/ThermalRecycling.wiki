@@ -10,7 +10,7 @@ The RTG Energy Cell is a crafted power source.  The output per tick is fairly lo
 
 To create an RTG Energy Cell combine an RTG Housing with 1-8 Fuel Cells in a crafting grid.  The recipe is shapeless so there isn't any specific ordering of the items in the grid.
 
-For each Fuel Cell used in creating the RTG Energy Cell the amount of RF/t and the total charge of the cell is increased.  By default each Fuel Cell will add *2 RF/t* and *1M RF* charge.  A maxed out RTG Energy Cell can provide *16 RF/t* and has a total charge of *8 MRF*.
+For each Fuel Cell used in creating the RTG Energy Cell the amount of RF/t and the total charge of the cell is increased.  By default each Fuel Cell will add *2 RF/t* and *1M RF* charge.  A maxed out RTG Energy Cell can provide *16 RF/t* and has a total charge of *8M RF*.
 
 The RTG Energy Cell can be inserted into various Thermal Expansion machines to provide them power.  They can also be inserted into the Battery Rack to provide power via power cabling such as Thermal Dynamic energy ducts.
 
