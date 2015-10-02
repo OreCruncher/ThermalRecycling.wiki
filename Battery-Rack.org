@@ -9,3 +9,6 @@ The power gauge on the left of the GUI display reflects the energy status of the
 The amount of power transmitted by the Battery Rack is dependent upon the power source in the input slot.  By default the power transfer amount for is capped at 80RF/t.  This cap can be adjusted by changing the configuration settings within the config file.
 
 Power cables can only connect to the back, top, and bottom of the Battery Rack; cables will not attach to the sides or front of the machine.  Power is serviced to the back connection first, then top, then bottom.  It is possible that a given side will receive the entire RF/t amount meaning that the other connections will not receive any power.
+
+Other devices that can be inserted into the Battery Rack are:
++ Thermal Expansion energy cells and capacitors
