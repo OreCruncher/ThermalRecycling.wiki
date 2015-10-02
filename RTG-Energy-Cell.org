@@ -2,4 +2,4 @@
 
 |Icon|Name|
 |----+----|
-|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RTGEnergyCell1.png]]|RTG Energy Cell|
+|[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/RTGEnergyCell1.png|width=32px]]|RTG Energy Cell|
