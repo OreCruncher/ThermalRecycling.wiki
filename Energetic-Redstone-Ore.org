@@ -8,6 +8,6 @@ Energetic Redstone Ore looks like regular Redstone Ore, but with the following d
 + When mined will drop Energized Redstone Dust.
 
 |Icon|Name|
-|----|----|
+|----+----|
 [[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/EnergeticRedstoneDust0.png|width=32px]]|Energized Redstone Dust|
 
