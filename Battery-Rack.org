@@ -1,4 +1,4 @@
-*1.0.2.1ALPHA+*
+*1.0.3.1ALPHA+*
 
 [[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/BatteryRackGui.png]]
 
