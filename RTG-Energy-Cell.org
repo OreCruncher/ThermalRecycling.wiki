@@ -6,4 +6,10 @@
 |[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/Material5.png|width=32px]]|Fuel Cell|
 |[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/Material4.png|width=32px]]|RTG Housing|
 
-The RTG Energy Cell is a crafted power source.
+The RTG Energy Cell is a crafted power source.  The output per tick is fairly low compared to other energy sources, but it does have a large quantity of RF charge.
+
+To create an RTG Energy Cell combine an RTG Housing with 1-8 Fuel Cells in a crafting grid.  The recipe is shapeless so there isn't any specific ordering of the items in the grid.
+
+For each Fuel Cell used in creating the RTG Energy Cell the amount of RF/t and the total charge of the cell is increased.  By default each Fuel cell will add 2RF/t and 1M RF charge.  A maxed out RTG Energy Cell can provide 16RF/t and has a total charge of 8M RF.
+
+The RTG Energy Cell can be inserted into various Thermal Expansion machines to provide them power.  They can also be inserted into the Battery Rack to provide power via power cabling such as Thermal Dynamic energy ducts.
