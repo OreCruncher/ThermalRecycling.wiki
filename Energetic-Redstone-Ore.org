@@ -13,11 +13,19 @@ Energetic Redstone Ore looks like regular Redstone Ore, but with the following d
 |----+----|
 |[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/items/EnergeticRedstoneDust0.png|width=32px]]|Energized Redstone Dust|
 
-Energized Redstone Dust can be used in recipes just like regular redstone dust.  However, Energized Redstone Dust is used specifically in the crafting of Fuel Cells in order to make RTG Energy Cells.
+Energized Redstone Dust can be used in recipes just like regular redstone dust.  However, Energized Redstone Dust is used specifically in the crafting of Fuel Cells in order to make RTG Energy Cells.  If there are mods that provide Uranium dusts (as indicated by the Forge OreDictionary values of =dustUranium=, =crushedUranium=, and =crushedPurifiedUranium=) additional crafting recipes for Energetic Redstone Dust will be available.
 
 By default 10% of the Redstone Ore generated in the world will be replaced by a Energized Redstone Ore block.  The frequency of replacement can be adjusted by changing the configuration file.  The chance is expressed as 1-inN where N is the value from the configuration file.  (Generally speaking, this means about 3 blocks of Redstone Ore per chunk is replaced by Energized Redstone Ore.)
 
+####Configuration
+To control world gen of Energetic Redstone Ore:
 #+BEGIN_EXAMPLE
 # Redstone Ore replace chance for Energetic Redstone Ore (0 disable) [range: 0 ~ 2147483647, default: 10]
 I:"Energetic Redstone Ore Chance"=10
+#+END_EXAMPLE
+
+To control whether Uranium based Energetic Redstone Dust recipes will be available:
+#+BEGIN_EXAMPLE
+# Enable crafting of Energetic Redstone Dust using Uranium dust [default: true]
+B:"Enable Crafting Using Uranium Dust"=true
 #+END_EXAMPLE
