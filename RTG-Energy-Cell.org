@@ -16,4 +16,12 @@ The RTG Energy Cell can be inserted into various Thermal Expansion machines to p
 
 When an RTG Energy Cell runs out of charge it becomes Depleted.  Depleted cells can be inserted into a Thermal Recycler with an [[https://github.com/OreCruncher/ThermalRecycling/wiki/Processing-Cores][Extraction core]] in order to obtain the RTG Housing.  (NOTE:  If a charged RTG Energy Cell is placed into a Thermal Recycler and extracted it will yield an RTG Housing thus losing any power it may have had.)
 
-The power transfer and charge amount for each Fuel Cell can be adjusted by modifying the configuration file.
+The power transfer and charge amount for each Fuel Cell can be adjusted by modifying the configuration file:
+
+#+BEGIN_EXAMPLE
+# RF Energy per Fuel Cell used to create [range: 0 ~ 2147483647, default: 1000000]
+I:"Base Energy per Cell"=1000000
+
+# RF/t based on the number of Fuel Cells used to create [range: 0 ~ 2147483647, default: 2]
+I:"Base Energy per Tick"=2
+#+END_EXAMPLE
