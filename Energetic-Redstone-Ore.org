@@ -17,7 +17,7 @@ Energized Redstone Dust can be used in recipes just like regular redstone dust. 
 
 By default 10% of the Redstone Ore generated in the world will be replaced by a Energized Redstone Ore block.  The frequency of replacement can be adjusted by changing the configuration file.  The chance is expressed as 1-inN where N is the value from the configuration file.  (Generally speaking, this means about 3 blocks of Redstone Ore per chunk is replaced by Energized Redstone Ore.)
 
-####Configuration
+****Configuration
 To control world gen of Energetic Redstone Ore:
 #+BEGIN_EXAMPLE
 # Redstone Ore replace chance for Energetic Redstone Ore (0 disable) [range: 0 ~ 2147483647, default: 10]
