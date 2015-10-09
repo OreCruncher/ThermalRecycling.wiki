@@ -109,6 +109,34 @@ ExtractionDataRegistry.remove(<minecraft:netherrack>);
 ExtractionDataRegistry.add(<minecraft:iron_door>, <minecraft:pumpkin>, 1);
 #+END_EXAMPLE
 
+**** Modify Scrap Extraction Recipes
+The built-in extraction recipes for Scrap can be modified or fully replaced.
+
+#+BEGIN_EXAMPLE
+// Add an item to the extraction recipe for scrap!
+// Add Iron Ingot to Inferior...
+ExtractionDataRegistry.add(<recycling:RecyclingScrap:0>, <minecraft:iron_ingot>, 100);
+// Add Gold Ingot to Standard...
+ExtractionDataRegistry.add(<recycling:RecyclingScrap:1>, <minecraft:gold_ingot>, 100);
+// Add Nether Start to Superior...
+ExtractionDataRegistry.add(<recycling:RecyclingScrap:2>, <minecraft:nether_star>, 100);
+#+END_EXAMPLE
+
+If you want to fully replace the extraction recipe you must first remove, and then re-add the weight table items:
+
+#+BEGIN_EXAMPLE
+// The only extract possible for Inferior Scrap should be an Gold Nugget
+// Remove the ENTIRE recipe..
+ExtractionDataRegistry.remove(<recycling:RecyclingScrap:0>);
+// ...then add back the Gold Nugget
+ExtractionDataRegistry.add(<recycling:RecyclingScrap:0>, <minecraft:gold_nugget>, 1);
+#+END_EXAMPLE
+
+Notes:
++ Scrap Boxes are handled specially within the mod itself.  Just modify the recipe for Scrap and the Scrap Box logic will handle it appropriately.
++ The Scrap Assessor will only show up to 9 of the possible extraction outcomes.  It is possible to have more than what is shown.
++ Be mindful of the weights within the corresponding tables.  You can see this information by looking at the ThermalRecycling.log file in the =/.minecraft= directory.  At the bottom of the log the known extraction recipes will be listed.
+
 **** Village Vending Machine Professions
 The Vending Profession Registry contains a list of all professions and trade tables that could be used by Thermal Recycling's village world generation logic when creating a vending machine.
 
