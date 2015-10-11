@@ -1,6 +1,6 @@
 *v1.0.3.4BETA+*
 
-Animals are some of natures best recyclers.  Various species use castoffs to create nests or provide protection from predators.  From a Minecraft perspective the player now has the ability to use various food items as breeding materials for animals.
+Animals are some of natures best recyclers.  Various species use castoffs to create nests or provide protection from predators, or consume food waste that we would not normally consume.  From a Minecraft perspective the player now has the ability to use various food items as breeding materials for animals.
 
 Thermal Recycling adds breeding capability to Pigs.  Main reason is that I think Pigs got the short of the stick.  To to make things up to these sensitive animals Potatoes, Pumpkins, and Melon blocks can now be used to breed Pigs.
 
