@@ -184,5 +184,21 @@ RubblePileDataRegistry.remove(<recycling:soylentGreen>);
 RubblePileDataRegistry.add(<minecraft:diamond>, 64, 64, 1000);
 #+END_EXAMPLE
 
+**** Breeding Item Registry
+*v1.0.3.4BETA+*
+
+The internal animal breeding tables of Thermal Recycling can be modified.
+
+#+BEGIN_EXAMPLE
+// Modify some of the breeding items for animals!
+import mods.recycling.BreedingItemRegistry;
+
+// Chickens don't get enough Iron in their diets so they can now take Iron Ingots for breeding
+BreedingItemRegistry.add("Chicken", <minecraft:iron_ingot>);
+
+// Pigs no longer like the potatoes
+BreedingItemRegistry.remove("Pig", <minecraft:potato>);
+#+END_EXAMPLE
+
 *** Known Limitations
 + Thermal Recycling will not detect [[http://minecraft.curseforge.com/mc-mods/224029-minetweaker3][MineTweaker]] reload requests.  The server has to be restarted so that Thermal Recycling can properly detect the new recipe modifications.
