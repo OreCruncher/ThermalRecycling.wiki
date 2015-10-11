@@ -10,6 +10,7 @@
 
 *Food*
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Soylent-Food][Soylent Food]]
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Food-for-Animal-Breeding][Food for Animal Breeding]]
 
 *Machines/Blocks*
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Thermal-Recycler][Thermal Recycler]]
