@@ -185,8 +185,6 @@ RubblePileDataRegistry.add(<minecraft:diamond>, 64, 64, 1000);
 #+END_EXAMPLE
 
 **** Breeding Item Registry
-*v1.0.3.4BETA+*
-
 The internal animal breeding tables of Thermal Recycling can be modified.
 
 #+BEGIN_EXAMPLE
