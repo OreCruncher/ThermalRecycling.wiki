@@ -41,3 +41,7 @@ composter {
     B:"Enable FX"=true
 }
 #+END_EXAMPLE
+
+Notes:
++ The Composter internal tank can hold 8000mb of water (8 buckets)
++ Two bonemeal are produced from 1 Brown and 2 Green ingredients by default.
