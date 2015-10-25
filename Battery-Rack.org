@@ -1,5 +1,3 @@
-*1.0.3.1ALPHA+*
-
 [[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/BatteryRackGui.png]]
 
 The Battery Rack allows power from portable devices, such as the [[https://github.com/OreCruncher/ThermalRecycling/wiki/RTG-Energy-Cell][RTG Energy Cell]], to be routed into RF power networks.  (An item that implements the =IEnergyContainerItem= interface is supported.)
