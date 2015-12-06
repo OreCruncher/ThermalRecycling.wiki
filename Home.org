@@ -18,6 +18,7 @@ Thermal Recycling is a Thermal Expansion 4.x add-on mod that adds several machin
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Scrap-Assessor][Scrap Assessor]] - allows you to see how an item will be processed based on the processing core installed.
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Composter][Composter]] - takes green and brown material as input and accelerates crop growth around the block.
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Vending-Machine][Vending Machine]] - trade those items you don't need to other players.
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/Battery-Rack][Battery Rack]] - use RF charged devices to energize your power grid.
 
 [[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/ComposterWorking.png]]
 
