@@ -23,3 +23,6 @@ I:"Base Energy per Cell"=1000000
 # RF/t based on the number of Fuel Cells used to create [range: 0 ~ 2147483647, default: 2]
 I:"Base Energy per Tick"=2
 #+END_EXAMPLE
+
+NOTES:
++ The RTG Energy Cell is based on the real life [[https://en.wikipedia.org/wiki/Radioisotope_thermoelectric_generator][Radioisotope Thermoelectric Generator]].
