@@ -34,6 +34,7 @@ Some other highlights for Thermal Recycling:
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Fertile-Land][Fertile Land]].  Immune to trampling and doesn't need irrigation.  Craft using worms that are found when digging up Grass blocks.
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Repair-Items-with-Scrap][Better than Bondo]]!  Use Scrap/Scrap Boxes to repair/rename items in an Anvil.
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Pile-of-Rubble][Pile of Rubble]].  Find these underground when mining.  Break them to get random items.
++ [[https://github.com/OreCruncher/ThermalRecycling/wiki/RTG-Energy-Cell][RTG Energy Cell]].  Craftable power source using Energetic Redstone.
 
 [[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/pile_of_rubble.png]]
 
