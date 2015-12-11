@@ -3,7 +3,7 @@
 |Enchantment|Levels|Applies To|Comments|
 |----+----+-------------+-----------|
 |Vacuum|1-5|Swords, Shears, Bows, Hoe, Tools|Help keep your environment clean!  Causes items on the ground to move toward the player when an item with the enchantment is being held. Range: 2 x Level blocks|
-|Recycle (1.0.4.2BETA+)|1|Weapons|Chance to obtain a spawn egg when killing a mob with an enchanted weapon.  This only works with mobs registered with the Vanilla spawn egg framework.|
+|Recycle (1.0.4.2BETA+)|1|Weapons|Chance to obtain a spawn egg when a *player* kills a mob with an enchanted weapon.  This only works with mobs registered with the Vanilla spawn egg framework.|
 
 The properties of the enchants can be customized using the =recycling.cfg= file.  Each enchant can be independently enabled/disabled, and some properties can be edited to modify behavior.
 
