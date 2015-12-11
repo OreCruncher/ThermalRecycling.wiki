@@ -11,3 +11,4 @@ NOTES:
 + To get an enchant on shears or hoes requires an enchanted book and an anvil.
 + Stone and Wooden Hoes cannot be enchanted with the enchant.
 + Not all mobs are registered with the spawn egg framework.  For example, Thaumcraft has spawn eggs, but those are mod specific thus killing Thaumcraft mobs will not give spawn eggs.
++ Vanilla bosses are *not* registered with the spawn egg framework, nor are things like paintings and minecarts.
