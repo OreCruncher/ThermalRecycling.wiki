@@ -2,7 +2,7 @@
 
 |Enchantment|Levels|Applies To|Comments|
 |----+----+-------------+-----------|
-|Vacuum|1-5|Swords, Shears, Bows, Hoe, Tools|Causes items on the ground to move toward the player when an item with the enchantment is being held. Range: 2 x Level blocks|
+|Vacuum|1-5|Swords, Shears, Bows, Hoe, Tools|Help keep your environment clean!  Causes items on the ground to move toward the player when an item with the enchantment is being held. Range: 2 x Level blocks|
 
 NOTES:
 + To get an enchant on shears or hoes requires an enchanted book and an anvil.
