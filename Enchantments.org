@@ -2,4 +2,4 @@
 
 |Enchantment|Levels|Applies To|Comments|
 |----+----+-------------+-----------|
-|Vacuum|1-5|Swords, Shears, Hoe, Tools|Causes items on the ground to move toward the player|
+|Vacuum|1-5|Swords, Shears, Bows, Hoe, Tools|Causes items on the ground to move toward the player|
