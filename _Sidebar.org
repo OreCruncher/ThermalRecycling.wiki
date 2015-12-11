@@ -35,6 +35,8 @@
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Manicured-Grass][Garden Shears]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/RTG-Energy-Cell][RTG Energy Cell]]
 
+*Enchantments*
+
 *Miscellaneous*
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/EntityItem-Merging][Entity Item Merging]]
 + [[https://github.com/OreCruncher/ThermalRecycling/wiki/Fake-Player][Fake Player]]
