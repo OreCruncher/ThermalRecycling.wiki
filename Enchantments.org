@@ -1,1 +1,5 @@
 1.0.4.1BETA+
+
+|Enchantment|Levels|Applies To|Comments|
+|----+----+-------------+-----------|
+|Vacuum|1-5|Swords, Shears, Hoe, Tools|Causes items on the ground to move toward the player|
