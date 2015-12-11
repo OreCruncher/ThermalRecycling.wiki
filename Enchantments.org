@@ -6,3 +6,4 @@
 
 NOTES:
 + To get an enchant on shears or hoes requires an enchanted book and an anvil.
++ Stone and Wooden Hoes cannot be enchanted with the enchant.
