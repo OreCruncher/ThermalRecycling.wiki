@@ -3,7 +3,11 @@
 |Enchantment|Levels|Applies To|Comments|
 |----+----+-------------+-----------|
 |Vacuum|1-5|Swords, Shears, Bows, Hoe, Tools|Help keep your environment clean!  Causes items on the ground to move toward the player when an item with the enchantment is being held. Range: 2 x Level blocks|
+|Recycle (1.0.4.2BETA+)|1|Weapons|Chance to obtain a spawn egg when killing a mob with an enchanted weapon.  This only works with mobs registered with the Vanilla spawn egg framework.|
+
+The properties of the enchants can be customized using the =recycling.cfg= file.  Each enchant can be independently enabled/disabled, and some properties can be edited to modify behavior.
 
 NOTES:
 + To get an enchant on shears or hoes requires an enchanted book and an anvil.
 + Stone and Wooden Hoes cannot be enchanted with the enchant.
++ Not all mobs are registered with the spawn egg framework.  For example, Thaumcraft has spawn eggs, but those are mod specific thus killing Thaumcraft mobs will not give spawn eggs.
