@@ -2,8 +2,8 @@
 
 |Enchantment|Levels|Weight|Applies To|Comments|
 |-----------+------+------+----------+--------|
-|Vacuum|1-5|8|Swords, Shears, Bows, Hoe, Tools|Help keep your environment clean!  Causes items on the ground to move toward the player when an item with the enchantment is being held. Range: 2 x Level blocks|
-|Recycle (1.0.4.2BETA+)|1|1|Weapons|Recycle that mob!  Chance to obtain a spawn egg when a *player* kills a mob with an enchanted weapon.  This only works with mobs registered with the Vanilla spawn egg framework.|
+|Vacuum|1-5|8|Swords, Shears, Bows, Hoe, Tools, Books|Help keep your environment clean!  Causes items on the ground to move toward the player when an item with the enchantment is being held. Range: 2 x Level blocks|
+|Recycle (1.0.4.2BETA+)|1|1|Weapons, Books|Recycle that mob!  Chance to obtain a spawn egg when a *player* kills a mob with an enchanted weapon.  This only works with mobs registered with the Vanilla spawn egg framework.|
 
 Weight indicates the rarity of enchantment selection when enchanting an item.  For comparison, Efficiency has a weight of 10, whereas Silk Touch has a weight of 1.
 
