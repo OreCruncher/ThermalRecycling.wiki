@@ -1,1 +1,1 @@
-[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/blocks/Assessor_Front.png|width=32px]]
+[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/src/main/resources/assets/recycling/textures/blocks/Assessor_Front.png|width=64px]]
