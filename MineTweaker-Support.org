@@ -202,7 +202,8 @@ BreedingItemRegistry.remove("Pig", <minecraft:potato>);
 The ScrapBox Use Effect Tables can be tailored to the theme of a modpack.  New items can be added to the existing tables, or a table can be reset and populated.
 #+BEGIN_EXAMPLE
 // Modify the ScrapBox Effect tables
-// Clear out existing Inferior table.  Could also manipulate the Standard and Superior tables.
+// Clear out existing Inferior table.  Could also manipulate the Standard
+// and Superior tables.
 ScrapBoxEffectRegistry.reset(SCRAPVALUE_INFERIOR);
 // Chance that nothing happens.  Weight at 100.
 ScrapBoxEffectRegistry.addNoUseEffect(SCRAPVALUE_INFERIOR, 100);
@@ -214,8 +215,8 @@ ScrapBoxEffectRegistry.addExperienceEffect(SCRAPVALUE_INFERIOR, 20, 15);
 ScrapBoxEffectRegistry.addEnchantedBookEffect(SCRAPVALUE_INFERIOR, 10, 8);
 // Random loot from a blacksmith chest.  Weight at 30.
 ScrapBoxEffectRegistry.addChestEffect(SCRAPVALUE_INFERIOR, 30, "villageBlacksmith");
-// Potion effects are always fun - 1200 ticks (60 second) duration and level 1 (the 0).
-// Weight at 5.
+// Potion effects are always fun - 1200 ticks (60 second) duration and
+// level 1 (the 0). Weight at 5.
 ScrapBoxEffectRegistry.addPotionEffect(SCRAPVALUE_INFERIOR, 5, 1200, 0);
 // Small chance at bonus - means extra dips into the table.  Two bites,
 // Weight at 5.
