@@ -198,5 +198,34 @@ BreedingItemRegistry.add("Chicken", <minecraft:iron_ingot>);
 BreedingItemRegistry.remove("Pig", <minecraft:potato>);
 #+END_EXAMPLE
 
+**** ScrapBox Use Effect Tables (v1.1.0.4BETA+)
+The ScrapBox Use Effect Tables can be tailored to the theme of a modpack.  New items can be added to the existing tables, or a table can be reset and populated.
+#+BEGIN_EXAMPLE
+// Modify the ScrapBox Effect tables
+// Clear out existing Inferior table.  Could also manipulate the Standard and Superior tables.
+ScrapBoxEffectRegistry.reset(SCRAPVALUE_INFERIOR);
+// Chance that nothing happens.  Weight at 100.
+ScrapBoxEffectRegistry.addNoUseEffect(SCRAPVALUE_INFERIOR, 100);
+// Chance get 1-4 coal for the furnace.  Weight at 20.
+ScrapBoxEffectRegistry.addDropItemEffect(SCRAPVALUE_INFERIOR, 20, <minecraft:coal>, 4);
+// Possible to get 15 experience.  Weight at 20.
+ScrapBoxEffectRegistry.addExperienceEffect(SCRAPVALUE_INFERIOR, 20, 15);
+// Chance to get a level 8 enchanted book.  Weight at 10.
+ScrapBoxEffectRegistry.addEnchantedBookEffect(SCRAPVALUE_INFERIOR, 10, 8);
+// Random loot from a blacksmith chest.  Weight at 30.
+ScrapBoxEffectRegistry.addChestEffect(SCRAPVALUE_INFERIOR, 30, "villageBlacksmith");
+// Potion effects are always fun - 1200 ticks (60 second) duration and level 1 (the 0).
+// Weight at 5.
+ScrapBoxEffectRegistry.addPotionEffect(SCRAPVALUE_INFERIOR, 5, 1200, 0);
+// Small chance at bonus - means extra dips into the table.  Two bites,
+// Weight at 5.
+ScrapBoxEffectRegistry.addBonusEffect(SCRAPVALUE_INFERIOR, 5, 2);
+// Could get lucky and get a mob spawn
+ScrapBoxEffectRegistry.addSpawnEntityEffect(SCRAPVALUE_INFERIOR, 10, "Skeleton", 1, null);
+// And because we are evil, can get a horde of baby zombies.
+// Check out the /summon command to get parameters for the last field
+ScrapBoxEffectRegistry.addSpawnEntityEffect(SCRAPVALUE_INFERIOR, 50, "Zombie", 16, "{IsBaby:1}");
+#+END_EXAMPLE
+
 *** Known Limitations
 + Thermal Recycling will not detect [[http://minecraft.curseforge.com/mc-mods/224029-minetweaker3][MineTweaker]] reload requests.  The server has to be restarted so that Thermal Recycling can properly detect the new recipe modifications.
