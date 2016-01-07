@@ -13,6 +13,7 @@ The following are mods that are recognized by Thermal Recycling.  Mods that are 
 * Forestry
 * Advanced Generators
 * EnderIO
+* Ender Storage
 * Iron Chests
 * RFTools
 * Chicken Chunks
@@ -26,3 +27,5 @@ The following are mods that are recognized by Thermal Recycling.  Mods that are 
 * Applied Energistics 2 rv2
 * Immersive Engineering
 * AgriCraft
+* IndustrialCraft 2 Experimental (v1.1.0.2BETA+)
+* Deep Resonance (v1.1.0.2BETA+)
