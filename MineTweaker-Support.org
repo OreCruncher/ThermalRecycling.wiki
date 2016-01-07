@@ -223,7 +223,7 @@ ScrapBoxEffectRegistry.addPotionEffect(SCRAPVALUE_INFERIOR, 5, 1200, 0);
 ScrapBoxEffectRegistry.addBonusEffect(SCRAPVALUE_INFERIOR, 5, 2);
 // Could get lucky and get a mob spawn
 ScrapBoxEffectRegistry.addSpawnEntityEffect(SCRAPVALUE_INFERIOR, 10, "Skeleton", 1, null);
-// And because we are evil, can get a horde of baby zombies.
+// And because we are evil, can get a 1-16 baby zombies.
 // Check out the /summon command to get parameters for the last field
 ScrapBoxEffectRegistry.addSpawnEntityEffect(SCRAPVALUE_INFERIOR, 50, "Zombie", 16, "{IsBaby:1}");
 #+END_EXAMPLE
