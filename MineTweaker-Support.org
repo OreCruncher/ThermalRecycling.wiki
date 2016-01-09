@@ -198,7 +198,7 @@ BreedingItemRegistry.add("Chicken", <minecraft:iron_ingot>);
 BreedingItemRegistry.remove("Pig", <minecraft:potato>);
 #+END_EXAMPLE
 
-**** ScrapBox Use Effect Tables (v1.1.0.4BETA+)
+**** ScrapBox Use Effect Tables
 The ScrapBox Use Effect Tables can be tailored to the theme of a modpack.  New items can be added to the existing tables, or a table can be reset and populated.
 #+BEGIN_EXAMPLE
 // Modify the ScrapBox Effect tables
